@@ -1,37 +1,23 @@
 {
-  "updated": "2026-11-29T05:48:31.844887+08:00",
+  "updated": "2026-11-29T11:06:58.435864+08:00",
   "source_count": {
     "global": 12,
     "wechat": 1
   },
-  "total_items": 190,
+  "total_items": 194,
   "global": [
     {
-      "keyword": "Moratorium",
+      "keyword": "PocketBase has moved off GitHub",
       "source": "hackernews",
-      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
-      "score": 82.8,
-      "traffic": "414 points",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "score": 41.6,
+      "traffic": "208 points",
       "category": "tech",
       "metadata": {
-        "id": 50680168,
-        "by": "floitsch",
-        "comments": 104,
-        "hn_url": "https://news.ycombinator.com/item?id=50680168"
-      }
-    },
-    {
-      "keyword": "Gmail \"Send as\" ends January 2027",
-      "source": "hackernews",
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "score": 26.4,
-      "traffic": "132 points",
-      "category": "tech",
-      "metadata": {
-        "id": 50681509,
-        "by": "tombakerbuilds",
-        "comments": 87,
-        "hn_url": "https://news.ycombinator.com/item?id=50681509"
+        "id": 50682659,
+        "by": "p2detar",
+        "comments": 91,
+        "hn_url": "https://news.ycombinator.com/item?id=50682659"
       }
     },
     {
@@ -39,12 +25,12 @@
       "source": "hackernews",
       "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
       "score": 100,
-      "traffic": "852 points",
+      "traffic": "1159 points",
       "category": "tech",
       "metadata": {
         "id": 50676723,
         "by": "DeepLogin",
-        "comments": 360,
+        "comments": 445,
         "hn_url": "https://news.ycombinator.com/item?id=50676723"
       }
     },
@@ -52,28 +38,70 @@
       "keyword": "Show HN: I made a tiny live replica of SFO",
       "source": "hackernews",
       "url": "https://tinysfo.com/",
-      "score": 13.4,
-      "traffic": "67 points",
+      "score": 65.6,
+      "traffic": "328 points",
       "category": "tech",
       "metadata": {
         "id": 50681616,
         "by": "eiiot",
-        "comments": 24,
+        "comments": 108,
         "hn_url": "https://news.ycombinator.com/item?id=50681616"
       }
     },
     {
-      "keyword": "Computer Disease (2020)",
+      "keyword": "The importance of understanding what the fuck is going on",
       "source": "hackernews",
-      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-      "score": 30.8,
-      "traffic": "154 points",
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "score": 26.2,
+      "traffic": "131 points",
       "category": "tech",
       "metadata": {
-        "id": 50679708,
-        "by": "jvanderbot",
-        "comments": 55,
-        "hn_url": "https://news.ycombinator.com/item?id=50679708"
+        "id": 50682381,
+        "by": "notfried",
+        "comments": 73,
+        "hn_url": "https://news.ycombinator.com/item?id=50682381"
+      }
+    },
+    {
+      "keyword": "Lua as a Query Language",
+      "source": "hackernews",
+      "url": "https://remy.wang/blog/lua-ql.html",
+      "score": 7.4,
+      "traffic": "37 points",
+      "category": "tech",
+      "metadata": {
+        "id": 50683565,
+        "by": "remywang",
+        "comments": 10,
+        "hn_url": "https://news.ycombinator.com/item?id=50683565"
+      }
+    },
+    {
+      "keyword": "Gmail \"Send as\" ends January 2027",
+      "source": "hackernews",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "score": 60.4,
+      "traffic": "302 points",
+      "category": "tech",
+      "metadata": {
+        "id": 50681509,
+        "by": "tombakerbuilds",
+        "comments": 192,
+        "hn_url": "https://news.ycombinator.com/item?id=50681509"
+      }
+    },
+    {
+      "keyword": "Attention Kmart shoppers – music played over the store PA",
+      "source": "hackernews",
+      "url": "https://www.attentionshoppers.net/",
+      "score": 1.6,
+      "traffic": "8 points",
+      "category": "tech",
+      "metadata": {
+        "id": 50684400,
+        "by": "ChrisArchitect",
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50684400"
       }
     },
     {
@@ -81,139 +109,111 @@
       "source": "hackernews",
       "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
       "score": 100,
-      "traffic": "853 points",
+      "traffic": "926 points",
       "category": "tech",
       "metadata": {
         "id": 50676390,
         "by": "abedelez",
-        "comments": 300,
+        "comments": 359,
         "hn_url": "https://news.ycombinator.com/item?id=50676390"
       }
     },
     {
-      "keyword": "U.S. Government Cyberattacks in November 2026: Air Force, FBI, CIA and Treasury",
+      "keyword": "Computer Disease (2020)",
       "source": "hackernews",
-      "url": "https://www.texascybersolutions.com/texas-cybersecurity-news/us-government-cyberattacks-november-2026/",
-      "score": 2.6,
-      "traffic": "13 points",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "score": 41.4,
+      "traffic": "207 points",
       "category": "tech",
       "metadata": {
-        "id": 50682114,
-        "by": "bhartzer",
-        "comments": 2,
-        "hn_url": "https://news.ycombinator.com/item?id=50682114"
+        "id": 50679708,
+        "by": "jvanderbot",
+        "comments": 79,
+        "hn_url": "https://news.ycombinator.com/item?id=50679708"
       }
     },
     {
-      "keyword": "5.0 Earthquake West of LA",
+      "keyword": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
       "source": "hackernews",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-      "score": 19.6,
-      "traffic": "98 points",
+      "url": "https://github.com/Zabaca/peat",
+      "score": 9.2,
+      "traffic": "46 points",
       "category": "tech",
       "metadata": {
-        "id": 50680175,
-        "by": "dboreham",
-        "comments": 40,
-        "hn_url": "https://news.ycombinator.com/item?id=50680175"
+        "id": 50682897,
+        "by": "uptownhr",
+        "comments": 8,
+        "hn_url": "https://news.ycombinator.com/item?id=50682897"
       }
     },
     {
-      "keyword": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
-      "source": "hackernews",
-      "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
-      "score": 8.2,
-      "traffic": "41 points",
-      "category": "tech",
-      "metadata": {
-        "id": 50637487,
-        "by": "zdw",
-        "comments": 13,
-        "hn_url": "https://news.ycombinator.com/item?id=50637487"
-      }
-    },
-    {
-      "keyword": "Language Modeling Is Compression [pdf]",
-      "source": "hackernews",
-      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
-      "score": 4.6,
-      "traffic": "23 points",
-      "category": "tech",
-      "metadata": {
-        "id": 50681474,
-        "by": "gmays",
-        "comments": 5,
-        "hn_url": "https://news.ycombinator.com/item?id=50681474"
-      }
-    },
-    {
-      "keyword": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "source": "hackernews",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "score": 46.4,
-      "traffic": "232 points",
-      "category": "tech",
-      "metadata": {
-        "id": 50676752,
-        "by": "homarp",
-        "comments": 69,
-        "hn_url": "https://news.ycombinator.com/item?id=50676752"
-      }
-    },
-    {
-      "keyword": "Silently degrading the model's capabilities IS sabotage",
+      "keyword": "Silently degrading the model's capabilities is sabotage",
       "source": "hackernews",
       "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-      "score": 87.4,
-      "traffic": "437 points",
+      "score": 100,
+      "traffic": "682 points",
       "category": "tech",
       "metadata": {
         "id": 50678901,
         "by": "tosh",
-        "comments": 158,
+        "comments": 279,
         "hn_url": "https://news.ycombinator.com/item?id=50678901"
       }
     },
     {
-      "keyword": "What Changes When You Upgrade from PostgreSQL 18 to 19",
+      "keyword": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
       "source": "hackernews",
-      "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18",
-      "score": 1.8,
-      "traffic": "9 points",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "score": 32.6,
+      "traffic": "163 points",
       "category": "tech",
       "metadata": {
-        "id": 50658063,
-        "by": "rgoomar",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50658063"
+        "id": 50680175,
+        "by": "dboreham",
+        "comments": 98,
+        "hn_url": "https://news.ycombinator.com/item?id=50680175"
       }
     },
     {
-      "keyword": "\"This message has been on the screen for almost two hours now.\"",
+      "keyword": "Optimizing Rustc's next trait solver",
       "source": "hackernews",
-      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
-      "score": 5.2,
-      "traffic": "26 points",
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "score": 1.0,
+      "traffic": "5 points",
       "category": "tech",
       "metadata": {
-        "id": 50680841,
-        "by": "firloop",
-        "comments": 14,
-        "hn_url": "https://news.ycombinator.com/item?id=50680841"
+        "id": 50641990,
+        "by": "g0xA52A2A",
+        "comments": 0,
+        "hn_url": "https://news.ycombinator.com/item?id=50641990"
       }
     },
     {
-      "keyword": "Rødhals Man: a life at the end of the Mesolithic world",
+      "keyword": "Show HN: Archive95, an independent archive of the early web",
       "source": "hackernews",
-      "url": "https://www.cambridge.org/core/journals/antiquity/article/rdhals-man-a-life-at-the-end-of-the-mesolithic-world/AE71AC4B4D9DE0DA61BF07CC6FC68F13",
-      "score": 2.8,
-      "traffic": "14 points",
+      "url": "https://archive95.net/",
+      "score": 14.0,
+      "traffic": "70 points",
       "category": "tech",
       "metadata": {
-        "id": 50647801,
-        "by": "anyonecancode",
-        "comments": 0,
-        "hn_url": "https://news.ycombinator.com/item?id=50647801"
+        "id": 50682132,
+        "by": "WumboSpasm",
+        "comments": 11,
+        "hn_url": "https://news.ycombinator.com/item?id=50682132"
+      }
+    },
+    {
+      "keyword": "Tilapia are multi-jawed monsters",
+      "source": "hackernews",
+      "url": "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
+      "score": 11.6,
+      "traffic": "58 points",
+      "category": "tech",
+      "metadata": {
+        "id": 50642567,
+        "by": "surprisetalk",
+        "comments": 8,
+        "hn_url": "https://news.ycombinator.com/item?id=50642567"
       }
     },
     {
@@ -221,12 +221,12 @@
       "source": "github",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "score": 100,
-      "traffic": "1372 stars today (0 total)",
+      "traffic": "1367 stars today (0 total)",
       "category": "tech",
       "metadata": {
         "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identi",
         "language": "Python",
-        "stars_today": 1372,
+        "stars_today": 1367,
         "total_stars": 0
       }
     },
@@ -235,12 +235,12 @@
       "source": "github",
       "url": "https://github.com/obra/superpowers",
       "score": 100,
-      "traffic": "809 stars today (0 total)",
+      "traffic": "819 stars today (0 total)",
       "category": "tech",
       "metadata": {
         "description": "An agentic skills framework &amp; software development methodology that works.",
         "language": "Shell",
-        "stars_today": 809,
+        "stars_today": 819,
         "total_stars": 0
       }
     },
@@ -262,13 +262,13 @@
       "keyword": "jingyaogong/minimind",
       "source": "github",
       "url": "https://github.com/jingyaogong/minimind",
-      "score": 78.2,
-      "traffic": "391 stars today (0 total)",
+      "score": 79.0,
+      "traffic": "395 stars today (0 total)",
       "category": "tech",
       "metadata": {
         "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
         "language": "Python",
-        "stars_today": 391,
+        "stars_today": 395,
         "total_stars": 0
       }
     },
@@ -276,13 +276,13 @@
       "keyword": "cursor/plugins",
       "source": "github",
       "url": "https://github.com/cursor/plugins",
-      "score": 42.8,
-      "traffic": "214 stars today (0 total)",
+      "score": 43.0,
+      "traffic": "215 stars today (0 total)",
       "category": "tech",
       "metadata": {
         "description": "Cursor plugin specification and official plugins",
         "language": "TypeScript",
-        "stars_today": 214,
+        "stars_today": 215,
         "total_stars": 0
       }
     },
@@ -304,13 +304,13 @@
       "keyword": "nginx/nginx",
       "source": "github",
       "url": "https://github.com/nginx/nginx",
-      "score": 26.2,
-      "traffic": "131 stars today (0 total)",
+      "score": 27.0,
+      "traffic": "135 stars today (0 total)",
       "category": "tech",
       "metadata": {
         "description": "The official NGINX Open Source repository.",
         "language": "C",
-        "stars_today": 131,
+        "stars_today": 135,
         "total_stars": 0
       }
     },
@@ -318,13 +318,13 @@
       "keyword": "openvinotoolkit/openvino",
       "source": "github",
       "url": "https://github.com/openvinotoolkit/openvino",
-      "score": 22.2,
-      "traffic": "111 stars today (0 total)",
+      "score": 22.6,
+      "traffic": "113 stars today (0 total)",
       "category": "tech",
       "metadata": {
         "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
         "language": "C++",
-        "stars_today": 111,
+        "stars_today": 113,
         "total_stars": 0
       }
     },
@@ -332,13 +332,13 @@
       "keyword": "cathrynlavery/diagram-design",
       "source": "github",
       "url": "https://github.com/cathrynlavery/diagram-design",
-      "score": 99.8,
-      "traffic": "499 stars today (0 total)",
+      "score": 99.0,
+      "traffic": "495 stars today (0 total)",
       "category": "tech",
       "metadata": {
         "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
         "language": "HTML",
-        "stars_today": 499,
+        "stars_today": 495,
         "total_stars": 0
       }
     },
@@ -347,12 +347,12 @@
       "source": "github",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "score": 100,
-      "traffic": "519 stars today (0 total)",
+      "traffic": "513 stars today (0 total)",
       "category": "tech",
       "metadata": {
         "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
         "language": "Python",
-        "stars_today": 519,
+        "stars_today": 513,
         "total_stars": 0
       }
     },
@@ -375,12 +375,12 @@
       "source": "github",
       "url": "https://github.com/mjmirza/app-store-compliance",
       "score": 100,
-      "traffic": "907 stars today (0 total)",
+      "traffic": "908 stars today (0 total)",
       "category": "tech",
       "metadata": {
         "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlin",
         "language": "Shell",
-        "stars_today": 907,
+        "stars_today": 908,
         "total_stars": 0
       }
     },
@@ -388,13 +388,13 @@
       "keyword": "Tracer-Cloud/opensre",
       "source": "github",
       "url": "https://github.com/Tracer-Cloud/opensre",
-      "score": 54.0,
-      "traffic": "270 stars today (0 total)",
+      "score": 54.4,
+      "traffic": "272 stars today (0 total)",
       "category": "tech",
       "metadata": {
         "description": "The open-source agent for CI/CD reliability.",
         "language": "Python",
-        "stars_today": 270,
+        "stars_today": 272,
         "total_stars": 0
       }
     },
@@ -402,13 +402,13 @@
       "keyword": "toeverything/AFFiNE",
       "source": "github",
       "url": "https://github.com/toeverything/AFFiNE",
-      "score": 99.0,
-      "traffic": "495 stars today (0 total)",
+      "score": 99.6,
+      "traffic": "498 stars today (0 total)",
       "category": "tech",
       "metadata": {
         "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and r",
         "language": "TypeScript",
-        "stars_today": 495,
+        "stars_today": 498,
         "total_stars": 0
       }
     },
@@ -417,66 +417,70 @@
       "source": "github",
       "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
       "score": 100,
-      "traffic": "664 stars today (0 total)",
+      "traffic": "654 stars today (0 total)",
       "category": "tech",
       "metadata": {
         "description": "The only downloader you need. 下载器的集大成者。",
         "language": "Python",
-        "stars_today": 664,
+        "stars_today": 654,
         "total_stars": 0
       }
     },
     {
-      "keyword": "AADSTS700213 \"No matching federated identity record found\" in GitHub Actions azure/login – which subject does GitHub send?",
+      "keyword": "Error with wheel while trying to install pygame",
       "source": "stackoverflow",
-      "url": "https://stackoverflow.com/questions/80019248/aadsts700213-no-matching-federated-identity-record-found-in-github-actions-azu",
-      "score": 0,
-      "traffic": "12 views",
+      "url": "https://stackoverflow.com/questions/80019268/error-with-wheel-while-trying-to-install-pygame",
+      "score": 0.2,
+      "traffic": "26 views",
       "category": "tech",
       "metadata": {
         "tags": [
-          "azure",
-          "azure-active-directory",
-          "github-actions",
-          "openid-connect",
-          "azure-cli"
+          "python",
+          "windows",
+          "pip",
+          "pygame",
+          "setuptools"
         ],
-        "answer_count": 1,
+        "answer_count": 2,
         "is_answered": false,
-        "owner": "Wojtek"
+        "owner": "Ron"
       }
     },
     {
-      "keyword": "Why can I not git-ignore \"androidTestResultsUserPreferences.xml\"?",
+      "keyword": "How can I launch a GUI child process as the original interactive Windows user from an elevated Node.js process?",
       "source": "stackoverflow",
-      "url": "https://stackoverflow.com/questions/80019247/why-can-i-not-git-ignore-androidtestresultsuserpreferences-xml",
+      "url": "https://stackoverflow.com/questions/80019265/how-can-i-launch-a-gui-child-process-as-the-original-interactive-windows-user-fr",
       "score": 0,
-      "traffic": "19 views",
+      "traffic": "28 views",
       "category": "tech",
       "metadata": {
         "tags": [
-          "android-studio"
+          "node.js",
+          "windows",
+          "child-process",
+          "named-pipes",
+          "windows-security"
         ],
         "answer_count": 0,
         "is_answered": false,
-        "owner": "mmo"
+        "owner": "Fields Groover"
       }
     },
     {
-      "keyword": "C++ error: no matching function for call to ‘construct_at",
+      "keyword": "Google Calendar API v3 — Secondary calendar returns an owner ACL matching its own resource ID",
       "source": "stackoverflow",
-      "url": "https://stackoverflow.com/questions/80019233/c-error-no-matching-function-for-call-to-construct-at",
+      "url": "https://stackoverflow.com/questions/80019264/google-calendar-api-v3-secondary-calendar-returns-an-owner-acl-matching-its-ow",
       "score": 0,
-      "traffic": "74 views",
+      "traffic": "25 views",
       "category": "tech",
       "metadata": {
         "tags": [
-          "c++",
-          "game-engine"
+          "google-calendar-api",
+          "google-workspace"
         ],
         "answer_count": 0,
         "is_answered": false,
-        "owner": "Dj GIggle Nuts"
+        "owner": "Brian Watts"
       }
     },
     {
@@ -484,7 +488,7 @@
       "source": "stackoverflow",
       "url": "https://stackoverflow.com/questions/80019241/gas-molecular-dynamics-particle-annihilation-despite-1fs-and-0-5fs-timesteps",
       "score": 0.0,
-      "traffic": "39 views",
+      "traffic": "65 views",
       "category": "tech",
       "metadata": {
         "tags": [
@@ -500,27 +504,120 @@
       }
     },
     {
-      "keyword": "Add column migration with data",
+      "keyword": "Apache can't follow symlink it has access to",
       "source": "stackoverflow",
-      "url": "https://stackoverflow.com/questions/80019243/add-column-migration-with-data",
+      "url": "https://stackoverflow.com/questions/80019254/apache-cant-follow-symlink-it-has-access-to",
       "score": 0,
-      "traffic": "29 views",
+      "traffic": "28 views",
       "category": "tech",
       "metadata": {
         "tags": [
-          "sequelize.js"
+          "linux",
+          "permissions",
+          "filesystems",
+          "apache2",
+          "symlink"
         ],
         "answer_count": 0,
         "is_answered": false,
-        "owner": "Svaris"
+        "owner": "Coarse Rosinflower"
+      }
+    },
+    {
+      "keyword": "Trying to write a console app in Kotlin, getting errors",
+      "source": "stackoverflow",
+      "url": "https://stackoverflow.com/questions/80019231/trying-to-write-a-console-app-in-kotlin-getting-errors",
+      "score": 0,
+      "traffic": "61 views",
+      "category": "tech",
+      "metadata": {
+        "tags": [
+          "android-studio"
+        ],
+        "answer_count": 1,
+        "is_answered": true,
+        "owner": "Neil"
+      }
+    },
+    {
+      "keyword": "AADSTS700213 \"No matching federated identity record found\" in GitHub Actions azure/login – which subject does GitHub send?",
+      "source": "stackoverflow",
+      "url": "https://stackoverflow.com/questions/80019248/aadsts700213-no-matching-federated-identity-record-found-in-github-actions-azu",
+      "score": 0,
+      "traffic": "47 views",
+      "category": "tech",
+      "metadata": {
+        "tags": [
+          "azure",
+          "azure-active-directory",
+          "github-actions",
+          "openid-connect",
+          "azure-cli"
+        ],
+        "answer_count": 1,
+        "is_answered": false,
+        "owner": "Wojtek"
+      }
+    },
+    {
+      "keyword": "C++ error: no matching function for call to ‘construct_at",
+      "source": "stackoverflow",
+      "url": "https://stackoverflow.com/questions/80019233/c-error-no-matching-function-for-call-to-construct-at",
+      "score": 0,
+      "traffic": "114 views",
+      "category": "tech",
+      "metadata": {
+        "tags": [
+          "c++",
+          "game-engine"
+        ],
+        "answer_count": 0,
+        "is_answered": false,
+        "owner": "Dj GIggle Nuts"
+      }
+    },
+    {
+      "keyword": "Why can I not git-ignore \"androidTestResultsUserPreferences.xml\"?",
+      "source": "stackoverflow",
+      "url": "https://stackoverflow.com/questions/80019247/why-can-i-not-git-ignore-androidtestresultsuserpreferences-xml",
+      "score": 0,
+      "traffic": "53 views",
+      "category": "tech",
+      "metadata": {
+        "tags": [
+          "android-studio"
+        ],
+        "answer_count": 0,
+        "is_answered": false,
+        "owner": "mmo"
+      }
+    },
+    {
+      "keyword": "Generic-Type Linked Lists with void Pointers and memcpy",
+      "source": "stackoverflow",
+      "url": "https://stackoverflow.com/questions/80019187/generic-type-linked-lists-with-void-pointers-and-memcpy",
+      "score": 0.2,
+      "traffic": "139 views",
+      "category": "tech",
+      "metadata": {
+        "tags": [
+          "c",
+          "pointers",
+          "linked-list",
+          "game-development",
+          "game-engine"
+        ],
+        "answer_count": 3,
+        "is_answered": true,
+        "owner": "Perry"
       }
     },
     {
       "keyword": "Why do my training and testing DataFrames have different columns after using pd.get_dummies()?",
       "source": "stackoverflow",
       "url": "https://stackoverflow.com/questions/80019232/why-do-my-training-and-testing-dataframes-have-different-columns-after-using-pd",
-      "score": 0.2,
-      "traffic": "46 views",
+      "score": 0.4,
+      "traffic": "64 views",
       "category": "tech",
       "metadata": {
         "tags": [
@@ -530,8 +627,63 @@
           "scikit-learn"
         ],
         "answer_count": 1,
-        "is_answered": false,
+        "is_answered": true,
         "owner": "Abhinav kumar"
+      }
+    },
+    {
+      "keyword": "Which is the best way to use Google Sans on my Android Compose app?",
+      "source": "stackoverflow",
+      "url": "https://stackoverflow.com/questions/80019200/which-is-the-best-way-to-use-google-sans-on-my-android-compose-app",
+      "score": 0,
+      "traffic": "44 views",
+      "category": "tech",
+      "metadata": {
+        "tags": [
+          "android",
+          "material-ui",
+          "fonts",
+          "android-jetpack-compose",
+          "material-design"
+        ],
+        "answer_count": 0,
+        "is_answered": false,
+        "owner": "Miguel Soto"
+      }
+    },
+    {
+      "keyword": "defineSitemapSchema Loop Image Error Nuxt Content, Nuxt Seo",
+      "source": "stackoverflow",
+      "url": "https://stackoverflow.com/questions/80019213/definesitemapschema-loop-image-error-nuxt-content-nuxt-seo",
+      "score": 0.0,
+      "traffic": "28 views",
+      "category": "tech",
+      "metadata": {
+        "tags": [
+          "nuxt.js",
+          "nuxt-content"
+        ],
+        "answer_count": 1,
+        "is_answered": true,
+        "owner": "Kertonli"
+      }
+    },
+    {
+      "keyword": "Is it possible to get a pointer to the current function using a macro in C?",
+      "source": "stackoverflow",
+      "url": "https://stackoverflow.com/questions/80019118/is-it-possible-to-get-a-pointer-to-the-current-function-using-a-macro-in-c",
+      "score": 1.4,
+      "traffic": "406 views",
+      "category": "tech",
+      "metadata": {
+        "tags": [
+          "c",
+          "function",
+          "macros"
+        ],
+        "answer_count": 4,
+        "is_answered": true,
+        "owner": "p1xel12"
       }
     },
     {
@@ -539,7 +691,7 @@
       "source": "stackoverflow",
       "url": "https://stackoverflow.com/questions/80019229/how-to-git-revert-with-a-dirty-tree-unstaged-changes",
       "score": 0,
-      "traffic": "37 views",
+      "traffic": "49 views",
       "category": "tech",
       "metadata": {
         "tags": [
@@ -552,146 +704,7 @@
       }
     },
     {
-      "keyword": "Trying to write a console app in Kotlin, getting errors",
-      "source": "stackoverflow",
-      "url": "https://stackoverflow.com/questions/80019231/trying-to-write-a-console-app-in-kotlin-getting-errors",
-      "score": 0,
-      "traffic": "35 views",
-      "category": "tech",
-      "metadata": {
-        "tags": [
-          "android-studio"
-        ],
-        "answer_count": 0,
-        "is_answered": false,
-        "owner": "Neil"
-      }
-    },
-    {
-      "keyword": "Converting any PDF to PDF/X-4 format in a FOSS workflow",
-      "source": "stackoverflow",
-      "url": "https://stackoverflow.com/questions/80019214/converting-any-pdf-to-pdf-x-4-format-in-a-foss-workflow",
-      "score": 0,
-      "traffic": "31 views",
-      "category": "tech",
-      "metadata": {
-        "tags": [
-          "pdf",
-          "printing",
-          "open-source",
-          "ghostscript",
-          "cmyk"
-        ],
-        "answer_count": 0,
-        "is_answered": false,
-        "owner": "pee-j"
-      }
-    },
-    {
-      "keyword": "How to make an element ignore overflow:hidden property of a higher-level ancestor",
-      "source": "stackoverflow",
-      "url": "https://stackoverflow.com/questions/80019216/how-to-make-an-element-ignore-overflowhidden-property-of-a-higher-level-ancesto",
-      "score": 0.0,
-      "traffic": "65 views",
-      "category": "tech",
-      "metadata": {
-        "tags": [
-          "html",
-          "css"
-        ],
-        "answer_count": 2,
-        "is_answered": false,
-        "owner": "JacaneU"
-      }
-    },
-    {
-      "keyword": "CreateProcessWithTokenW fails with Access Denied",
-      "source": "stackoverflow",
-      "url": "https://stackoverflow.com/questions/80019185/createprocesswithtokenw-fails-with-access-denied",
-      "score": 0.0,
-      "traffic": "52 views",
-      "category": "tech",
-      "metadata": {
-        "tags": [
-          "winapi",
-          "impersonation",
-          "createprocess"
-        ],
-        "answer_count": 1,
-        "is_answered": false,
-        "owner": "Steatoda"
-      }
-    },
-    {
-      "keyword": "defineSitemapSchema Loop Image Error Nuxt Content, Nuxt Seo",
-      "source": "stackoverflow",
-      "url": "https://stackoverflow.com/questions/80019213/definesitemapschema-loop-image-error-nuxt-content-nuxt-seo",
-      "score": 0.0,
-      "traffic": "22 views",
-      "category": "tech",
-      "metadata": {
-        "tags": [
-          "nuxt.js",
-          "nuxt-content"
-        ],
-        "answer_count": 0,
-        "is_answered": false,
-        "owner": "Kertonli"
-      }
-    },
-    {
-      "keyword": "retrieving all comments on posts",
-      "source": "stackoverflow",
-      "url": "https://stackoverflow.com/questions/80019218/retrieving-all-comments-on-posts",
-      "score": 0,
-      "traffic": "43 views",
-      "category": "tech",
-      "metadata": {
-        "tags": [
-          "laravel",
-          "vue.js"
-        ],
-        "answer_count": 0,
-        "is_answered": false,
-        "owner": "BAYA"
-      }
-    },
-    {
-      "keyword": "Android 12 - location permission",
-      "source": "stackoverflow",
-      "url": "https://stackoverflow.com/questions/80019215/android-12-location-permission",
-      "score": 0.2,
-      "traffic": "28 views",
-      "category": "tech",
-      "metadata": {
-        "tags": [
-          "android",
-          "permissions"
-        ],
-        "answer_count": 0,
-        "is_answered": false,
-        "owner": "Paul Queen Soft"
-      }
-    },
-    {
-      "keyword": "Understanding ESP32S3 progmem",
-      "source": "stackoverflow",
-      "url": "https://stackoverflow.com/questions/80019211/understanding-esp32s3-progmem",
-      "score": 0.0,
-      "traffic": "62 views",
-      "category": "tech",
-      "metadata": {
-        "tags": [
-          "c++",
-          "esp32"
-        ],
-        "answer_count": 0,
-        "is_answered": false,
-        "owner": "Hokahonay"
-      }
-    },
-    {
-      "keyword": "uga score",
+      "keyword": "demond williams",
       "source": "google_trends",
       "url": "https://trends.google.com/trending?geo=",
       "score": 10.0,
@@ -700,294 +713,294 @@
       "metadata": {
         "news": [
           {
-            "title": "Cincinnati 'not satisfied' after 83-81 win over Georgia in Orlando",
-            "url": "https://247sports.com/college/cincinnati/article/cincinnati-not-satisfied-after-83-81-win-over-georgia-in-orlando-293350593/",
-            "source": "247Sports"
-          },
-          {
-            "title": "Georgia basketball suffers first loss as late-game magic runs out against Cincinnati",
-            "url": "https://www.dawgnation.com/football/georgia-basketball-suffers-first-loss-late-game-magic-runs-out-against-cincinnati/MHU3RURVKJDTDH3JTMDTIVF4MI/",
-            "source": "DawgNation"
-          },
-          {
-            "title": "Cincinnati Bearcats beat Georgia in 1st game of ESPN Invitational",
-            "url": "https://www.cincinnati.com/story/sports/college/university-of-cincinnati/2026/11/26/uc-bearcats-thanksgiving-celebrated-with-win-georgia/92950874007/",
-            "source": "Cincinnati Enquirer"
-          }
-        ],
-        "geo": ""
-      }
-    },
-    {
-      "keyword": "jason witten",
-      "source": "google_trends",
-      "url": "https://trends.google.com/trending?geo=",
-      "score": 10.0,
-      "traffic": "500+",
-      "category": "",
-      "metadata": {
-        "news": [
-          {
-            "title": "‘Will Be the Top Target’ — Analyst Speculates on Cowboys Pursuing 11-Time Pro Bowler As HC Brian Schottenheimer’s Replacement",
-            "url": "https://sports.yahoo.com/nfl/articles/top-target-analyst-speculates-cowboys-044832962.html",
-            "source": "Yahoo Sports"
-          },
-          {
-            "title": "Game Primer: OU at Missouri - University of Oklahoma",
-            "url": "https://soonersports.com/news/2026/11/27/football-game-primer-ou-at-missouri",
-            "source": "Soonersports.com"
-          },
-          {
-            "title": "OU football vs Missouri live updates: Tigers take early lead after John Mateer INT",
-            "url": "https://www.oklahoman.com/story/sports/college/sooners/2026/11/28/oklahoma-missouri-game-score-live-updates-highlights-college-football-week-13--live/92993907007/",
-            "source": "The Oklahoman"
-          }
-        ],
-        "geo": ""
-      }
-    },
-    {
-      "keyword": "bob chesney",
-      "source": "google_trends",
-      "url": "https://trends.google.com/trending?geo=",
-      "score": 20.0,
-      "traffic": "1000+",
-      "category": "",
-      "metadata": {
-        "news": [
-          {
-            "title": "Bob Chesney Has UCLA Football Ready To 'Dream Crazy'",
-            "url": "https://www.foxsports.com/stories/college-football/bob-chesney-ucla-dream-crazy",
-            "source": "FOX Sports"
-          },
-          {
-            "title": "Lincoln Riley keeps landing 5-stars and Bob Chesney keeps winning games as the showdown arrives",
-            "url": "https://www.on3.com/rivals/news/lincoln-riley-keeps-landing-five-stars-and-bob-chesney-keeps-winning-games-as-the-showdown-arrives/",
-            "source": "On3"
-          },
-          {
-            "title": "Watch Inside Bob Chesney's culture-building at UCLA - Big Noon Kickoff",
-            "url": "https://www.fox.com/watch/clip/fmc-ry0o7ekd5gpmrku0/inside-bob-chesney-s-culture-building-at-ucla",
-            "source": "FOX One"
-          }
-        ],
-        "geo": ""
-      }
-    },
-    {
-      "keyword": "new england - philadelphia",
-      "source": "google_trends",
-      "url": "https://trends.google.com/trending?geo=",
-      "score": 10.0,
-      "traffic": "500+",
-      "category": "",
-      "metadata": {
-        "news": [
-          {
-            "title": "New England Revolution can eliminate Philadelphia Union in Game 2 of playoffs",
-            "url": "https://www.wcvb.com/article/new-england-revolution-philadelphia-union-game-2-playoffs/74536636",
-            "source": "WCVB"
-          },
-          {
-            "title": "Eastern Conference: What we learned in Game 1 & what comes next",
-            "url": "https://www.mlssoccer.com/playoffs/2026/news/eastern-conference-what-we-learned-game-1-what-comes-next-2026-mls-cup-playoffs",
-            "source": "MLSsoccer.com"
-          },
-          {
-            "title": "Watch Revolution vs. Union Game 2 today and save with this Black Friday streaming deal",
-            "url": "https://www.cleveland.com/tv/2026/11/watch-revolution-vs-union-game-2-today-with-this-black-friday-streaming-deal.html",
-            "source": "Cleveland.com"
-          }
-        ],
-        "geo": ""
-      }
-    },
-    {
-      "keyword": "magic vs wizards",
-      "source": "google_trends",
-      "url": "https://trends.google.com/trending?geo=",
-      "score": 100,
-      "traffic": "10000+",
-      "category": "",
-      "metadata": {
-        "news": [
-          {
-            "title": "Preview: Wizards host Magic on Saturday",
-            "url": "https://www.bulletsforever.com/washington-wizards-preview/74394/washington-wizards-orlando-magic-nba-game-preview",
-            "source": "Bullets Forever"
-          },
-          {
-            "title": "Black & Porter's Status for Magic-Wizards: Injuries, Odds, How to Watch & Starters",
-            "url": "https://sports.yahoo.com/nba/articles/black-porters-status-magic-wizards-164552222.html",
-            "source": "Yahoo Sports"
-          },
-          {
-            "title": "Orlando Magic vs Washington Wizards Prediction, Picks & Odds | NBA Saturday",
-            "url": "https://www.sportsgambler.com/betting-tips/basketball/orlando-magic-vs-washington-wizards-prediction-odds-6019897/",
-            "source": "Sportsgambler"
-          }
-        ],
-        "geo": ""
-      }
-    },
-    {
-      "keyword": "gunner stockton",
-      "source": "google_trends",
-      "url": "https://trends.google.com/trending?geo=",
-      "score": 40.0,
-      "traffic": "2000+",
-      "category": "",
-      "metadata": {
-        "news": [
-          {
-            "title": "Gunner Stockton Leads the Nation in Passer Efficiency... So Why Is He Being Ignored?",
-            "url": "https://www.kvue.com/video/sports/locked-on/lo-atlanta/locked-on-bulldogs-hit/gunner-stockton-leads-the-nation-in-passer-efficiency-so-why-is-he-being-ignored/535-337f12aa-5d86-4a22-a11f-92a7f7117b5f",
-            "source": "KVUE"
-          },
-          {
-            "title": "2026 Heisman Poll Week 12",
-            "url": "https://sports.yahoo.com/college-football/articles/2026-heisman-poll-week-12-140014981.html",
-            "source": "Yahoo Sports"
-          },
-          {
-            "title": "Gunner Stockton's Heisman Trophy Odds Slip - Can Georgia Quarterback Make Late Push?",
-            "url": "https://www.si.com/college/georgia/gunner-stockton-s-heisman-trophy-odds-slip-can-georgia-quarterback-make-late-push-01m80wg0fnz0",
-            "source": "Sports Illustrated"
-          }
-        ],
-        "geo": ""
-      }
-    },
-    {
-      "keyword": "nate frazier",
-      "source": "google_trends",
-      "url": "https://trends.google.com/trending?geo=",
-      "score": 20.0,
-      "traffic": "1000+",
-      "category": "",
-      "metadata": {
-        "news": [
-          {
-            "title": "Georgia RB Nate Frazier suffers injury on opening drive against Georgia Tech",
-            "url": "https://247sports.com/college/georgia/article/nate-frazier-injury-update-georgia-bulldogs-georgia-tech-football-2026-293480624/",
-            "source": "247Sports"
-          },
-          {
-            "title": "BREAKING: Georgia Football Star Nate Frazier Leaves Georgia Tech Game With Injury",
-            "url": "https://www.si.com/college/georgia/breaking-georgia-football-star-nate-frazier-leaves-georgia-tech-game-with-injury-01m8j00v7h3h",
-            "source": "Sports Illustrated"
-          },
-          {
-            "title": "Georgia Bulldogs running back Nate Frazier suffers apparent left leg injury",
-            "url": "https://www.atlantanewsfirst.com/2026/11/28/georgia-bulldogs-running-back-nate-frazier-suffers-apparent-left-leg-injury/",
-            "source": "Atlanta News First"
-          }
-        ],
-        "geo": ""
-      }
-    },
-    {
-      "keyword": "harper murray",
-      "source": "google_trends",
-      "url": "https://trends.google.com/trending?geo=",
-      "score": 20.0,
-      "traffic": "1000+",
-      "category": "",
-      "metadata": {
-        "news": [
-          {
-            "title": "Nebraska Volleyball Roster Tracker: Additions, Departures & Updated Roster for 2027",
-            "url": "https://www.si.com/college/nebraska/volleyball/nebraska-volleyball-roster-tracker-additions-departures-updated-roster-for-2027",
-            "source": "Sports Illustrated"
-          },
-          {
-            "title": "Husker volleyball star Harper Murray to return for fifth season at Nebraska",
-            "url": "https://www.ketv.com/article/nebraska-volleyball-harper-murray-to-return/74554891",
-            "source": "KETV"
-          },
-          {
-            "title": "Husker Volleyball star Harper Murray returning for 2027 season",
-            "url": "https://nebraska.tv/sports/national/husker-volleyball-star-harper-murray-returning-for-2027-season",
-            "source": "KHGI"
-          }
-        ],
-        "geo": ""
-      }
-    },
-    {
-      "keyword": "seiya suzuki",
-      "source": "google_trends",
-      "url": "https://trends.google.com/trending?geo=",
-      "score": 10.0,
-      "traffic": "500+",
-      "category": "",
-      "metadata": {
-        "news": [
-          {
-            "title": "New Yankees Rumors on Surprise Seiya Suzuki Pursuit amid Padres Buzz in MLB Free Agency",
-            "url": "https://bleacherreport.com/articles/25538557-new-yankees-rumors-surprise-seiya-suzuki-pursuit-amid-padres-buzz-mlb-free-agency",
-            "source": "Bleacher Report"
-          },
-          {
-            "title": "The latest on reported Mariners free agent target Seiya Suzuki",
-            "url": "https://sports.mynorthwest.com/mlb/seattle-mariners/the-latest-seiya-suzuki-seattle-mariners-free-agency",
-            "source": "Seattle Sports"
-          },
-          {
-            "title": "Blue Jays are 'ideal landing spot' for Cubs 26-HR free agent despite Jazz Chisholm Jr.",
-            "url": "https://sports.yahoo.com/mlb/articles/blue-jays-ideal-landing-spot-164011612.html",
-            "source": "Yahoo Sports"
-          }
-        ],
-        "geo": ""
-      }
-    },
-    {
-      "keyword": "is anthony davis playing tonight",
-      "source": "google_trends",
-      "url": "https://trends.google.com/trending?geo=",
-      "score": 10.0,
-      "traffic": "500+",
-      "category": "",
-      "metadata": {
-        "news": [
-          {
-            "title": "WAS start Young, George, Dybantsa, Coulibaly, Sarr",
-            "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/was-start-young-george-dybantsa-coulibaly-sarr",
+            "title": "Williams Jr. finds Roebuck to put Huskies ahead",
+            "url": "https://www.nbcsports.com/watch/college-football/demond-williams-jr-finds-dezmen-roebuck-to-put-huskies-ahead",
             "source": "NBC Sports"
           },
           {
-            "title": "Anthony Davis added to injury list due to illness",
-            "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/11/28/anthony-davis-added-to-injury-list-due-to-illness/92996374007/",
-            "source": "HoopsHype"
+            "title": "Williams Jr. finds Roebuck to put Huskies ahead",
+            "url": "https://sports.yahoo.com/general/videos/williams-jr-finds-roebuck-put-014522884.html",
+            "source": "Yahoo Sports"
           },
           {
-            "title": "Anthony Davis (illness) ruled out Saturday",
-            "url": "https://www.fantasypros.com/nba/news/623152/anthony-davis-illness-ruled-out-saturday.php",
-            "source": "FantasyPros"
+            "title": "Photos: Washington Huskies take on Oregon Ducks",
+            "url": "https://www.seattletimes.com/sports/washington-huskies-football/photos-washington-huskies-take-on-oregon-ducks-2/",
+            "source": "The Seattle Times"
           }
         ],
         "geo": ""
       }
     },
     {
-      "keyword": "Joe Milton",
-      "source": "wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Joe_Milton",
-      "score": 3.9,
-      "traffic": "385,182 views",
-      "category": "knowledge",
+      "keyword": "ice",
+      "source": "google_trends",
+      "url": "https://trends.google.com/trending?geo=",
+      "score": 10.0,
+      "traffic": "500+",
+      "category": "",
       "metadata": {
-        "project": "en.wikipedia",
-        "rank": 4
+        "news": [
+          {
+            "title": "US civil rights group challenges ICE subpoenas as attack on speech",
+            "url": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech",
+            "source": "Al Jazeera"
+          },
+          {
+            "title": "Trump admin sued over bid to unmask ICE critics, including one who wrote 'I want to kill ICE'",
+            "url": "https://www.foxnews.com/politics/trump-admin-sued-bid-unmask-ice-critics-including-one-who-wrote-i-want-kill-ice",
+            "source": "Fox News"
+          },
+          {
+            "title": "ACLU seeks court order blocking Trump administration's efforts to unmask ICE critics on social media",
+            "url": "https://www.wsbradio.com/news/politics/aclu-seeks-court/E3PRWKCOMI3PRNESKBEMMGXMLQ/",
+            "source": "95.5 WSB"
+          }
+        ],
+        "geo": ""
       }
     },
     {
-      "keyword": ".xxx",
+      "keyword": "lakenheath",
+      "source": "google_trends",
+      "url": "https://trends.google.com/trending?geo=",
+      "score": 10.0,
+      "traffic": "500+",
+      "category": "",
+      "metadata": {
+        "news": [
+          {
+            "title": "US military repelled drones at RAF base",
+            "url": "https://www.ft.com/content/57795d58-2b9e-45cb-81e3-6c63aee434a4?syn-25a6b1a6=1",
+            "source": "Financial Times"
+          },
+          {
+            "title": "US forces reportedly repel suspected Iranian drone incursion at British air base",
+            "url": "https://www.foxnews.com/world/us-forces-repel-suspected-iranian-drone-incursion-british-air-base",
+            "source": "Fox News"
+          },
+          {
+            "title": "U.S. repelled drone incursion at British air base",
+            "url": "https://www.washingtonpost.com/world/2026/11/28/us-military-repelled-drone-incursion-british-air-base/",
+            "source": "The Washington Post"
+          }
+        ],
+        "geo": ""
+      }
+    },
+    {
+      "keyword": "pascal siakam",
+      "source": "google_trends",
+      "url": "https://trends.google.com/trending?geo=",
+      "score": 10.0,
+      "traffic": "500+",
+      "category": "",
+      "metadata": {
+        "news": [
+          {
+            "title": "Pacers' Pascal Siakam: Struggles mightily in blowout loss",
+            "url": "https://www.cbssports.com/fantasy/basketball/news/pacers-pascal-siakam-struggles-mightily-in-blowout-loss/",
+            "source": "CBS Sports"
+          },
+          {
+            "title": "Pascal Siakam struggles in loss to 76ers",
+            "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-27/pascal-siakam-struggles-in-loss-to-76ers",
+            "source": "NBC Sports"
+          },
+          {
+            "title": "Pascal Siakam News: Struggles mightily in blowout loss",
+            "url": "https://www.rotowire.com/basketball/headlines/pascal-siakam-news-struggles-mightily-in-blowout-loss-541330",
+            "source": "RotoWire"
+          }
+        ],
+        "geo": ""
+      }
+    },
+    {
+      "keyword": "946 wwe",
+      "source": "google_trends",
+      "url": "https://trends.google.com/trending?geo=",
+      "score": 10.0,
+      "traffic": "500+",
+      "category": "",
+      "metadata": {
+        "news": [
+          {
+            "title": "Will Naomi Return at WWE Survivor Series to Help The Bloodline Against 946?",
+            "url": "https://athlonsports.com/wrestling/will-naomi-return-wwe-survivor-series-help-bloodline-946",
+            "source": "Athlon Sports"
+          },
+          {
+            "title": "Jacob Fatu, Becky Lynch and Most Likely Heel and Face Turns at WWE Survivor Series: WarGames 2026",
+            "url": "https://bleacherreport.com/articles/25535848-jacob-fatu-becky-lynch-and-most-likely-heel-and-face-turns-wwe-survivor-series-wargames-2026",
+            "source": "Bleacher Report"
+          },
+          {
+            "title": "The 946 vow to take everything from The Bloodline: Raw highlights, Nov. 23, 2026",
+            "url": "https://www.wwe.com/videos/the-946-vow-to-take-everything-from-the-bloodline-raw-highlights-nov-23-2026",
+            "source": "WWE"
+          }
+        ],
+        "geo": ""
+      }
+    },
+    {
+      "keyword": "kel'el ware",
+      "source": "google_trends",
+      "url": "https://trends.google.com/trending?geo=",
+      "score": 10.0,
+      "traffic": "500+",
+      "category": "",
+      "metadata": {
+        "news": [
+          {
+            "title": "Bucks' Kel'el Ware: Dominates glass in loss",
+            "url": "https://www.cbssports.com/fantasy/basketball/news/bucks-kelel-ware-dominates-glass-in-loss/",
+            "source": "CBS Sports"
+          },
+          {
+            "title": "Dunk by Kel'el Ware",
+            "url": "https://www.nba.com/watch/video/dunk-by-kelel-ware-31",
+            "source": "NBA.com"
+          },
+          {
+            "title": "Kel'el Ware gets the basket plus the foul",
+            "url": "https://www.espn.in/video/clip/_/id/50600682/kelel-ware-gets-basket-plus-foul",
+            "source": "ESPN India"
+          }
+        ],
+        "geo": ""
+      }
+    },
+    {
+      "keyword": "the rookie north",
+      "source": "google_trends",
+      "url": "https://trends.google.com/trending?geo=",
+      "score": 20.0,
+      "traffic": "1000+",
+      "category": "",
+      "metadata": {
+        "news": [
+          {
+            "title": "Hit TV show spinoff spotted filming in downtown Vancouver",
+            "url": "https://dailyhive.com/vancouver/the-rookie-north-filming-vancouver",
+            "source": "Daily Hive"
+          },
+          {
+            "title": "The Rookie's Expansion Series Officially Caps Off 2026 With The Best News",
+            "url": "https://screenrant.com/the-rookie-north-season-1-production-wrap-best-news/",
+            "source": "ScreenRant"
+          },
+          {
+            "title": "The Rookie: North - Season 1 - Promo",
+            "url": "https://www.flicks.com.au/trailer/the-rookie-north-season-1/50567/tv/",
+            "source": "Flicks.com.au"
+          }
+        ],
+        "geo": ""
+      }
+    },
+    {
+      "keyword": "jey uso",
+      "source": "google_trends",
+      "url": "https://trends.google.com/trending?geo=",
+      "score": 20.0,
+      "traffic": "1000+",
+      "category": "",
+      "metadata": {
+        "news": [
+          {
+            "title": "WATCH: Jey Uso & Jaida Parker Spotted Kissing Before 946 vs. Bloodline at Survivor Series",
+            "url": "https://www.yahoo.com/entertainment/articles/watch-jey-uso-jaida-parker-023827335.html",
+            "source": "Yahoo"
+          },
+          {
+            "title": "Are Jey Uso & Jaida Parker Dating Each Other? Here's Everything You Need to Know Behind the Scenes",
+            "url": "https://athlonsports.com/wrestling/are-jey-uso-jaida-parker-dating-heres-everything-you-need-to-know",
+            "source": "Athlon Sports"
+          },
+          {
+            "title": "Jey Uso Defends Privacy After Video of Him Kissing Jaida Parker Surfaces Online",
+            "url": "https://www.aol.com/articles/jey-uso-defends-privacy-video-184417000.html",
+            "source": "AOL.com"
+          }
+        ],
+        "geo": ""
+      }
+    },
+    {
+      "keyword": "hunting wives season 3",
+      "source": "google_trends",
+      "url": "https://trends.google.com/trending?geo=",
+      "score": 20.0,
+      "traffic": "1000+",
+      "category": "",
+      "metadata": {
+        "news": [
+          {
+            "title": "The Hunting Wives Season 2 Ending Explained: What Happens to Sophie and Margo?",
+            "url": "https://www.netflix.com/tudum/articles/the-hunting-wives-season-2-ending-explained",
+            "source": "Netflix"
+          },
+          {
+            "title": "‘The Hunting Wives’ star-crossed lovers return for murder, mayhem and twists in Season 2",
+            "url": "https://www.latimes.com/entertainment-arts/tv/story/2026-11-27/the-hunting-wives-season-2-malin-akerman-brittany-snow",
+            "source": "Los Angeles Times"
+          },
+          {
+            "title": "What 'The Hunting Wives' Understands About How to Make Addictive TV",
+            "url": "https://time.com/article/2026/11/26/what-makes-the-hunting-wives-addictive-tv/",
+            "source": "Time Magazine"
+          }
+        ],
+        "geo": ""
+      }
+    },
+    {
+      "keyword": "myles turner",
+      "source": "google_trends",
+      "url": "https://trends.google.com/trending?geo=",
+      "score": 20.0,
+      "traffic": "1000+",
+      "category": "",
+      "metadata": {
+        "news": [
+          {
+            "title": "Bucks center Myles Turner leaves Thunder game early with knee injury",
+            "url": "https://sports.yahoo.com/nba/articles/bucks-center-myles-turner-leaves-024312617.html",
+            "source": "Yahoo Sports"
+          },
+          {
+            "title": "Damian Lillard (calf) remains out Sunday vs. NOR",
+            "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-11-28/damian-lillard-calf-remains-out-sunday-vs-nor",
+            "source": "NBC Sports"
+          },
+          {
+            "title": "Kyle Kuzma Injury: Won't play Thursday",
+            "url": "https://www.rotowire.com/basketball/headlines/kyle-kuzma-injury-wont-play-thursday-540026",
+            "source": "RotoWire"
+          }
+        ],
+        "geo": ""
+      }
+    },
+    {
+      "keyword": "Bronson Reed",
       "source": "wikipedia",
-      "url": "https://en.wikipedia.org/wiki/.xxx",
-      "score": 2.5,
-      "traffic": "249,819 views",
+      "url": "https://en.wikipedia.org/wiki/Bronson_Reed",
+      "score": 7.1,
+      "traffic": "705,423 views",
+      "category": "knowledge",
+      "metadata": {
+        "project": "en.wikipedia",
+        "rank": 2
+      }
+    },
+    {
+      "keyword": "Archaic smile",
+      "source": "wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Archaic_smile",
+      "score": 2.6,
+      "traffic": "262,694 views",
       "category": "knowledge",
       "metadata": {
         "project": "en.wikipedia",
@@ -998,8 +1011,8 @@
       "keyword": "Ramayana: Part 1",
       "source": "wikipedia",
       "url": "https://en.wikipedia.org/wiki/Ramayana:_Part_1",
-      "score": 2.3,
-      "traffic": "229,774 views",
+      "score": 2.5,
+      "traffic": "248,713 views",
       "category": "knowledge",
       "metadata": {
         "project": "en.wikipedia",
@@ -1007,11 +1020,11 @@
       }
     },
     {
-      "keyword": "Deaths in 2026",
+      "keyword": ".xxx",
       "source": "wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-      "score": 1.3,
-      "traffic": "127,653 views",
+      "url": "https://en.wikipedia.org/wiki/.xxx",
+      "score": 2.4,
+      "traffic": "237,541 views",
       "category": "knowledge",
       "metadata": {
         "project": "en.wikipedia",
@@ -1019,11 +1032,11 @@
       }
     },
     {
-      "keyword": "Mason Rudolph (American football)",
+      "keyword": "P. J. Gallagher (comedian)",
       "source": "wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Mason_Rudolph_(American_football)",
-      "score": 1.2,
-      "traffic": "117,924 views",
+      "url": "https://en.wikipedia.org/wiki/P._J._Gallagher_(comedian)",
+      "score": 1.6,
+      "traffic": "156,034 views",
       "category": "knowledge",
       "metadata": {
         "project": "en.wikipedia",
@@ -1034,8 +1047,8 @@
       "keyword": "Elizabeth Holmes",
       "source": "wikipedia",
       "url": "https://en.wikipedia.org/wiki/Elizabeth_Holmes",
-      "score": 1.2,
-      "traffic": "117,706 views",
+      "score": 1.5,
+      "traffic": "147,420 views",
       "category": "knowledge",
       "metadata": {
         "project": "en.wikipedia",
@@ -1043,11 +1056,11 @@
       }
     },
     {
-      "keyword": "List of highest-grossing Indian films",
+      "keyword": "Survivor Series: WarGames (2026)",
       "source": "wikipedia",
-      "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films",
-      "score": 1.2,
-      "traffic": "116,885 views",
+      "url": "https://en.wikipedia.org/wiki/Survivor_Series:_WarGames_(2026)",
+      "score": 1.4,
+      "traffic": "142,922 views",
       "category": "knowledge",
       "metadata": {
         "project": "en.wikipedia",
@@ -1055,11 +1068,11 @@
       }
     },
     {
-      "keyword": "Ansel Adams",
+      "keyword": "List of highest-grossing Indian films",
       "source": "wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Ansel_Adams",
-      "score": 1.1,
-      "traffic": "111,201 views",
+      "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films",
+      "score": 1.4,
+      "traffic": "140,754 views",
       "category": "knowledge",
       "metadata": {
         "project": "en.wikipedia",
@@ -1067,11 +1080,11 @@
       }
     },
     {
-      "keyword": "Aaron Rodgers",
+      "keyword": "Jess Wilson",
       "source": "wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Aaron_Rodgers",
-      "score": 1.1,
-      "traffic": "110,558 views",
+      "url": "https://en.wikipedia.org/wiki/Jess_Wilson",
+      "score": 1.4,
+      "traffic": "140,649 views",
       "category": "knowledge",
       "metadata": {
         "project": "en.wikipedia",
@@ -1079,11 +1092,11 @@
       }
     },
     {
-      "keyword": "Grand Theft Auto VI",
+      "keyword": "Deaths in 2026",
       "source": "wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Grand_Theft_Auto_VI",
-      "score": 1.1,
-      "traffic": "109,088 views",
+      "url": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+      "score": 1.3,
+      "traffic": "132,283 views",
       "category": "knowledge",
       "metadata": {
         "project": "en.wikipedia",
@@ -1091,11 +1104,11 @@
       }
     },
     {
-      "keyword": "The Hunger Games: Sunrise on the Reaping",
+      "keyword": "Ansel Adams",
       "source": "wikipedia",
-      "url": "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping",
-      "score": 1.0,
-      "traffic": "96,530 views",
+      "url": "https://en.wikipedia.org/wiki/Ansel_Adams",
+      "score": 1.3,
+      "traffic": "131,013 views",
       "category": "knowledge",
       "metadata": {
         "project": "en.wikipedia",
@@ -1103,11 +1116,11 @@
       }
     },
     {
-      "keyword": "You Can See Everything",
+      "keyword": "The Hunger Games: Sunrise on the Reaping",
       "source": "wikipedia",
-      "url": "https://en.wikipedia.org/wiki/You_Can_See_Everything",
-      "score": 1.0,
-      "traffic": "96,240 views",
+      "url": "https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping",
+      "score": 1.1,
+      "traffic": "112,349 views",
       "category": "knowledge",
       "metadata": {
         "project": "en.wikipedia",
@@ -1115,11 +1128,11 @@
       }
     },
     {
-      "keyword": "Marc Márquez",
+      "keyword": "You Can See Everything",
       "source": "wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Marc_Márquez",
-      "score": 0.9,
-      "traffic": "86,276 views",
+      "url": "https://en.wikipedia.org/wiki/You_Can_See_Everything",
+      "score": 1.1,
+      "traffic": "110,356 views",
       "category": "knowledge",
       "metadata": {
         "project": "en.wikipedia",
@@ -1127,11 +1140,11 @@
       }
     },
     {
-      "keyword": "Mike McCarthy",
+      "keyword": "2026 Victorian state election",
       "source": "wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Mike_McCarthy",
-      "score": 0.8,
-      "traffic": "84,922 views",
+      "url": "https://en.wikipedia.org/wiki/2026_Victorian_state_election",
+      "score": 1.1,
+      "traffic": "106,115 views",
       "category": "knowledge",
       "metadata": {
         "project": "en.wikipedia",
@@ -1139,11 +1152,11 @@
       }
     },
     {
-      "keyword": "Alice Walker",
+      "keyword": "The Feeling of Power",
       "source": "wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Alice_Walker",
-      "score": 0.8,
-      "traffic": "84,827 views",
+      "url": "https://en.wikipedia.org/wiki/The_Feeling_of_Power",
+      "score": 1.0,
+      "traffic": "104,480 views",
       "category": "knowledge",
       "metadata": {
         "project": "en.wikipedia",
@@ -1151,25 +1164,25 @@
       }
     },
     {
-      "keyword": "Trump renames AI \"Super Intelligence\"",
+      "keyword": "Van Hollen challenges Schumer",
       "source": "bluesky",
-      "url": "https://bsky.app/search?q=Trump renames AI \"Super Intelligence\"",
+      "url": "https://bsky.app/search?q=Van Hollen challenges Schumer",
       "score": 100,
       "traffic": "",
       "category": "social",
       "metadata": {
-        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4eb8c8d4267a"
+        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/5510cca87eba"
       }
     },
     {
-      "keyword": "Trump family crypto token crash",
+      "keyword": "Victoria holds state election",
       "source": "bluesky",
-      "url": "https://bsky.app/search?q=Trump family crypto token crash",
+      "url": "https://bsky.app/search?q=Victoria holds state election",
       "score": 95,
       "traffic": "",
       "category": "social",
       "metadata": {
-        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6cd529504917"
+        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c20eaa7789eb"
       }
     },
     {
@@ -1184,32 +1197,10 @@
       }
     },
     {
-      "keyword": "Macy's Thanksgiving Day Parade",
-      "source": "bluesky",
-      "url": "https://bsky.app/search?q=Macy's Thanksgiving Day Parade",
-      "score": 85,
-      "traffic": "",
-      "category": "social",
-      "metadata": {
-        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/049763533cfe"
-      }
-    },
-    {
-      "keyword": "Death of WWE's Bronson Reed",
-      "source": "bluesky",
-      "url": "https://bsky.app/search?q=Death of WWE's Bronson Reed",
-      "score": 80,
-      "traffic": "",
-      "category": "social",
-      "metadata": {
-        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2cc52c572630"
-      }
-    },
-    {
       "keyword": "Thanksgiving Day celebrations",
       "source": "bluesky",
       "url": "https://bsky.app/search?q=Thanksgiving Day celebrations",
-      "score": 75,
+      "score": 85,
       "traffic": "",
       "category": "social",
       "metadata": {
@@ -1217,10 +1208,54 @@
       }
     },
     {
+      "keyword": "Wolqotd royal lineage prompt",
+      "source": "bluesky",
+      "url": "https://bsky.app/search?q=Wolqotd royal lineage prompt",
+      "score": 80,
+      "traffic": "",
+      "category": "social",
+      "metadata": {
+        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6bd8e7fc9e70"
+      }
+    },
+    {
+      "keyword": "Regulators shut United Fidelity Bank",
+      "source": "bluesky",
+      "url": "https://bsky.app/search?q=Regulators shut United Fidelity Bank",
+      "score": 75,
+      "traffic": "",
+      "category": "social",
+      "metadata": {
+        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/cccc09d932b3"
+      }
+    },
+    {
+      "keyword": "Day to end violence against women",
+      "source": "bluesky",
+      "url": "https://bsky.app/search?q=Day to end violence against women",
+      "score": 70,
+      "traffic": "",
+      "category": "social",
+      "metadata": {
+        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c25fd7eded56"
+      }
+    },
+    {
+      "keyword": "Macy's Thanksgiving Day Parade",
+      "source": "bluesky",
+      "url": "https://bsky.app/search?q=Macy's Thanksgiving Day Parade",
+      "score": 65,
+      "traffic": "",
+      "category": "social",
+      "metadata": {
+        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/049763533cfe"
+      }
+    },
+    {
       "keyword": "Ohio State vs. Michigan",
       "source": "bluesky",
       "url": "https://bsky.app/search?q=Ohio State vs. Michigan",
-      "score": 70,
+      "score": 60,
       "traffic": "",
       "category": "social",
       "metadata": {
@@ -1228,36 +1263,14 @@
       }
     },
     {
-      "keyword": "Avengers: Doomsday fan theories",
+      "keyword": "Falcons part ways with Tua Tagovailoa",
       "source": "bluesky",
-      "url": "https://bsky.app/search?q=Avengers: Doomsday fan theories",
-      "score": 65,
-      "traffic": "",
-      "category": "social",
-      "metadata": {
-        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e8c214304f07"
-      }
-    },
-    {
-      "keyword": "\"Define cinema with a photo\" trend",
-      "source": "bluesky",
-      "url": "https://bsky.app/search?q=\"Define cinema with a photo\" trend",
-      "score": 60,
-      "traffic": "",
-      "category": "social",
-      "metadata": {
-        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/062b0da2c4f0"
-      }
-    },
-    {
-      "keyword": "Anthropic's Claude AI outage and use",
-      "source": "bluesky",
-      "url": "https://bsky.app/search?q=Anthropic's Claude AI outage and use",
+      "url": "https://bsky.app/search?q=Falcons part ways with Tua Tagovailoa",
       "score": 55,
       "traffic": "",
       "category": "social",
       "metadata": {
-        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c908fd3ad78d"
+        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9ef90910c9a3"
       }
     },
     {
@@ -1265,7 +1278,7 @@
       "source": "bluesky",
       "url": "at://did:plc:3guzzweuqraryl3rdkimjamk/app.bsky.feed.generator/for-you",
       "score": 100,
-      "traffic": "53955 likes",
+      "traffic": "53960 likes",
       "category": "feed",
       "metadata": {
         "type": "feed",
@@ -1278,7 +1291,7 @@
       "source": "bluesky",
       "url": "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.feed.generator/whats-hot",
       "score": 100,
-      "traffic": "39679 likes",
+      "traffic": "39680 likes",
       "category": "feed",
       "metadata": {
         "type": "feed",
@@ -1291,7 +1304,7 @@
       "source": "bluesky",
       "url": "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.feed.generator/with-friends",
       "score": 100,
-      "traffic": "41426 likes",
+      "traffic": "41425 likes",
       "category": "feed",
       "metadata": {
         "type": "feed",
@@ -1348,12 +1361,12 @@
       "keyword": "What If Every AI Model Was a Pokémon? I Built It.",
       "source": "devto",
       "url": "https://dev.to/ihssmaheel/what-if-every-ai-model-was-a-pokemon-i-built-it-48fl",
-      "score": 5.4,
-      "traffic": "27 reactions",
+      "score": 5.6,
+      "traffic": "28 reactions",
       "category": "tech",
       "metadata": {
         "id": 5137547,
-        "comments": 6,
+        "comments": 8,
         "author": "ihssmaheel",
         "tags": [
           "ai",
@@ -1391,7 +1404,7 @@
       "category": "tech",
       "metadata": {
         "id": 5137621,
-        "comments": 12,
+        "comments": 14,
         "author": "hanzla",
         "tags": [
           "discuss",
@@ -1402,21 +1415,21 @@
       }
     },
     {
-      "keyword": "Two Sisters Tinctures, Now in Motion: An AI Ad Made with Migoo",
+      "keyword": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
       "source": "devto",
-      "url": "https://dev.to/earlgreyhot1701d/two-sisters-tinctures-now-in-motion-an-ai-ad-made-with-migoo-3lo7",
-      "score": 4.8,
-      "traffic": "24 reactions",
+      "url": "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
+      "score": 4.2,
+      "traffic": "21 reactions",
       "category": "tech",
       "metadata": {
-        "id": 5135744,
+        "id": 5140828,
         "comments": 4,
         "author": "earlgreyhot1701d",
         "tags": [
           "ai",
-          "showdev",
-          "buildinpublic",
-          "antigravity"
+          "discuss",
+          "programming",
+          "beginners"
         ]
       }
     },
@@ -1440,25 +1453,6 @@
       }
     },
     {
-      "keyword": "Formal Verification, Pac-Man, and Me: 1 + 1 = 2. Until It's 255.",
-      "source": "devto",
-      "url": "https://dev.to/necoz/formal-verification-pac-man-and-me-1-1-2-until-its-255-55e5",
-      "score": 2.2,
-      "traffic": "11 reactions",
-      "category": "tech",
-      "metadata": {
-        "id": 5140828,
-        "comments": 1,
-        "author": "earlgreyhot1701d",
-        "tags": [
-          "ai",
-          "discuss",
-          "programming",
-          "beginners"
-        ]
-      }
-    },
-    {
       "keyword": "I put a ghost on Kiro's Approve button",
       "source": "devto",
       "url": "https://dev.to/aws-builders/i-put-a-ghost-on-kiros-approve-button-50l0",
@@ -1478,40 +1472,59 @@
       }
     },
     {
-      "keyword": "In Defense of the Software Factory",
-      "source": "devto",
-      "url": "https://dev.to/remojansen/in-defense-of-the-software-factory-48gf",
-      "score": 1.0,
-      "traffic": "5 reactions",
-      "category": "tech",
-      "metadata": {
-        "id": 5135826,
-        "comments": 8,
-        "author": "remojansen",
-        "tags": [
-          "ai",
-          "agents",
-          "softwarefactory",
-          "discuss"
-        ]
-      }
-    },
-    {
       "keyword": "Can AI agents maintain our software architecture documentation?",
       "source": "devto",
       "url": "https://dev.to/damcosset/can-ai-agents-maintain-our-software-architecture-documentation-2jli",
-      "score": 0.0,
-      "traffic": "0 reactions",
+      "score": 0.2,
+      "traffic": "1 reactions",
       "category": "tech",
       "metadata": {
         "id": 5134132,
-        "comments": 0,
+        "comments": 3,
         "author": "damcosset",
         "tags": [
           "ai",
           "tooling",
           "architecture",
           "productivity"
+        ]
+      }
+    },
+    {
+      "keyword": "I'm an AI engineer in Egypt. Here's what I've actually built.",
+      "source": "devto",
+      "url": "https://dev.to/ahmed_talaat/im-an-ai-engineer-in-egypt-heres-what-ive-actually-built-5cf",
+      "score": 0.4,
+      "traffic": "2 reactions",
+      "category": "tech",
+      "metadata": {
+        "id": 5141503,
+        "comments": 1,
+        "author": "ahmed_talaat",
+        "tags": [
+          "ai",
+          "machinelearning",
+          "showdev",
+          "career"
+        ]
+      }
+    },
+    {
+      "keyword": "Build a Portfolio That Opens Doors and Launch It as a Website with AI.",
+      "source": "devto",
+      "url": "https://dev.to/gdg/build-a-portfolio-that-opens-doors-and-launch-it-as-a-website-with-ai-2e2a",
+      "score": 0.4,
+      "traffic": "2 reactions",
+      "category": "tech",
+      "metadata": {
+        "id": 5139682,
+        "comments": 0,
+        "author": "ziad_elsayed_159",
+        "tags": [
+          "design",
+          "cloud",
+          "ai",
+          "portfolio"
         ]
       }
     },
@@ -1535,21 +1548,59 @@
       }
     },
     {
+      "keyword": "Day 94: A State File Is Not the Cloud and an Empty String That Deleted Something",
+      "source": "devto",
+      "url": "https://dev.to/ndcodes/day-94-a-state-file-is-not-the-cloud-and-an-empty-string-that-deleted-something-hia",
+      "score": 3.8,
+      "traffic": "19 reactions",
+      "category": "tech",
+      "metadata": {
+        "id": 5130114,
+        "comments": 7,
+        "author": "ndcodes",
+        "tags": [
+          "devops",
+          "terraform",
+          "azure",
+          "aws"
+        ]
+      }
+    },
+    {
       "keyword": "One Shell Command Kept Calling Itself Until My PC Froze: Stopping Known Mistakes with Claude Code Hooks",
       "source": "devto",
       "url": "https://dev.to/maruhana/one-shell-command-kept-calling-itself-until-my-pc-froze-stopping-known-mistakes-with-claude-code-59fj",
-      "score": 0.4,
-      "traffic": "2 reactions",
+      "score": 0.6,
+      "traffic": "3 reactions",
       "category": "tech",
       "metadata": {
         "id": 5136946,
-        "comments": 10,
+        "comments": 13,
         "author": "maruhana",
         "tags": [
           "ai",
           "claudecode",
           "bash",
           "windows"
+        ]
+      }
+    },
+    {
+      "keyword": "Point Claude Code at a Local Model With Ollama, in Its Own Worktree, With No API Bill",
+      "source": "devto",
+      "url": "https://dev.to/gabrielanhaia/point-claude-code-at-a-local-model-with-ollama-in-its-own-worktree-with-no-api-bill-3nf0",
+      "score": 0.8,
+      "traffic": "4 reactions",
+      "category": "tech",
+      "metadata": {
+        "id": 5139168,
+        "comments": 2,
+        "author": "gabrielanhaia",
+        "tags": [
+          "claudecode",
+          "ollama",
+          "ai",
+          "tutorial"
         ]
       }
     },
@@ -1573,53 +1624,15 @@
       }
     },
     {
-      "keyword": "C# 15 Unpacked: Closed Hierarchies, the Members-Only Club for Your Classes",
-      "source": "devto",
-      "url": "https://dev.to/georgekobaidze/c-15-unpacked-closed-hierarchies-the-members-only-club-for-your-classes-58dc",
-      "score": 3.6,
-      "traffic": "18 reactions",
-      "category": "tech",
-      "metadata": {
-        "id": 5135039,
-        "comments": 3,
-        "author": "georgekobaidze",
-        "tags": [
-          "microsoft",
-          "dotnet",
-          "csharp",
-          "programming"
-        ]
-      }
-    },
-    {
-      "keyword": "My AI agent said it was done. My Mac's fans disagreed.",
-      "source": "devto",
-      "url": "https://dev.to/zernonia/my-ai-agent-said-it-was-done-my-macs-fans-disagreed-3h8a",
-      "score": 0.2,
-      "traffic": "1 reactions",
-      "category": "tech",
-      "metadata": {
-        "id": 5137448,
-        "comments": 2,
-        "author": "zernonia",
-        "tags": [
-          "aicoding",
-          "claudecode",
-          "macos",
-          "developertools"
-        ]
-      }
-    },
-    {
       "keyword": "Atari Homebrew Awards Cancelled",
       "source": "lobsters",
       "url": "https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/",
-      "score": 10.0,
-      "traffic": "30 points",
+      "score": 14.3,
+      "traffic": "43 points",
       "category": "tech",
       "metadata": {
         "id": "3dinjq",
-        "comments": 16,
+        "comments": 20,
         "submitter": "sanqui",
         "tags": [
           "games",
@@ -1628,15 +1641,32 @@
       }
     },
     {
+      "keyword": "Knuth: Moratorium on Bug Reports",
+      "source": "lobsters",
+      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+      "score": 10.7,
+      "traffic": "32 points",
+      "category": "tech",
+      "metadata": {
+        "id": "xkvuyy",
+        "comments": 3,
+        "submitter": "reverendpaco",
+        "tags": [
+          "ai",
+          "art"
+        ]
+      }
+    },
+    {
       "keyword": "So, I rewrote my game in C3",
       "source": "lobsters",
       "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
-      "score": 10.3,
-      "traffic": "31 points",
+      "score": 11.3,
+      "traffic": "34 points",
       "category": "tech",
       "metadata": {
         "id": "8djplv",
-        "comments": 21,
+        "comments": 23,
         "submitter": "nemin",
         "tags": [
           "games",
@@ -1648,12 +1678,12 @@
       "keyword": "Native regions: a borrow-checked sublanguage inside Clojure",
       "source": "lobsters",
       "url": "https://yogthos.net/posts/2026-11-28-native-regions.html",
-      "score": 1.0,
-      "traffic": "3 points",
+      "score": 2.0,
+      "traffic": "6 points",
       "category": "tech",
       "metadata": {
         "id": "vx6ovd",
-        "comments": 1,
+        "comments": 3,
         "submitter": "Yogthos",
         "tags": [
           "clojure",
@@ -1662,15 +1692,31 @@
       }
     },
     {
+      "keyword": "Optimistic Update vs. Immediate Intent",
+      "source": "lobsters",
+      "url": "https://romshark.github.io/ux-immediate-intent/",
+      "score": 7.0,
+      "traffic": "21 points",
+      "category": "tech",
+      "metadata": {
+        "id": "brcqm7",
+        "comments": 3,
+        "submitter": "henvic",
+        "tags": [
+          "web"
+        ]
+      }
+    },
+    {
       "keyword": "A story about Minecraft, Bukkit, and the GPL (2020)",
       "source": "lobsters",
       "url": "https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl/",
-      "score": 10.7,
-      "traffic": "32 points",
+      "score": 13.3,
+      "traffic": "40 points",
       "category": "tech",
       "metadata": {
         "id": "rfgkyl",
-        "comments": 8,
+        "comments": 10,
         "submitter": "juliethefoxcoon",
         "tags": [
           "culture"
@@ -1678,11 +1724,27 @@
       }
     },
     {
+      "keyword": "Memory Tagging Extension (MTE) exploit mitigation for Mastodon",
+      "source": "lobsters",
+      "url": "https://yawn.net/blog/mte-for-mastodon/",
+      "score": 2.7,
+      "traffic": "8 points",
+      "category": "tech",
+      "metadata": {
+        "id": "r2bzy3",
+        "comments": 1,
+        "submitter": "lattera",
+        "tags": [
+          "security"
+        ]
+      }
+    },
+    {
       "keyword": "Why optimistic updates are corrosive",
       "source": "lobsters",
       "url": "https://datastar-instant-intent.ndyg.cross.stream/corrosive/",
-      "score": 15.7,
-      "traffic": "47 points",
+      "score": 17.0,
+      "traffic": "51 points",
       "category": "tech",
       "metadata": {
         "id": "amjski",
@@ -1697,12 +1759,12 @@
       "keyword": "Hard Drive pricing has gotten bad",
       "source": "lobsters",
       "url": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/",
-      "score": 23.3,
-      "traffic": "70 points",
+      "score": 25.0,
+      "traffic": "75 points",
       "category": "tech",
       "metadata": {
         "id": "96gu7o",
-        "comments": 26,
+        "comments": 29,
         "submitter": "drmorr",
         "tags": [
           "hardware"
@@ -1713,8 +1775,8 @@
       "keyword": "Objections to .php application being published on ICANN site",
       "source": "lobsters",
       "url": "https://pub.roddie.digital/3n3aavxi6hc2g",
-      "score": 18.3,
-      "traffic": "55 points",
+      "score": 19.3,
+      "traffic": "58 points",
       "category": "tech",
       "metadata": {
         "id": "d0phlt",
@@ -1726,34 +1788,18 @@
       }
     },
     {
-      "keyword": "Optimistic Update vs. Immediate Intent",
+      "keyword": "Rotating bios in Matrix",
       "source": "lobsters",
-      "url": "https://romshark.github.io/ux-immediate-intent/",
-      "score": 3.0,
-      "traffic": "9 points",
+      "url": "https://nexy.blog/2026/11/13/which-bio/",
+      "score": 2.3,
+      "traffic": "7 points",
       "category": "tech",
       "metadata": {
-        "id": "brcqm7",
-        "comments": 3,
-        "submitter": "henvic",
+        "id": "lxwds4",
+        "comments": 0,
+        "submitter": "gavinmorrow",
         "tags": [
-          "web"
-        ]
-      }
-    },
-    {
-      "keyword": "Memory Tagging Extension (MTE) exploit mitigation for Mastodon",
-      "source": "lobsters",
-      "url": "https://yawn.net/blog/mte-for-mastodon/",
-      "score": 1.0,
-      "traffic": "3 points",
-      "category": "tech",
-      "metadata": {
-        "id": "r2bzy3",
-        "comments": 1,
-        "submitter": "lattera",
-        "tags": [
-          "security"
+          "programming"
         ]
       }
     },
@@ -1761,8 +1807,8 @@
       "keyword": "Spotify September Outage: What we learnt",
       "source": "lobsters",
       "url": "https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt",
-      "score": 1.7,
-      "traffic": "5 points",
+      "score": 3.0,
+      "traffic": "9 points",
       "category": "tech",
       "metadata": {
         "id": "tz1uyv",
@@ -1774,36 +1820,34 @@
       }
     },
     {
-      "keyword": "Tiny Hat: a new Linux distro dedicated to retro gamedev",
+      "keyword": "BugStage - Git web server and discussions board for single-maintainers",
       "source": "lobsters",
-      "url": "https://roboticoverlords.org/tinyhat",
-      "score": 18.3,
-      "traffic": "55 points",
+      "url": "https://bugstage.dev",
+      "score": 0.7,
+      "traffic": "2 points",
       "category": "tech",
       "metadata": {
-        "id": "mbm7xw",
-        "comments": 8,
-        "submitter": "xyproto",
+        "id": "eri4yk",
+        "comments": 0,
+        "submitter": "telemachus",
         "tags": [
-          "games",
-          "linux",
-          "retrocomputing"
+          "vcs"
         ]
       }
     },
     {
-      "keyword": "The State of Allocators in 2026 - Finally Stabilised",
+      "keyword": "Subset Park: Shorthands",
       "source": "lobsters",
-      "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
-      "score": 20.3,
-      "traffic": "61 points",
+      "url": "https://blog.zdsmith.com/series/shorthands.html",
+      "score": 1.7,
+      "traffic": "5 points",
       "category": "tech",
       "metadata": {
-        "id": "u746hs",
-        "comments": 2,
-        "submitter": "fanf",
+        "id": "vvfww6",
+        "comments": 0,
+        "submitter": "LenFalken",
         "tags": [
-          "rust"
+          "performance"
         ]
       }
     },
@@ -1811,8 +1855,8 @@
       "keyword": "Odin's #soa Compared With ISPC",
       "source": "lobsters",
       "url": "https://odin-lang.org/news/soa-and-ispc/",
-      "score": 1.0,
-      "traffic": "3 points",
+      "score": 1.3,
+      "traffic": "4 points",
       "category": "tech",
       "metadata": {
         "id": "k0bkyg",
@@ -1825,39 +1869,6 @@
       }
     },
     {
-      "keyword": "Rotating bios in Matrix",
-      "source": "lobsters",
-      "url": "https://nexy.blog/2026/11/13/which-bio/",
-      "score": 0.7,
-      "traffic": "2 points",
-      "category": "tech",
-      "metadata": {
-        "id": "lxwds4",
-        "comments": 0,
-        "submitter": "gavinmorrow",
-        "tags": [
-          "programming"
-        ]
-      }
-    },
-    {
-      "keyword": "Pop!_OS 26.04 LTS Has Landed",
-      "source": "lobsters",
-      "url": "https://system76.com/blog/post/pop_os-26-04-lts-has-landed",
-      "score": 9.7,
-      "traffic": "29 points",
-      "category": "tech",
-      "metadata": {
-        "id": "hizg2w",
-        "comments": 6,
-        "submitter": "JulianWgs",
-        "tags": [
-          "linux",
-          "release"
-        ]
-      }
-    },
-    {
       "keyword": "nginx",
       "source": "dockerhub",
       "url": "https://hub.docker.com/_/nginx",
@@ -1866,7 +1877,7 @@
       "category": "devops",
       "metadata": {
         "star_count": 21438,
-        "pull_count": 13654271278,
+        "pull_count": 13654940203,
         "description": "Official build of Nginx."
       }
     },
@@ -1879,7 +1890,7 @@
       "category": "devops",
       "metadata": {
         "star_count": 2478,
-        "pull_count": 13460536596,
+        "pull_count": 13460642665,
         "description": "Free & open source, high-performance, distributed memory object caching system."
       }
     },
@@ -1891,8 +1902,8 @@
       "traffic": "13.1B pulls",
       "category": "devops",
       "metadata": {
-        "star_count": 3525,
-        "pull_count": 13067305849,
+        "star_count": 3526,
+        "pull_count": 13067846353,
         "description": "Busybox base image."
       }
     },
@@ -1905,7 +1916,7 @@
       "category": "devops",
       "metadata": {
         "star_count": 15062,
-        "pull_count": 12795678758,
+        "pull_count": 12799299552,
         "description": "The PostgreSQL object-relational database system provides reliability and data integrity."
       }
     },
@@ -1917,8 +1928,8 @@
       "traffic": "12.6B pulls",
       "category": "devops",
       "metadata": {
-        "star_count": 11585,
-        "pull_count": 12611720540,
+        "star_count": 11586,
+        "pull_count": 12612618859,
         "description": "A minimal Docker image based on Alpine Linux with a complete package index and only 5 MB in size!"
       }
     },
@@ -1931,7 +1942,7 @@
       "category": "devops",
       "metadata": {
         "star_count": 13637,
-        "pull_count": 11797471273,
+        "pull_count": 11798580382,
         "description": "Redis is the world’s fastest data platform for caching, vector search, and NoSQL databases."
       }
     },
@@ -1944,7 +1955,7 @@
       "category": "devops",
       "metadata": {
         "star_count": 17883,
-        "pull_count": 10214105819,
+        "pull_count": 10214547565,
         "description": "Ubuntu is a Debian-based Linux operating system based on free software."
       }
     },
@@ -1957,7 +1968,7 @@
       "category": "devops",
       "metadata": {
         "star_count": 10554,
-        "pull_count": 9761720399,
+        "pull_count": 9763087956,
         "description": "Python is an interpreted, interactive, object-oriented, open-source programming language."
       }
     },
@@ -1970,7 +1981,7 @@
       "category": "devops",
       "metadata": {
         "star_count": 14215,
-        "pull_count": 7544222806,
+        "pull_count": 7545549074,
         "description": "Node.js is a JavaScript-based platform for server-side and networking applications."
       }
     },
@@ -1983,7 +1994,7 @@
       "category": "devops",
       "metadata": {
         "star_count": 16201,
-        "pull_count": 5306062358,
+        "pull_count": 5306379502,
         "description": "MySQL is a widely used, open-source relational database management system (RDBMS)."
       }
     },
@@ -1996,7 +2007,7 @@
       "category": "devops",
       "metadata": {
         "star_count": 10760,
-        "pull_count": 4948816877,
+        "pull_count": 4949007115,
         "description": "MongoDB document databases provide high availability and easy scalability."
       }
     },
@@ -2009,7 +2020,7 @@
       "category": "devops",
       "metadata": {
         "star_count": 4933,
-        "pull_count": 4763098957,
+        "pull_count": 4763166435,
         "description": "The Apache HTTP Server Project"
       }
     },
@@ -2022,7 +2033,7 @@
       "category": "devops",
       "metadata": {
         "star_count": 5375,
-        "pull_count": 3932543825,
+        "pull_count": 3932652660,
         "description": "RabbitMQ is an open source multi-protocol messaging broker."
       }
     },
@@ -2035,7 +2046,7 @@
       "category": "devops",
       "metadata": {
         "star_count": 2755,
-        "pull_count": 3690470882,
+        "pull_count": 3690683039,
         "description": "Docker in Docker! (commonly known as \"dind\")"
       }
     },
@@ -2048,7 +2059,7 @@
       "category": "devops",
       "metadata": {
         "star_count": 3681,
-        "pull_count": 3618762649,
+        "pull_count": 3618966077,
         "description": "Traefik, The Cloud Native Edge Router"
       }
     },
@@ -2252,13 +2263,13 @@
       "source": "pypi",
       "url": "https://pypi.org/project/pydantic/",
       "score": 100,
-      "traffic": "38,603,754/day (281,476,158/week)",
+      "traffic": "29,396,352/day (280,571,883/week)",
       "category": "python",
       "metadata": {
-        "last_day": 38603754,
-        "last_week": 281476158,
-        "last_month": 1206785164,
-        "daily_growth": -4.0
+        "last_day": 29396352,
+        "last_week": 280571883,
+        "last_month": 1192854971,
+        "daily_growth": -26.7
       }
     },
     {
@@ -2266,13 +2277,13 @@
       "source": "pypi",
       "url": "https://pypi.org/project/httpx/",
       "score": 100,
-      "traffic": "28,480,533/day (193,780,950/week)",
+      "traffic": "21,836,445/day (195,204,916/week)",
       "category": "python",
       "metadata": {
-        "last_day": 28480533,
-        "last_week": 193780950,
-        "last_month": 831286368,
-        "daily_growth": 2.9
+        "last_day": 21836445,
+        "last_week": 195204916,
+        "last_month": 823518049,
+        "daily_growth": -21.7
       }
     },
     {
@@ -2280,13 +2291,13 @@
       "source": "pypi",
       "url": "https://pypi.org/project/uvicorn/",
       "score": 100,
-      "traffic": "21,939,581/day (161,349,022/week)",
+      "traffic": "18,060,276/day (162,192,783/week)",
       "category": "python",
       "metadata": {
-        "last_day": 21939581,
-        "last_week": 161349022,
-        "last_month": 693561515,
-        "daily_growth": -4.8
+        "last_day": 18060276,
+        "last_week": 162192783,
+        "last_month": 686844259,
+        "daily_growth": -22.1
       }
     },
     {
@@ -2294,27 +2305,13 @@
       "source": "pypi",
       "url": "https://pypi.org/project/fastapi/",
       "score": 100,
-      "traffic": "16,955,661/day (128,478,741/week)",
+      "traffic": "12,490,417/day (127,261,947/week)",
       "category": "python",
       "metadata": {
-        "last_day": 16955661,
-        "last_week": 128478741,
-        "last_month": 559839943,
-        "daily_growth": -7.6
-      }
-    },
-    {
-      "keyword": "ruff",
-      "source": "pypi",
-      "url": "https://pypi.org/project/ruff/",
-      "score": 100,
-      "traffic": "13,809,955/day (102,418,162/week)",
-      "category": "python",
-      "metadata": {
-        "last_day": 13809955,
-        "last_week": 102418162,
-        "last_month": 440606223,
-        "daily_growth": -5.6
+        "last_day": 12490417,
+        "last_week": 127261947,
+        "last_month": 551857465,
+        "daily_growth": -31.3
       }
     },
     {
@@ -2322,27 +2319,41 @@
       "source": "pypi",
       "url": "https://pypi.org/project/openai/",
       "score": 100,
-      "traffic": "12,080,545/day (90,374,634/week)",
+      "traffic": "9,390,612/day (89,508,390/week)",
       "category": "python",
       "metadata": {
-        "last_day": 12080545,
-        "last_week": 90374634,
-        "last_month": 390613961,
-        "daily_growth": -6.4
+        "last_day": 9390612,
+        "last_week": 89508390,
+        "last_month": 385710660,
+        "daily_growth": -26.6
       }
     },
     {
-      "keyword": "anthropic",
+      "keyword": "ruff",
       "source": "pypi",
-      "url": "https://pypi.org/project/anthropic/",
+      "url": "https://pypi.org/project/ruff/",
       "score": 100,
-      "traffic": "6,131,535/day (48,613,298/week)",
+      "traffic": "9,224,819/day (101,984,762/week)",
       "category": "python",
       "metadata": {
-        "last_day": 6131535,
-        "last_week": 48613298,
-        "last_month": 214893421,
-        "daily_growth": -11.7
+        "last_day": 9224819,
+        "last_week": 101984762,
+        "last_month": 433787296,
+        "daily_growth": -36.7
+      }
+    },
+    {
+      "keyword": "mcp",
+      "source": "pypi",
+      "url": "https://pypi.org/project/mcp/",
+      "score": 100,
+      "traffic": "9,167,212/day (80,726,071/week)",
+      "category": "python",
+      "metadata": {
+        "last_day": 9167212,
+        "last_week": 80726071,
+        "last_month": 336808596,
+        "daily_growth": -20.5
       }
     },
     {
@@ -2350,13 +2361,41 @@
       "source": "pypi",
       "url": "https://pypi.org/project/langchain/",
       "score": 100,
-      "traffic": "5,185,893/day (36,944,204/week)",
+      "traffic": "4,615,832/day (36,853,949/week)",
       "category": "python",
       "metadata": {
-        "last_day": 5185893,
-        "last_week": 36944204,
-        "last_month": 156451989,
-        "daily_growth": -1.7
+        "last_day": 4615832,
+        "last_week": 36853949,
+        "last_month": 155702086,
+        "daily_growth": -12.3
+      }
+    },
+    {
+      "keyword": "anthropic",
+      "source": "pypi",
+      "url": "https://pypi.org/project/anthropic/",
+      "score": 100,
+      "traffic": "4,441,680/day (48,215,781/week)",
+      "category": "python",
+      "metadata": {
+        "last_day": 4441680,
+        "last_week": 48215781,
+        "last_month": 211388558,
+        "daily_growth": -35.5
+      }
+    },
+    {
+      "keyword": "uv",
+      "source": "pypi",
+      "url": "https://pypi.org/project/uv/",
+      "score": 100,
+      "traffic": "4,391,714/day (44,283,619/week)",
+      "category": "python",
+      "metadata": {
+        "last_day": 4391714,
+        "last_week": 44283619,
+        "last_month": 201717752,
+        "daily_growth": -30.6
       }
     },
     {
@@ -2364,13 +2403,13 @@
       "source": "pypi",
       "url": "https://pypi.org/project/transformers/",
       "score": 100,
-      "traffic": "3,388,705/day (26,669,168/week)",
+      "traffic": "2,912,420/day (26,293,420/week)",
       "category": "python",
       "metadata": {
-        "last_day": 3388705,
-        "last_week": 26669168,
-        "last_month": 121518033,
-        "daily_growth": -11.1
+        "last_day": 2912420,
+        "last_week": 26293420,
+        "last_month": 119862538,
+        "daily_growth": -22.5
       }
     },
     {
@@ -2378,13 +2417,41 @@
       "source": "pypi",
       "url": "https://pypi.org/project/polars/",
       "score": 100,
-      "traffic": "2,702,357/day (18,984,876/week)",
+      "traffic": "1,892,881/day (19,113,635/week)",
       "category": "python",
       "metadata": {
-        "last_day": 2702357,
-        "last_week": 18984876,
-        "last_month": 72571297,
-        "daily_growth": -0.4
+        "last_day": 1892881,
+        "last_week": 19113635,
+        "last_month": 71426037,
+        "daily_growth": -30.7
+      }
+    },
+    {
+      "keyword": "crewai",
+      "source": "pypi",
+      "url": "https://pypi.org/project/crewai/",
+      "score": 14.1,
+      "traffic": "70,439/day (556,894/week)",
+      "category": "python",
+      "metadata": {
+        "last_day": 70439,
+        "last_week": 556894,
+        "last_month": 2482049,
+        "daily_growth": -11.5
+      }
+    },
+    {
+      "keyword": "autogen",
+      "source": "pypi",
+      "url": "https://pypi.org/project/autogen/",
+      "score": 0.8,
+      "traffic": "3,797/day (25,245/week)",
+      "category": "python",
+      "metadata": {
+        "last_day": 3797,
+        "last_week": 25245,
+        "last_month": 108758,
+        "daily_growth": 5.3
       }
     },
     {
@@ -2392,51 +2459,25 @@
       "source": "coingecko",
       "url": "https://www.coingecko.com/en/coins/world-liberty-financial",
       "score": 10,
-      "traffic": "Rank #91",
+      "traffic": "Rank #92",
       "category": "crypto",
       "metadata": {
         "symbol": "WLFI",
-        "market_cap_rank": 91,
+        "market_cap_rank": 92,
         "thumb": "https://coin-images.coingecko.com/coins/images/50767/standard/wlfi.png?1756438915"
       }
     },
     {
-      "keyword": "Variational X",
+      "keyword": "Sui",
       "source": "coingecko",
-      "url": "https://www.coingecko.com/en/coins/variational-x",
-      "score": 10,
-      "traffic": "Rank #953",
+      "url": "https://www.coingecko.com/en/coins/sui",
+      "score": 38,
+      "traffic": "Rank #31",
       "category": "crypto",
       "metadata": {
-        "symbol": "VAR",
-        "market_cap_rank": 953,
-        "thumb": "https://coin-images.coingecko.com/coins/images/102180344/standard/7.png?1795160837"
-      }
-    },
-    {
-      "keyword": "Zylo Ecosystem",
-      "source": "coingecko",
-      "url": "https://www.coingecko.com/en/coins/zylo-ecosystem",
-      "score": 10,
-      "traffic": "Rank #706",
-      "category": "crypto",
-      "metadata": {
-        "symbol": "ZYLO",
-        "market_cap_rank": 706,
-        "thumb": "https://coin-images.coingecko.com/coins/images/102174226/standard/1000489906.png?1782576108"
-      }
-    },
-    {
-      "keyword": "Bitcoin",
-      "source": "coingecko",
-      "url": "https://www.coingecko.com/en/coins/bitcoin",
-      "score": 98,
-      "traffic": "Rank #1",
-      "category": "crypto",
-      "metadata": {
-        "symbol": "BTC",
-        "market_cap_rank": 1,
-        "thumb": "https://coin-images.coingecko.com/coins/images/1/standard/bitcoin.png?1696501400"
+        "symbol": "SUI",
+        "market_cap_rank": 31,
+        "thumb": "https://coin-images.coingecko.com/coins/images/26375/standard/sui-ocean-square.png?1727791290"
       }
     },
     {
@@ -2466,55 +2507,94 @@
       }
     },
     {
-      "keyword": "Pearl",
-      "source": "coingecko",
-      "url": "https://www.coingecko.com/en/coins/pearl-2",
-      "score": 10,
-      "traffic": "Rank #83",
-      "category": "crypto",
-      "metadata": {
-        "symbol": "PEARL",
-        "market_cap_rank": 83,
-        "thumb": "https://coin-images.coingecko.com/coins/images/102173580/standard/pearl.png?1780324634"
-      }
-    },
-    {
       "keyword": "Venice Token",
       "source": "coingecko",
       "url": "https://www.coingecko.com/en/coins/venice-token",
       "score": 10,
-      "traffic": "Rank #58",
+      "traffic": "Rank #60",
       "category": "crypto",
       "metadata": {
         "symbol": "VVV",
-        "market_cap_rank": 58,
+        "market_cap_rank": 60,
         "thumb": "https://coin-images.coingecko.com/coins/images/54023/standard/VVV_Token_Transparent.png?1741856877"
       }
     },
     {
-      "keyword": "Pons",
+      "keyword": "Ondo",
       "source": "coingecko",
-      "url": "https://www.coingecko.com/en/coins/pons",
+      "url": "https://www.coingecko.com/en/coins/ondo-finance",
       "score": 10,
-      "traffic": "Rank #312",
+      "traffic": "Rank #54",
       "category": "crypto",
       "metadata": {
-        "symbol": "PONS",
-        "market_cap_rank": 312,
-        "thumb": "https://coin-images.coingecko.com/coins/images/102174571/standard/jhitvkisdq8fhxvimdkpcw7y3dx5.?1784093932"
+        "symbol": "ONDO",
+        "market_cap_rank": 54,
+        "thumb": "https://coin-images.coingecko.com/coins/images/26580/standard/ONDO.png?1696525656"
       }
     },
     {
-      "keyword": "Pump.fun",
+      "keyword": "NEAR Protocol",
       "source": "coingecko",
-      "url": "https://www.coingecko.com/en/coins/pump-fun",
-      "score": 10,
-      "traffic": "Rank #72",
+      "url": "https://www.coingecko.com/en/coins/near",
+      "score": 54,
+      "traffic": "Rank #23",
       "category": "crypto",
       "metadata": {
-        "symbol": "PUMP",
-        "market_cap_rank": 72,
-        "thumb": "https://coin-images.coingecko.com/coins/images/67164/standard/pump.jpg?1751949376"
+        "symbol": "NEAR",
+        "market_cap_rank": 23,
+        "thumb": "https://coin-images.coingecko.com/coins/images/10365/standard/near.jpg?1696510367"
+      }
+    },
+    {
+      "keyword": "Hyperliquid",
+      "source": "coingecko",
+      "url": "https://www.coingecko.com/en/coins/hyperliquid",
+      "score": 80,
+      "traffic": "Rank #10",
+      "category": "crypto",
+      "metadata": {
+        "symbol": "HYPE",
+        "market_cap_rank": 10,
+        "thumb": "https://coin-images.coingecko.com/coins/images/50882/standard/hyperliquid.jpg?1729431300"
+      }
+    },
+    {
+      "keyword": "Bitcoin",
+      "source": "coingecko",
+      "url": "https://www.coingecko.com/en/coins/bitcoin",
+      "score": 98,
+      "traffic": "Rank #1",
+      "category": "crypto",
+      "metadata": {
+        "symbol": "BTC",
+        "market_cap_rank": 1,
+        "thumb": "https://coin-images.coingecko.com/coins/images/1/standard/bitcoin.png?1696501400"
+      }
+    },
+    {
+      "keyword": "Optimism",
+      "source": "coingecko",
+      "url": "https://www.coingecko.com/en/coins/optimism",
+      "score": 10,
+      "traffic": "Rank #177",
+      "category": "crypto",
+      "metadata": {
+        "symbol": "OP",
+        "market_cap_rank": 177,
+        "thumb": "https://coin-images.coingecko.com/coins/images/25244/standard/Token.png?1774456081"
+      }
+    },
+    {
+      "keyword": "Kaspa",
+      "source": "coingecko",
+      "url": "https://www.coingecko.com/en/coins/kaspa",
+      "score": 10,
+      "traffic": "Rank #79",
+      "category": "crypto",
+      "metadata": {
+        "symbol": "KAS",
+        "market_cap_rank": 79,
+        "thumb": "https://coin-images.coingecko.com/coins/images/25751/standard/kaspa-icon-exchanges.png?1696524837"
       }
     },
     {
@@ -2531,63 +2611,50 @@
       }
     },
     {
-      "keyword": "Chainlink",
+      "keyword": "Ethereum",
       "source": "coingecko",
-      "url": "https://www.coingecko.com/en/coins/chainlink",
-      "score": 68,
-      "traffic": "Rank #16",
+      "url": "https://www.coingecko.com/en/coins/ethereum",
+      "score": 96,
+      "traffic": "Rank #2",
       "category": "crypto",
       "metadata": {
-        "symbol": "LINK",
-        "market_cap_rank": 16,
-        "thumb": "https://coin-images.coingecko.com/coins/images/877/standard/Chainlink_Logo_500.png?1760023405"
+        "symbol": "ETH",
+        "market_cap_rank": 2,
+        "thumb": "https://coin-images.coingecko.com/coins/images/279/standard/ethereum.png?1696501628"
       }
     },
     {
-      "keyword": "Zcash",
+      "keyword": "Pearl",
       "source": "coingecko",
-      "url": "https://www.coingecko.com/en/coins/zcash",
-      "score": 78,
-      "traffic": "Rank #11",
+      "url": "https://www.coingecko.com/en/coins/pearl-2",
+      "score": 10,
+      "traffic": "Rank #84",
       "category": "crypto",
       "metadata": {
-        "symbol": "ZEC",
-        "market_cap_rank": 11,
-        "thumb": "https://coin-images.coingecko.com/coins/images/486/standard/Brandmark-Yellow_%281%29.png?1785810558"
+        "symbol": "PEARL",
+        "market_cap_rank": 84,
+        "thumb": "https://coin-images.coingecko.com/coins/images/102173580/standard/pearl.png?1780324634"
       }
     },
     {
-      "keyword": "Stellar",
+      "keyword": "Cosmos Hub",
       "source": "coingecko",
-      "url": "https://www.coingecko.com/en/coins/stellar",
-      "score": 60,
-      "traffic": "Rank #20",
+      "url": "https://www.coingecko.com/en/coins/cosmos",
+      "score": 10,
+      "traffic": "Rank #86",
       "category": "crypto",
       "metadata": {
-        "symbol": "XLM",
-        "market_cap_rank": 20,
-        "thumb": "https://coin-images.coingecko.com/coins/images/100/standard/fmpFRHHQ_400x400.jpg?1735231350"
-      }
-    },
-    {
-      "keyword": "Sui",
-      "source": "coingecko",
-      "url": "https://www.coingecko.com/en/coins/sui",
-      "score": 38,
-      "traffic": "Rank #31",
-      "category": "crypto",
-      "metadata": {
-        "symbol": "SUI",
-        "market_cap_rank": 31,
-        "thumb": "https://coin-images.coingecko.com/coins/images/26375/standard/sui-ocean-square.png?1727791290"
+        "symbol": "ATOM",
+        "market_cap_rank": 86,
+        "thumb": "https://coin-images.coingecko.com/coins/images/1481/standard/cosmos_hub.png?1696502525"
       }
     }
   ],
   "wechat": [
     {
-      "keyword": "经济日报刊文：“399元羽绒服卖断货”是消费降级吗？",
+      "keyword": "重量级定调！国常会首提“国家队”，释放重要信号",
       "source": "wechat",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34579821",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34583696",
       "score": 0,
       "traffic": "",
       "category": "news",
@@ -2597,6 +2664,15 @@
       "keyword": "下周有的地方能到30℃？全国多地气温将迎来大回暖",
       "source": "wechat",
       "url": "https://www.thepaper.cn/newsDetail_forward_34583718",
+      "score": 0,
+      "traffic": "",
+      "category": "news",
+      "metadata": {}
+    },
+    {
+      "keyword": "人类首次获取的月背月壤在上海科技馆展出",
+      "source": "wechat",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34584560",
       "score": 0,
       "traffic": "",
       "category": "news",
@@ -2621,9 +2697,9 @@
       "metadata": {}
     },
     {
-      "keyword": "歼-35A飞抵珠海，将首次真机进馆展出",
+      "keyword": "马上评｜中国汽车行业到底需要什么样的“快”",
       "source": "wechat",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34581386",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34582821",
       "score": 0,
       "traffic": "",
       "category": "news",
@@ -2639,18 +2715,18 @@
       "metadata": {}
     },
     {
-      "keyword": "马上评｜中国汽车行业到底需要什么样的“快”",
+      "keyword": "歼-35A飞抵珠海，将首次真机进馆展出",
       "source": "wechat",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34582821",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34581386",
       "score": 0,
       "traffic": "",
       "category": "news",
       "metadata": {}
     },
     {
-      "keyword": "特朗普：老有人说中国刺探美国情报，说不定美国刺探得更狠",
+      "keyword": "三家品牌电视开机仍有广告，小米：我们属于互联网电视，但可协助关闭",
       "source": "wechat",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34580813",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34582682",
       "score": 0,
       "traffic": "",
       "category": "news",
@@ -2666,9 +2742,9 @@
       "metadata": {}
     },
     {
-      "keyword": "三家品牌电视开机仍有广告，小米：我们属于互联网电视，但可协助关闭",
+      "keyword": "《两京十五日》火烧国本档案黄册库引争议，玄武湖景区：属于文学虚构",
       "source": "wechat",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34582682",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34582823",
       "score": 0,
       "traffic": "",
       "category": "news",
@@ -2693,18 +2769,18 @@
       "metadata": {}
     },
     {
-      "keyword": "破产法的温度｜如何让破产管理人努力工作？",
+      "keyword": "马上测｜新规实施后电信、移动、联通、广电开机广告没了，仍有电信用户开机不能全屏直播",
       "source": "wechat",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34445065",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34584706",
       "score": 0,
       "traffic": "",
       "category": "news",
       "metadata": {}
     },
     {
-      "keyword": "果农反映橘子每斤三毛钱仍滞销，湖北丹江口：将设立不少于500万元专项资金激励销售",
+      "keyword": "李子柒当选四川省文联副主席，工人日报：视野请不要局限于网红“上岸”",
       "source": "wechat",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34576619",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34586329",
       "score": 0,
       "traffic": "",
       "category": "news",
@@ -2720,45 +2796,36 @@
       "metadata": {}
     },
     {
-      "keyword": "重量级定调！国常会首提“国家队”，释放重要信号",
+      "keyword": "新主帅常卫魏带队首秀，中国女足击败泰国女足迎开门红",
       "source": "wechat",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34583696",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34584613",
       "score": 0,
       "traffic": "",
       "category": "news",
       "metadata": {}
     },
     {
-      "keyword": "美股三大指数全线收涨：存储概念爆发，中概股普遍上扬",
+      "keyword": "新任山东省委常委温暖已任省委组织部部长",
       "source": "wechat",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34580217",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34584614",
       "score": 0,
       "traffic": "",
       "category": "news",
       "metadata": {}
     },
     {
-      "keyword": "文人画高峰！八大山人“全球总动员”：30家海内外机构387组藏品汇集上海",
+      "keyword": "单日收获两枚奖牌，短道世巡赛上海站展现“北冰南展”成果",
       "source": "wechat",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34576513",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34583864",
       "score": 0,
       "traffic": "",
       "category": "news",
       "metadata": {}
     },
     {
-      "keyword": "重回3600美元！国际金价三周来首次周线上涨，多家华尔街投行看多2027年",
+      "keyword": "演员张凯丽回应“92岁母亲接受肾移植手术”：胡说八道，系原肾摘除",
       "source": "wechat",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34583076",
-      "score": 0,
-      "traffic": "",
-      "category": "news",
-      "metadata": {}
-    },
-    {
-      "keyword": "国际金价大幅上涨重返3650美元",
-      "source": "wechat",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34581237",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34584620",
       "score": 0,
       "traffic": "",
       "category": "news",
