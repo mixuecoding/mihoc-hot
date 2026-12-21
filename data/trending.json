@@ -1,219 +1,219 @@
 {
-  "updated": "2026-12-21T10:23:17.936332+08:00",
+  "updated": "2026-12-21T17:16:57.494879+08:00",
   "source_count": {
     "global": 11,
     "wechat": 1
   },
-  "total_items": 178,
+  "total_items": 177,
   "global": [
     {
-      "keyword": "I got a live feed of everyone's Gemini chat titles",
+      "keyword": "Formal Methods Theater",
       "source": "hackernews",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "score": 100,
-      "traffic": "504 points",
+      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+      "score": 6.2,
+      "traffic": "31 points",
       "category": "tech",
       "metadata": {
-        "id": 50980867,
-        "by": "sdko",
-        "comments": 157,
-        "hn_url": "https://news.ycombinator.com/item?id=50980867"
+        "id": 50952351,
+        "by": "jgrodziski",
+        "comments": 2,
+        "hn_url": "https://news.ycombinator.com/item?id=50952351"
       }
     },
     {
       "keyword": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
       "source": "hackernews",
       "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-      "score": 10.4,
-      "traffic": "52 points",
+      "score": 37.4,
+      "traffic": "187 points",
       "category": "tech",
       "metadata": {
         "id": 50983461,
         "by": "tomclancy",
-        "comments": 13,
+        "comments": 69,
         "hn_url": "https://news.ycombinator.com/item?id=50983461"
-      }
-    },
-    {
-      "keyword": "Goodbye, Anthropic",
-      "source": "hackernews",
-      "url": "https://verne.sh/goodbye-anthropic/",
-      "score": 13.8,
-      "traffic": "69 points",
-      "category": "tech",
-      "metadata": {
-        "id": 50983207,
-        "by": "v_e_r_n_e",
-        "comments": 28,
-        "hn_url": "https://news.ycombinator.com/item?id=50983207"
-      }
-    },
-    {
-      "keyword": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-      "source": "hackernews",
-      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-      "score": 7.2,
-      "traffic": "36 points",
-      "category": "tech",
-      "metadata": {
-        "id": 50983657,
-        "by": "zanek",
-        "comments": 7,
-        "hn_url": "https://news.ycombinator.com/item?id=50983657"
-      }
-    },
-    {
-      "keyword": "Mistral 5 Architecture Notes",
-      "source": "hackernews",
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "score": 71.8,
-      "traffic": "359 points",
-      "category": "tech",
-      "metadata": {
-        "id": 50952276,
-        "by": "ModelForge",
-        "comments": 47,
-        "hn_url": "https://news.ycombinator.com/item?id=50952276"
       }
     },
     {
       "keyword": "Ask HN: What are your predictions for 2027?",
       "source": "hackernews",
       "url": "https://news.ycombinator.com/item?id=50977627",
-      "score": 79.6,
-      "traffic": "398 points",
+      "score": 100,
+      "traffic": "563 points",
       "category": "tech",
       "metadata": {
         "id": 50977627,
         "by": "csomar",
-        "comments": 940,
+        "comments": 1170,
         "hn_url": "https://news.ycombinator.com/item?id=50977627"
       }
     },
     {
-      "keyword": "Anthropic's developer backlash has officially broken a GitHub record",
+      "keyword": "Mistral 5 Architecture Notes",
       "source": "hackernews",
-      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-      "score": 24.6,
-      "traffic": "123 points",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "score": 91.2,
+      "traffic": "456 points",
       "category": "tech",
       "metadata": {
-        "id": 50983734,
-        "by": "g42gregory",
-        "comments": 73,
-        "hn_url": "https://news.ycombinator.com/item?id=50983734"
+        "id": 50952276,
+        "by": "ModelForge",
+        "comments": 52,
+        "hn_url": "https://news.ycombinator.com/item?id=50952276"
+      }
+    },
+    {
+      "keyword": "Unexpected goal drift during use of an internal model",
+      "source": "hackernews",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "score": 55.6,
+      "traffic": "278 points",
+      "category": "tech",
+      "metadata": {
+        "id": 50982847,
+        "by": "hatgfx",
+        "comments": 250,
+        "hn_url": "https://news.ycombinator.com/item?id=50982847"
+      }
+    },
+    {
+      "keyword": "It took me 13 years to build a successor to Excel VBA",
+      "source": "hackernews",
+      "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
+      "score": 19.0,
+      "traffic": "95 points",
+      "category": "tech",
+      "metadata": {
+        "id": 50950956,
+        "by": "fzumstein",
+        "comments": 25,
+        "hn_url": "https://news.ycombinator.com/item?id=50950956"
+      }
+    },
+    {
+      "keyword": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+      "source": "hackernews",
+      "url": "https://words.filippo.io/yubikey-agent-pqc/",
+      "score": 13.0,
+      "traffic": "65 points",
+      "category": "tech",
+      "metadata": {
+        "id": 50984249,
+        "by": "todsacerdoti",
+        "comments": 4,
+        "hn_url": "https://news.ycombinator.com/item?id=50984249"
       }
     },
     {
       "keyword": "Mixture-of-Loops Transformer",
       "source": "hackernews",
       "url": "https://arxiv.org/abs/2611.34923",
-      "score": 8.4,
-      "traffic": "42 points",
+      "score": 21.6,
+      "traffic": "108 points",
       "category": "tech",
       "metadata": {
         "id": 50982646,
         "by": "frozenseven",
-        "comments": 2,
+        "comments": 6,
         "hn_url": "https://news.ycombinator.com/item?id=50982646"
       }
     },
     {
-      "keyword": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "keyword": "The rise and fall of hallucinated citations",
       "source": "hackernews",
-      "url": "https://www.petervijeh.com/projects/hacks-and-outages",
-      "score": 26.6,
-      "traffic": "133 points",
+      "url": "https://paperpile.com/blog/rise-and-fall-hallucinations/",
+      "score": 12.6,
+      "traffic": "63 points",
       "category": "tech",
       "metadata": {
-        "id": 50982994,
-        "by": "p-s-v",
-        "comments": 74,
-        "hn_url": "https://news.ycombinator.com/item?id=50982994"
-      }
-    },
-    {
-      "keyword": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
-      "source": "hackernews",
-      "url": "https://news.ycombinator.com/item?id=50983558",
-      "score": 8.6,
-      "traffic": "43 points",
-      "category": "tech",
-      "metadata": {
-        "id": 50983558,
-        "by": "bienestre",
+        "id": 50951571,
+        "by": "gjuggler",
         "comments": 5,
-        "hn_url": "https://news.ycombinator.com/item?id=50983558"
+        "hn_url": "https://news.ycombinator.com/item?id=50951571"
       }
     },
     {
-      "keyword": "Anthropic to block Claude from being used to pretrain new AI models",
+      "keyword": "Rocq4All: A certified kernel for Lean and Rocq",
       "source": "hackernews",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "score": 7.2,
-      "traffic": "36 points",
+      "url": "https://galilei.com/research/who-specs-the-provers/",
+      "score": 6.2,
+      "traffic": "31 points",
       "category": "tech",
       "metadata": {
-        "id": 50984048,
-        "by": "pcvarmint",
-        "comments": 6,
-        "hn_url": "https://news.ycombinator.com/item?id=50984048"
+        "id": 50950316,
+        "by": "Luc",
+        "comments": 12,
+        "hn_url": "https://news.ycombinator.com/item?id=50950316"
       }
     },
     {
-      "keyword": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "keyword": "MIT IAP 2027",
       "source": "hackernews",
-      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
-      "score": 29.2,
-      "traffic": "146 points",
+      "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
+      "score": 9.2,
+      "traffic": "46 points",
       "category": "tech",
       "metadata": {
-        "id": 50935846,
-        "by": "surprisetalk",
-        "comments": 51,
-        "hn_url": "https://news.ycombinator.com/item?id=50935846"
-      }
-    },
-    {
-      "keyword": "Iskierka – programming language for synthetic data generation",
-      "source": "hackernews",
-      "url": "https://github.com/wojfil/iskierka",
-      "score": 11.6,
-      "traffic": "58 points",
-      "category": "tech",
-      "metadata": {
-        "id": 50981562,
-        "by": "wojfilgames",
-        "comments": 3,
-        "hn_url": "https://news.ycombinator.com/item?id=50981562"
+        "id": 50984568,
+        "by": "vismit2000",
+        "comments": 7,
+        "hn_url": "https://news.ycombinator.com/item?id=50984568"
       }
     },
     {
       "keyword": "A 17 year old macOS bug",
       "source": "hackernews",
       "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-      "score": 31.6,
-      "traffic": "158 points",
+      "score": 42.6,
+      "traffic": "213 points",
       "category": "tech",
       "metadata": {
         "id": 50979750,
         "by": "todsacerdoti",
-        "comments": 19,
+        "comments": 25,
         "hn_url": "https://news.ycombinator.com/item?id=50979750"
       }
     },
     {
-      "keyword": "Pattern Matching for C++29",
+      "keyword": "I got a live feed of everyone's Gemini chat titles",
       "source": "hackernews",
-      "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/",
-      "score": 3.0,
-      "traffic": "15 points",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "score": 100,
+      "traffic": "763 points",
       "category": "tech",
       "metadata": {
-        "id": 50948672,
-        "by": "matt_d",
-        "comments": 3,
-        "hn_url": "https://news.ycombinator.com/item?id=50948672"
+        "id": 50980867,
+        "by": "sdko",
+        "comments": 188,
+        "hn_url": "https://news.ycombinator.com/item?id=50980867"
+      }
+    },
+    {
+      "keyword": "Goodbye, Anthropic",
+      "source": "hackernews",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "score": 100,
+      "traffic": "1305 points",
+      "category": "tech",
+      "metadata": {
+        "id": 50983207,
+        "by": "v_e_r_n_e",
+        "comments": 632,
+        "hn_url": "https://news.ycombinator.com/item?id=50983207"
+      }
+    },
+    {
+      "keyword": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "source": "hackernews",
+      "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "score": 18.6,
+      "traffic": "93 points",
+      "category": "tech",
+      "metadata": {
+        "id": 50984976,
+        "by": "el_io",
+        "comments": 74,
+        "hn_url": "https://news.ycombinator.com/item?id=50984976"
       }
     },
     {
@@ -308,7 +308,7 @@
       "traffic": "613 stars today (0 total)",
       "category": "tech",
       "metadata": {
-        "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "description": "3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "language": "Python",
         "stars_today": 613,
         "total_stars": 0
@@ -385,20 +385,6 @@
       }
     },
     {
-      "keyword": "ZigZagBoi1/V14.00-v14.23-Research",
-      "source": "github",
-      "url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
-      "score": 8.4,
-      "traffic": "42 stars today (0 total)",
-      "category": "tech",
-      "metadata": {
-        "description": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
-        "language": "Assembly",
-        "stars_today": 42,
-        "total_stars": 0
-      }
-    },
-    {
       "keyword": "debpalash/VoiceStudio",
       "source": "github",
       "url": "https://github.com/debpalash/VoiceStudio",
@@ -413,11 +399,135 @@
       }
     },
     {
+      "keyword": "Docker HTTPS requests fail with TLS handshake timeouts inside containers on Azure Ubuntu VM",
+      "source": "stackoverflow",
+      "url": "https://stackoverflow.com/questions/80024052/docker-https-requests-fail-with-tls-handshake-timeouts-inside-containers-on-azur",
+      "score": 0.0,
+      "traffic": "17 views",
+      "category": "tech",
+      "metadata": {
+        "tags": [
+          "python",
+          "azure",
+          "docker",
+          "ubuntu",
+          "docker-network"
+        ],
+        "answer_count": 0,
+        "is_answered": false,
+        "owner": "User2"
+      }
+    },
+    {
+      "keyword": "How do I delay reCAPTCHA until form interaction on a LiteSpeed Cache + Elementor WordPress site?",
+      "source": "stackoverflow",
+      "url": "https://stackoverflow.com/questions/80024044/how-do-i-delay-recaptcha-until-form-interaction-on-a-litespeed-cache-elementor",
+      "score": 0,
+      "traffic": "119 views",
+      "category": "tech",
+      "metadata": {
+        "tags": [
+          "wordpress",
+          "elementor",
+          "pagespeed-insights",
+          "litespeed"
+        ],
+        "answer_count": 0,
+        "is_answered": false,
+        "owner": "zoryian Cole"
+      }
+    },
+    {
+      "keyword": "Transferring Data from Java to Python for Training ML Model",
+      "source": "stackoverflow",
+      "url": "https://stackoverflow.com/questions/80024037/transferring-data-from-java-to-python-for-training-ml-model",
+      "score": 0,
+      "traffic": "141 views",
+      "category": "tech",
+      "metadata": {
+        "tags": [
+          "python",
+          "java",
+          "parquet"
+        ],
+        "answer_count": 0,
+        "is_answered": false,
+        "owner": "ASWIN"
+      }
+    },
+    {
+      "keyword": "How can I safely pick randomly at a list to shuffle it into a new one?",
+      "source": "stackoverflow",
+      "url": "https://stackoverflow.com/questions/80024033/how-can-i-safely-pick-randomly-at-a-list-to-shuffle-it-into-a-new-one",
+      "score": 0.4,
+      "traffic": "179 views",
+      "category": "tech",
+      "metadata": {
+        "tags": [
+          "c#",
+          "sorting"
+        ],
+        "answer_count": 1,
+        "is_answered": true,
+        "owner": "user33390225"
+      }
+    },
+    {
+      "keyword": "Compute a five-minute baseline before each alarm",
+      "source": "stackoverflow",
+      "url": "https://stackoverflow.com/questions/80024024/compute-a-five-minute-baseline-before-each-alarm",
+      "score": 0,
+      "traffic": "80 views",
+      "category": "tech",
+      "metadata": {
+        "tags": [
+          "join",
+          "dolphindb"
+        ],
+        "answer_count": 0,
+        "is_answered": false,
+        "owner": "Noah"
+      }
+    },
+    {
+      "keyword": "PostgreSQL pagination returns inconsistent pages when ORDER BY column has duplicate values",
+      "source": "stackoverflow",
+      "url": "https://stackoverflow.com/questions/80024023/postgresql-pagination-returns-inconsistent-pages-when-order-by-column-has-duplic",
+      "score": 0.8,
+      "traffic": "96 views",
+      "category": "tech",
+      "metadata": {
+        "tags": [
+          "postgresql"
+        ],
+        "answer_count": 2,
+        "is_answered": true,
+        "owner": "Dare"
+      }
+    },
+    {
+      "keyword": "Why did my runtime always disconnects in colab with this RVC code?",
+      "source": "stackoverflow",
+      "url": "https://stackoverflow.com/questions/80024022/why-did-my-runtime-always-disconnects-in-colab-with-this-rvc-code",
+      "score": 0,
+      "traffic": "70 views",
+      "category": "tech",
+      "metadata": {
+        "tags": [
+          "python",
+          "google-colaboratory"
+        ],
+        "answer_count": 0,
+        "is_answered": false,
+        "owner": "Bruh Bruh"
+      }
+    },
+    {
       "keyword": "How to deserialize a JSON object with arbitrary property names for values with a chiefly uniform structure using Newtonsoft?",
       "source": "stackoverflow",
       "url": "https://stackoverflow.com/questions/80024002/how-to-deserialize-a-json-object-with-arbitrary-property-names-for-values-with-a",
       "score": 0,
-      "traffic": "167 views",
+      "traffic": "213 views",
       "category": "tech",
       "metadata": {
         "tags": [
@@ -431,11 +541,30 @@
       }
     },
     {
+      "keyword": "AmbiguousImplementationException on get_AllowedTymeds when use Copy&Paste in TextBox (.NET10 WPF)",
+      "source": "stackoverflow",
+      "url": "https://stackoverflow.com/questions/80023974/ambiguousimplementationexception-on-get-allowedtymeds-when-use-copypaste-in-tex",
+      "score": 0.2,
+      "traffic": "129 views",
+      "category": "tech",
+      "metadata": {
+        "tags": [
+          "c#",
+          "wpf",
+          "copy-paste",
+          ".net-10.0"
+        ],
+        "answer_count": 1,
+        "is_answered": true,
+        "owner": "jaz"
+      }
+    },
+    {
       "keyword": "Why no reflection in clang?",
       "source": "stackoverflow",
       "url": "https://stackoverflow.com/questions/80024010/why-no-reflection-in-clang",
       "score": 0,
-      "traffic": "225 views",
+      "traffic": "284 views",
       "category": "tech",
       "metadata": {
         "tags": [
@@ -454,7 +583,7 @@
       "source": "stackoverflow",
       "url": "https://stackoverflow.com/questions/80023990/slidertextinput-is-not-showing-proper-choices-numeric-or-text-values-when-only",
       "score": 0.0,
-      "traffic": "147 views",
+      "traffic": "167 views",
       "category": "tech",
       "metadata": {
         "tags": [
@@ -469,28 +598,31 @@
       }
     },
     {
-      "keyword": "NetSuite FAM: assets with in-service dates before our first accounting period — OK to ignore the \"No accounting period found\" errors?",
+      "keyword": "\"Strings concatenated from constant expressions\" vs \"Strings computed by concatenation\" vs \"Strings that are the values of constant expressions\"",
       "source": "stackoverflow",
-      "url": "https://stackoverflow.com/questions/80024007/netsuite-fam-assets-with-in-service-dates-before-our-first-accounting-period",
-      "score": 0,
-      "traffic": "63 views",
+      "url": "https://stackoverflow.com/questions/80023917/strings-concatenated-from-constant-expressions-vs-strings-computed-by-concate",
+      "score": 0.2,
+      "traffic": "166 views",
       "category": "tech",
       "metadata": {
         "tags": [
-          "netsuite",
-          "accounting"
+          "java",
+          "string",
+          "terminology",
+          "jls",
+          "constant-expression"
         ],
-        "answer_count": 0,
-        "is_answered": false,
-        "owner": "uk_notfromuk"
+        "answer_count": 3,
+        "is_answered": true,
+        "owner": "Patrick B."
       }
     },
     {
       "keyword": "Why may a preprocessor directive be used in a function declaration?",
       "source": "stackoverflow",
       "url": "https://stackoverflow.com/questions/80023980/why-may-a-preprocessor-directive-be-used-in-a-function-declaration",
-      "score": 0.2,
-      "traffic": "136 views",
+      "score": 0.6,
+      "traffic": "164 views",
       "category": "tech",
       "metadata": {
         "tags": [
@@ -507,7 +639,7 @@
       "source": "stackoverflow",
       "url": "https://stackoverflow.com/questions/80023987/how-can-i-have-a-condition-or-function-with-javascript-redirect-to-another-page",
       "score": 0,
-      "traffic": "101 views",
+      "traffic": "138 views",
       "category": "tech",
       "metadata": {
         "tags": [
@@ -523,8 +655,8 @@
       "keyword": "Why does the Dart formatter behave differently on Ubuntu compared to Windows in VS Code?",
       "source": "stackoverflow",
       "url": "https://stackoverflow.com/questions/80024001/why-does-the-dart-formatter-behave-differently-on-ubuntu-compared-to-windows-in",
-      "score": 0.2,
-      "traffic": "72 views",
+      "score": 0.4,
+      "traffic": "107 views",
       "category": "tech",
       "metadata": {
         "tags": [
@@ -540,153 +672,7 @@
       }
     },
     {
-      "keyword": "Why does normalising a quaternion inside the solve_ivp right-hand side increase the attitude error?",
-      "source": "stackoverflow",
-      "url": "https://stackoverflow.com/questions/80023961/why-does-normalising-a-quaternion-inside-the-solve-ivp-right-hand-side-increase",
-      "score": 0,
-      "traffic": "112 views",
-      "category": "tech",
-      "metadata": {
-        "tags": [
-          "python",
-          "scipy",
-          "ode",
-          "quaternions",
-          "numerical-integration"
-        ],
-        "answer_count": 0,
-        "is_answered": false,
-        "owner": "Sergio Fontestad"
-      }
-    },
-    {
-      "keyword": "\"Strings concatenated from constant expressions\" vs \"Strings computed by concatenation\" vs \"Strings that are the values of constant expressions\"",
-      "source": "stackoverflow",
-      "url": "https://stackoverflow.com/questions/80023917/strings-concatenated-from-constant-expressions-vs-strings-computed-by-concate",
-      "score": 0.0,
-      "traffic": "138 views",
-      "category": "tech",
-      "metadata": {
-        "tags": [
-          "java",
-          "string",
-          "terminology",
-          "jls",
-          "constant-expression"
-        ],
-        "answer_count": 2,
-        "is_answered": true,
-        "owner": "Patrick B."
-      }
-    },
-    {
-      "keyword": "AmbiguousImplementationException on get_AllowedTymeds when use Copy&Paste in TextBox (.NET10 WPF)",
-      "source": "stackoverflow",
-      "url": "https://stackoverflow.com/questions/80023974/ambiguousimplementationexception-on-get-allowedtymeds-when-use-copypaste-in-tex",
-      "score": 0.2,
-      "traffic": "101 views",
-      "category": "tech",
-      "metadata": {
-        "tags": [
-          "c#",
-          "wpf",
-          "copy-paste"
-        ],
-        "answer_count": 1,
-        "is_answered": true,
-        "owner": "jaz"
-      }
-    },
-    {
-      "keyword": "How do I turn off logging in Hunchentoot on Common Lisp?",
-      "source": "stackoverflow",
-      "url": "https://stackoverflow.com/questions/80023988/how-do-i-turn-off-logging-in-hunchentoot-on-common-lisp",
-      "score": 0,
-      "traffic": "79 views",
-      "category": "tech",
-      "metadata": {
-        "tags": [
-          "common-lisp",
-          "hunchentoot"
-        ],
-        "answer_count": 0,
-        "is_answered": false,
-        "owner": "Oliver Cox"
-      }
-    },
-    {
-      "keyword": "How to create a summarized experiment from coldata and counts",
-      "source": "stackoverflow",
-      "url": "https://stackoverflow.com/questions/80023986/how-to-create-a-summarized-experiment-from-coldata-and-counts",
-      "score": 0.0,
-      "traffic": "79 views",
-      "category": "tech",
-      "metadata": {
-        "tags": [
-          "r",
-          "bioconductor"
-        ],
-        "answer_count": 0,
-        "is_answered": false,
-        "owner": "Eli"
-      }
-    },
-    {
-      "keyword": "Two columns with grid to set images",
-      "source": "stackoverflow",
-      "url": "https://stackoverflow.com/questions/80023973/two-columns-with-grid-to-set-images",
-      "score": 0.4,
-      "traffic": "103 views",
-      "category": "tech",
-      "metadata": {
-        "tags": [
-          "html",
-          "css",
-          "grid"
-        ],
-        "answer_count": 1,
-        "is_answered": true,
-        "owner": "user41063"
-      }
-    },
-    {
-      "keyword": "Window lose focus when opened after double tap event",
-      "source": "stackoverflow",
-      "url": "https://stackoverflow.com/questions/80023954/window-lose-focus-when-opened-after-double-tap-event",
-      "score": 0.2,
-      "traffic": "75 views",
-      "category": "tech",
-      "metadata": {
-        "tags": [
-          "c#",
-          "winui-3"
-        ],
-        "answer_count": 2,
-        "is_answered": true,
-        "owner": "KonTuk"
-      }
-    },
-    {
-      "keyword": "Automate running multiple Python scripts in order on Windows",
-      "source": "stackoverflow",
-      "url": "https://stackoverflow.com/questions/80023929/automate-running-multiple-python-scripts-in-order-on-windows",
-      "score": 0,
-      "traffic": "169 views",
-      "category": "tech",
-      "metadata": {
-        "tags": [
-          "advice",
-          "python",
-          "windows",
-          "automation"
-        ],
-        "answer_count": 1,
-        "is_answered": true,
-        "owner": "xxx"
-      }
-    },
-    {
-      "keyword": "rudolph the red nosed reindeer",
+      "keyword": "adhd",
       "source": "google_trends",
       "url": "https://trends.google.com/trending?geo=",
       "score": 40.0,
@@ -695,26 +681,82 @@
       "metadata": {
         "news": [
           {
-            "title": "The Forgotten Controversy That Changed the Ending of ‘Rudolph the Red-Nosed Reindeer’ Forever",
-            "url": "https://www.vice.com/en/article/the-forgotten-controversy-that-changed-the-ending-of-rudolph-the-red-nosed-reindeer-forever/",
+            "title": "Is Vyvanse Really a ‘Divorce Drug’? The Viral Nickname Explained.",
+            "url": "https://www.vice.com/en/article/is-vyvanse-really-a-divorce-drug-the-viral-nickname-explained/",
             "source": "VICE"
           },
           {
-            "title": "NBC Aired ‘Rudolph’ Thursday Night And Left Out This Scene",
-            "url": "https://www.newsbreak.com/doyouremember--500253/5077854192990-nbc-aired-rudolph-thursday-night-and-left-out-this-scene",
-            "source": "NewsBreak: Local News & Alerts"
+            "title": "Can Vyvanse change your personality? What doctors say about feeling flat or irritable on it",
+            "url": "https://www.nacionale.com/en/articles/can-vyvanse-change-your-personality-adhd-medication-relationships",
+            "source": "Nacionale"
           },
           {
-            "title": "Tonight Is Your Last Chance To See ‘Rudolph’ On NBC This Year",
-            "url": "https://www.newsbreak.com/doyouremember--500253/5075686647913-tonight-is-your-last-chance-to-see-rudolph-on-nbc-this-year",
-            "source": "NewsBreak: Local News & Alerts"
+            "title": "Vyvanse: Why Popular ADHD Medication Is Called The 'Divorce Drug'",
+            "url": "https://www.healthandme.com/health-wellness/vyvanse-why-popular-adhd-medication-is-called-the-divorce-drug-article-156704460",
+            "source": "Health and Me"
           }
         ],
         "geo": ""
       }
     },
     {
-      "keyword": "michigan",
+      "keyword": "leto ii",
+      "source": "google_trends",
+      "url": "https://trends.google.com/trending?geo=",
+      "score": 4.0,
+      "traffic": "200+",
+      "category": "",
+      "metadata": {
+        "news": [
+          {
+            "title": "‘Dune: Part Three’ Review: From Hero to Despot, Across Stars and Sand",
+            "url": "https://www.nytimes.com/2026/12/16/movies/dune-part-three-review.html",
+            "source": "The New York Times"
+          },
+          {
+            "title": "\"Dune: Part Three\" director Denis Villeneuve on becoming a filmmaker: \"It was not supposed to happen\"",
+            "url": "https://www.cbsnews.com/news/dune-part-three-director-denis-villeneuve/",
+            "source": "CBS News"
+          },
+          {
+            "title": "Review: With Dune Part III , we have a sci-fi trilogy for the ages",
+            "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+            "source": "Ars Technica"
+          }
+        ],
+        "geo": ""
+      }
+    },
+    {
+      "keyword": "on",
+      "source": "google_trends",
+      "url": "https://trends.google.com/trending?geo=",
+      "score": 2.0,
+      "traffic": "100+",
+      "category": "",
+      "metadata": {
+        "news": [
+          {
+            "title": "ReEmployCT Cyberattack Recovery",
+            "url": "https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery",
+            "source": "CT.GOV-Connecticut's Official State Website (.gov)"
+          },
+          {
+            "title": "Widespread Cyberattacks With AI Fingerprints Hit State Unemployment Offices",
+            "url": "https://www.wsj.com/tech/cybersecurity/cyberattacks-affect-nearly-40-state-unemployment-offices-6566163f",
+            "source": "WSJ"
+          },
+          {
+            "title": "Maine Dept. of Labor releases unemployment benefit payments following cybersecurity incident",
+            "url": "https://www.wmtw.com/article/maine-dept-of-labor-releases-unemployment-benefit-payments-following-cybersecurity-incident/74750584",
+            "source": "WMTW"
+          }
+        ],
+        "geo": ""
+      }
+    },
+    {
+      "keyword": "trump immigration",
       "source": "google_trends",
       "url": "https://trends.google.com/trending?geo=",
       "score": 10.0,
@@ -723,26 +765,26 @@
       "metadata": {
         "news": [
           {
-            "title": "Michigan's Dickert adds offensive and defensive coordinators to staff",
-            "url": "https://www.detroitnews.com/story/sports/college/university-michigan/2026/12/20/michigans-dickert-adds-offensive-and-defensive-coordinators-to-staff/93323921007/",
-            "source": "The Detroit News"
+            "title": "Texas Democrats inherit Trump's deportation machine. Can they rein it in?",
+            "url": "https://www.reuters.com/legal/government/texas-democrats-inherit-trumps-deportation-machine-can-they-rein-it-2026-12-20/",
+            "source": "Reuters"
           },
           {
-            "title": "Michigan football tabs Scottie Hazelton as defensive coordinator",
-            "url": "https://www.freep.com/story/sports/college/university-michigan/wolverines/2026/12/20/michigan-football-scottie-hazelton-defensive-coordinator/93263406007/",
-            "source": "Detroit Free Press"
+            "title": "Incoming Democrats could shake up state support for Trump’s mass deportation push",
+            "url": "https://apnews.com/article/border-security-immigration-midterms-texas-ice-e827084728968f5631b990f8f160152c",
+            "source": "AP News"
           },
           {
-            "title": "Michigan's Jake Dickert hopes he's last coach to leave team during season",
-            "url": "https://www.espn.com/college-football/story/_/id/50813136/michigan-jake-dickert-hopes-last-coach-bolt-season",
-            "source": "ESPN"
+            "title": "How New Democratic Leaders From Texas to Iowa Could Limit Cooperation With ICE — and What Stands in Their Way",
+            "url": "https://www.latintimes.com/texas-democrats-ice-cooperation-trump-deportations-602987",
+            "source": "Latin Times"
           }
         ],
         "geo": ""
       }
     },
     {
-      "keyword": "david boreanaz",
+      "keyword": "kelsey mitchell",
       "source": "google_trends",
       "url": "https://trends.google.com/trending?geo=",
       "score": 4.0,
@@ -751,166 +793,77 @@
       "metadata": {
         "news": [
           {
-            "title": "When does The Rockford Files premiere? Inside David Boreanaz’s reboot of the classic detective series",
-            "url": "https://ew.com/the-rockford-files-reboot-release-date-cast-trailer-12378922",
-            "source": "Entertainment Weekly"
-          },
-          {
-            "title": "The 13-Episode Rockford Files Replacement to Binge Before David Boreanaz's Reboot",
-            "url": "https://www.cbr.com/terriers-perfect-rockford-files-replacement-before-reboot/",
-            "source": "Comic Book Resources"
-          },
-          {
-            "title": "David Boreanaz' New Reboot Of Iconic NBC Detective Series Casts Crime Thriller Star & 3 Others",
-            "url": "https://www.yahoo.com/entertainment/tv/articles/david-boreanaz-reboot-iconic-nbc-181549349.html",
-            "source": "Yahoo"
-          }
-        ],
-        "geo": ""
-      }
-    },
-    {
-      "keyword": "john grisham",
-      "source": "google_trends",
-      "url": "https://trends.google.com/trending?geo=",
-      "score": 4.0,
-      "traffic": "200+",
-      "category": "",
-      "metadata": {
-        "news": [
-          {
-            "title": "Is ‘The Rainmaker’ Returning for Season 3?",
-            "url": "https://www.imdb.com/news/ni66160507/?ref_=nwc_art_perm",
-            "source": "IMDb"
-          },
-          {
-            "title": "The Rainmaker’s Merle Dandridge weighs in on Amanda Vonn’s fate: ‘She always keeps going’",
-            "url": "https://tvbrittanyf.com/2026/12/19/the-rainmaker-usa-season-2-episode-10-merle-dandridge-interview/",
-            "source": "TVBrittanyF.com"
-          },
-          {
-            "title": "The Rainmaker showrunner Michael Seitzman explains how Season 2 of the USA series leveled up",
-            "url": "https://medium.com/@bfrederick/the-rainmaker-showrunner-michael-seitzman-season-2-finale-interview-2b2e60f38bcd",
-            "source": "Medium"
-          }
-        ],
-        "geo": ""
-      }
-    },
-    {
-      "keyword": "pacers vs clippers",
-      "source": "google_trends",
-      "url": "https://trends.google.com/trending?geo=",
-      "score": 40.0,
-      "traffic": "2000+",
-      "category": "",
-      "metadata": {
-        "news": [
-          {
-            "title": "Indiana Pacers vs LA Clippers Prediction, Picks & Odds | NBA Sunday",
-            "url": "https://www.sportsgambler.com/betting-tips/basketball/indiana-pacers-vs-la-clippers-prediction-odds-6019982/",
-            "source": "Sportsgambler"
-          },
-          {
-            "title": "Pacers vs Clippers Prediction, Pick, NBA Odds for Sunday, December 20",
-            "url": "https://www.actionnetwork.com/nba/indiana-pacers-vs-los-angeles-clippers-prediction-pick-nba-odds-for-sunday-december-20",
-            "source": "Action Network"
-          },
-          {
-            "title": "Indiana Pacers vs Los Angeles Clippers Prediction, 12/20/2026 Preview and Pick",
-            "url": "https://www.docsports.com/free-picks/nba/2026/indiana-pacers-vs-los-angeles-clippers-prediction-12-20-2026-preview-and-pick.html",
-            "source": "Doc's Sports"
-          }
-        ],
-        "geo": ""
-      }
-    },
-    {
-      "keyword": "st brown",
-      "source": "google_trends",
-      "url": "https://trends.google.com/trending?geo=",
-      "score": 40.0,
-      "traffic": "2000+",
-      "category": "",
-      "metadata": {
-        "news": [
-          {
-            "title": "NFL Wide Receiver Amon-Ra St. Brown Focuses on Classrooms Instead of the End Zone",
-            "url": "https://sports.yahoo.com/nfl/articles/nfl-wide-receiver-amon-ra-204700166.html",
+            "title": "Caitlin Clark, Sophie Cunningham & Others React After Kelsey Mitchell Makes Emotional Admission Over Her Activity Outside WNBA",
+            "url": "https://sports.yahoo.com/wnba/articles/caitlin-clark-sophie-cunningham-others-025927257.html",
             "source": "Yahoo Sports"
           },
           {
-            "title": "Amon-Ra St. Brown's foundation fights Michigan's 60% third-grade reading failure rate; his gala raised $89,000 from 167 supporters",
-            "url": "https://athlonsports.com/nfl/trending/amon-ra-st-brown-detroit-lions-literacy-fundraiser-89000",
+            "title": "Fever free agent Kelsey Mitchell shares tribute to her late father",
+            "url": "https://lindyssports.com/other-sports/kelsey-mitchell-mark-mitchell-classic-taft-cincinnati",
+            "source": "Lyndy's Sports Annuals"
+          },
+          {
+            "title": "Indiana Fever’s Kelsey Mitchell Shares Official Update Outside WNBA",
+            "url": "https://athlonsports.com/wnba/indiana-fever/kelsey-mitchell-official-update-outside-wnba",
             "source": "Athlon Sports"
-          },
-          {
-            "title": "Titans offensive tackle JC Latham fined more than $30K for altercation that led to Lions DB Chuck Clark's ejection, suspension",
-            "url": "https://sports.yahoo.com/nfl/breaking-news/article/titans-offensive-tackle-jc-latham-fined-more-than-30k-for-altercation-that-led-to-lions-db-chuck-clarks-ejection-suspension-215333693.html",
-            "source": "Yahoo Sports"
           }
         ],
         "geo": ""
       }
     },
     {
-      "keyword": "justin jefferson",
+      "keyword": "christian bale",
       "source": "google_trends",
       "url": "https://trends.google.com/trending?geo=",
-      "score": 40.0,
-      "traffic": "2000+",
+      "score": 2.0,
+      "traffic": "100+",
       "category": "",
       "metadata": {
         "news": [
           {
-            "title": "Lions star gets hit with NFL punishment before Vikings game",
-            "url": "https://sports.yahoo.com/nfl/articles/lions-star-gets-hit-nfl-190256034.html",
-            "source": "Yahoo Sports"
+            "title": "6 Elite Thriller Movies That Defined the 2000s",
+            "url": "https://collider.com/thriller-movies-defined-2000s/",
+            "source": "Collider"
           },
           {
-            "title": "Detroit Lions Kerby Joseph Receives Fine for Illegal Hit Against Titans",
-            "url": "https://www.si.com/nfl/lions/onsi/detroit-lions-kerby-joseph-receives-fine-for-illegal-hit-against-titans",
-            "source": "Sports Illustrated"
-          },
-          {
-            "title": "Jawaan Taylor fined for horse collar tackle in Week 13 vs. Lions",
-            "url": "https://www.thefalcoholic.com/atlanta-falcons-game-information/99383/jawaan-taylor-fined-unnecessary-roughness-horse-collar-tackle-vs-lions-week-13",
-            "source": "The Falcoholic"
+            "title": "The 10 Greatest Thrillers of the Early 2000s, Ranked",
+            "url": "https://collider.com/best-thrillers-early-2000s-ranked/",
+            "source": "Collider"
           }
         ],
         "geo": ""
       }
     },
     {
-      "keyword": "la granja vip",
+      "keyword": "influenza a",
       "source": "google_trends",
       "url": "https://trends.google.com/trending?geo=",
-      "score": 10.0,
-      "traffic": "500+",
+      "score": 2.0,
+      "traffic": "100+",
       "category": "",
       "metadata": {
         "news": [
           {
-            "title": "La Granja VIP Final: Ver EN VIVO, POR INTERNET y GRATIS quién es el ganador HOY domingo 20 de diciembre de 2026; transmisión online",
-            "url": "https://www.tvazteca.com/aztecauno/la-granja-vip/la-granja-vip-final-ver-en-vivo-por-internet-y-totalmente-gratis-quien-es-el-ganador-hoy-domingo-20-de-diciembre-de-2026-transmision-online-para-descubrir-quien-gana-el-primer-lugar-y-se-lleva-la-cifra-millonaria-de-la-segunda-temporada/",
-            "source": "TV Azteca"
+            "title": "Malaysia says BTS concerts not direct source of flu, Covid infections",
+            "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378734/malaysia-says-bts-concerts-not-direct-source-flu-covid-19-infections",
+            "source": "South China Morning Post"
           },
           {
-            "title": "De la expulsión de Mónica Escobedo a los pleitos de Niurka: los escándalos que marcaron La Granja VIP rumbo a la gran final",
-            "url": "https://www.infobae.com/mexico/2026/12/20/de-la-expulsion-de-monica-escobedo-a-los-pleitos-de-niurka-los-escandalos-que-marcaron-la-granja-vip-rumbo-a-la-gran-final/",
-            "source": "Infobae"
+            "title": "Health expert urges vigilance amid infectious disease concerns at big gatherings",
+            "url": "https://www.malaysiakini.com/news/916375-health-expert-urges-vigilance-amid-infectious-disease-concerns-at-big-gatherings",
+            "source": "Malaysiakini"
           },
           {
-            "title": "Niurka le quita 700 mil pesos a su archirival en La Granja VIP",
-            "url": "https://www.tvynovelas.com/famosos/niurka-le-quita-700-mil-pesos-a-su-archirival-en-la-granja-vip",
-            "source": "TVyNovelas"
+            "title": "Influenza, COVID-19 infections cannot be linked directly to concert – MOH",
+            "url": "https://themalaysianreserve.com/2026/12/19/influenza-covid-19-infections-cannot-be-linked-directly-to-concert-moh/",
+            "source": "The Malaysian Reserve"
           }
         ],
         "geo": ""
       }
     },
     {
-      "keyword": "ohio state vs stanford",
+      "keyword": "nvidia stock unusual market trend",
       "source": "google_trends",
       "url": "https://trends.google.com/trending?geo=",
       "score": 4.0,
@@ -919,112 +872,118 @@
       "metadata": {
         "news": [
           {
-            "title": "Ohio State vs Stanford LIVE, Buckeyes and Cardinal Score Updates in Women's College Basketball (47-30)",
-            "url": "https://www.vavel.com/en-us/ncaa/college-basketball/2026/12/20/1284667-ohio-state-vs-stanford-live-buckeyes-and-cardinal-score-updates-in-women-s-college-basketball.html",
-            "source": "VAVEL.com"
+            "title": "Nvidia Stock Is on Track to Do Something It Has Never Done in Its 27-Year History.",
+            "url": "https://www.fool.com/investing/2026/12/20/nvidia-stock-is-on-track-to-do-something-it-has-never-done-in-its-27-year-history/",
+            "source": "The Motley Fool"
           },
           {
-            "title": "Preview: Stanford Women's Basketball heads to Chase Center to battle No. 17 Ohio State",
-            "url": "https://www.on3.com/sites/cardinal-sports-report/news/preview-stanford-heads-to-chase-center-to-battle-no-17-ohio-state/",
-            "source": "On3"
+            "title": "Nvidia Trades for Less Than 8 Times Forward Earnings While Growing Revenue 103%. Is It the Bargain of the Decade?",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-trades-less-8-times-092601384.html",
+            "source": "Yahoo Finance"
           },
           {
-            "title": "Cardinal Faces No. 17 Ohio State at Chase Center",
-            "url": "https://gostanford.com/news/2026/12/18/cardinal-faces-no-17-ohio-state-at-chase-center",
-            "source": "Stanford Cardinal"
+            "title": "Nvidia Stock’s Recovery Is an Uphill Battle",
+            "url": "https://www.barrons.com/articles/nvidia-stock-recovery-uphill-battle-0104c8a4",
+            "source": "Barron's"
           }
         ],
         "geo": ""
       }
     },
     {
-      "keyword": "jahmyr gibbs",
+      "keyword": "invincible",
       "source": "google_trends",
       "url": "https://trends.google.com/trending?geo=",
-      "score": 100,
-      "traffic": "10000+",
+      "score": 4.0,
+      "traffic": "200+",
       "category": "",
       "metadata": {
         "news": [
           {
-            "title": "Fantasy football matchup ranks: Temper expectations for Gibbs; Upgrade Richardson",
-            "url": "https://www.espn.com/fantasy/football/story/_/id/50792718/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te",
-            "source": "ESPN"
+            "title": "Image Comics Get 44 Invincible Variant Covers Throughout March 2027",
+            "url": "https://bleedingcool.com/comics/image-comics-get-44-invincible-variant-covers-throughout-march-2027/",
+            "source": "Bleeding Cool News"
           },
           {
-            "title": "Lions vs. Vikings score, live updates: Jahmyr Gibbs returns from ankle injury for big-time NFC North showdown on 'Sunday Night Football'",
-            "url": "https://sports.yahoo.com/nfl/live/lions-vikings-score-live-updates-highlights-stats-week-15-sunday-night-football-000005177.html",
-            "source": "Yahoo Sports"
+            "title": "Invincible Season 5 Gets Huge Image Comics Tie-In With Invincible Deluxe #1 And 44 Variants",
+            "url": "https://toonado.com/other/invincible-season-5-gets-huge-image-comics-tie-in-with-invincible-deluxe-1-and-44-variants-a10514",
+            "source": "Toonado.com"
           },
           {
-            "title": "Lions' Jahmyr Gibbs good to go vs. Vikings, but top reserves at RB out",
-            "url": "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/18/detroit-lions-injury-updates-jahmyr-gibbs-sione-vaki-isiah-pacheco-minnesota-vikings-jabari-small/93296283007/",
-            "source": "The Detroit News"
+            "title": "Skybound Expands Invincible Reprints for March 2027",
+            "url": "https://peradaban.id/en/skybound-invincible-march-2027",
+            "source": "Peradaban.id"
           }
         ],
         "geo": ""
       }
     },
     {
-      "keyword": "X to hide engagement metrics",
+      "keyword": "galactus",
+      "source": "google_trends",
+      "url": "https://trends.google.com/trending?geo=",
+      "score": 2.0,
+      "traffic": "100+",
+      "category": "",
+      "metadata": {
+        "news": [
+          {
+            "title": "Marvel Just Gave Galactus' Boss His Own Silver Surfer",
+            "url": "https://screenrant.com/living-tribunal-adjudicator-herald-marvel-lore/",
+            "source": "ScreenRant"
+          },
+          {
+            "title": "What’s the World Heart? Avengers: Doomsday’s Surprise Plot Device Explained",
+            "url": "https://comicbook.com/movies/feature/whats-the-world-heart-avengers-doomsdays-surprise-plot-device-explained/",
+            "source": "ComicBook.com"
+          },
+          {
+            "title": "What Is The World Heart? 'Avengers: Doomsday's Multiverse MacGuffin, Explained",
+            "url": "https://www.inverse.com/entertainment/what-is-the-world-heart-loki-avengers-doomsday",
+            "source": "Inverse"
+          }
+        ],
+        "geo": ""
+      }
+    },
+    {
+      "keyword": "OpenAI halts experimental EIM1 model",
       "source": "bluesky",
-      "url": "https://bsky.app/search?q=X to hide engagement metrics",
+      "url": "https://bsky.app/search?q=OpenAI halts experimental EIM1 model",
       "score": 100,
       "traffic": "",
       "category": "social",
       "metadata": {
-        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f49ae3ad5fdf"
+        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b17da9ee3499"
       }
     },
     {
-      "keyword": "FDA approves bleach cancer trial",
+      "keyword": "Lance Henriksen dies at 86",
       "source": "bluesky",
-      "url": "https://bsky.app/search?q=FDA approves bleach cancer trial",
+      "url": "https://bsky.app/search?q=Lance Henriksen dies at 86",
       "score": 95,
       "traffic": "",
       "category": "social",
       "metadata": {
-        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/655f2654355e"
+        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8cb8f9c0087d"
       }
     },
     {
-      "keyword": "Epstein files disclosure",
+      "keyword": "Frankie Valli dies",
       "source": "bluesky",
-      "url": "https://bsky.app/search?q=Epstein files disclosure",
+      "url": "https://bsky.app/search?q=Frankie Valli dies",
       "score": 90,
       "traffic": "",
       "category": "social",
       "metadata": {
-        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e9132e700a53"
-      }
-    },
-    {
-      "keyword": "Hbomberguy releases \"Adobe Must Die\"",
-      "source": "bluesky",
-      "url": "https://bsky.app/search?q=Hbomberguy releases \"Adobe Must Die\"",
-      "score": 85,
-      "traffic": "",
-      "category": "social",
-      "metadata": {
-        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/dfcf3616aff3"
-      }
-    },
-    {
-      "keyword": "Senate defense bill vote",
-      "source": "bluesky",
-      "url": "https://bsky.app/search?q=Senate defense bill vote",
-      "score": 80,
-      "traffic": "",
-      "category": "social",
-      "metadata": {
-        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/bb0c0f3fc91f"
+        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/39080e997408"
       }
     },
     {
       "keyword": "Russia's war in Ukraine",
       "source": "bluesky",
       "url": "https://bsky.app/search?q=Russia's war in Ukraine",
-      "score": 75,
+      "score": 85,
       "traffic": "",
       "category": "social",
       "metadata": {
@@ -1032,47 +991,69 @@
       }
     },
     {
-      "keyword": "Avengers: Doomsday opening weekend",
+      "keyword": "AI clone of indie racing game",
       "source": "bluesky",
-      "url": "https://bsky.app/search?q=Avengers: Doomsday opening weekend",
+      "url": "https://bsky.app/search?q=AI clone of indie racing game",
+      "score": 80,
+      "traffic": "",
+      "category": "social",
+      "metadata": {
+        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/77b10d4babe7"
+      }
+    },
+    {
+      "keyword": "2026 year in review",
+      "source": "bluesky",
+      "url": "https://bsky.app/search?q=2026 year in review",
+      "score": 75,
+      "traffic": "",
+      "category": "social",
+      "metadata": {
+        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/19e2f1de0dd3"
+      }
+    },
+    {
+      "keyword": "Burnham condemns briefings against King",
+      "source": "bluesky",
+      "url": "https://bsky.app/search?q=Burnham condemns briefings against King",
       "score": 70,
       "traffic": "",
       "category": "social",
       "metadata": {
-        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d97df5adec52"
+        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/929bdb51ef06"
       }
     },
     {
-      "keyword": "JD Vance heckled at Turning Point",
+      "keyword": "X to hide engagement metrics",
       "source": "bluesky",
-      "url": "https://bsky.app/search?q=JD Vance heckled at Turning Point",
+      "url": "https://bsky.app/search?q=X to hide engagement metrics",
       "score": 65,
       "traffic": "",
       "category": "social",
       "metadata": {
-        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ca26e81debf8"
+        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f49ae3ad5fdf"
       }
     },
     {
-      "keyword": "Grant cuts shrink cancer lab",
+      "keyword": "MAGA boycott of New York City",
       "source": "bluesky",
-      "url": "https://bsky.app/search?q=Grant cuts shrink cancer lab",
+      "url": "https://bsky.app/search?q=MAGA boycott of New York City",
       "score": 60,
       "traffic": "",
       "category": "social",
       "metadata": {
-        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/71a9158e177c"
+        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/50b07cd3ea75"
       }
     },
     {
-      "keyword": "Pangram AI detection in publishing",
+      "keyword": "Storm causes Seattle-area power outages",
       "source": "bluesky",
-      "url": "https://bsky.app/search?q=Pangram AI detection in publishing",
+      "url": "https://bsky.app/search?q=Storm causes Seattle-area power outages",
       "score": 55,
       "traffic": "",
       "category": "social",
       "metadata": {
-        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4ecb54387384"
+        "link": "/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4aee82c7c862"
       }
     },
     {
@@ -1080,7 +1061,7 @@
       "source": "bluesky",
       "url": "at://did:plc:3guzzweuqraryl3rdkimjamk/app.bsky.feed.generator/for-you",
       "score": 100,
-      "traffic": "54272 likes",
+      "traffic": "54276 likes",
       "category": "feed",
       "metadata": {
         "type": "feed",
@@ -1093,7 +1074,7 @@
       "source": "bluesky",
       "url": "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.feed.generator/whats-hot",
       "score": 100,
-      "traffic": "39806 likes",
+      "traffic": "39805 likes",
       "category": "feed",
       "metadata": {
         "type": "feed",
@@ -1106,7 +1087,7 @@
       "source": "bluesky",
       "url": "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.feed.generator/with-friends",
       "score": 100,
-      "traffic": "41443 likes",
+      "traffic": "41444 likes",
       "category": "feed",
       "metadata": {
         "type": "feed",
@@ -1144,12 +1125,12 @@
       "keyword": "🐾 DEV Pet Corner #11: Show Us Your Pets!",
       "source": "devto",
       "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-11-show-us-your-pets-1mn5",
-      "score": 10.2,
-      "traffic": "51 reactions",
+      "score": 14.4,
+      "traffic": "72 reactions",
       "category": "tech",
       "metadata": {
         "id": 5321137,
-        "comments": 7,
+        "comments": 10,
         "author": "hemapriya_kanagala",
         "tags": [
           "discuss",
@@ -1163,12 +1144,12 @@
       "keyword": "I got tired of my AI chatbot either knowing too much or too little about my project",
       "source": "devto",
       "url": "https://dev.to/necoz/i-got-tired-of-my-ai-chatbot-either-knowing-too-much-or-too-little-about-my-project-5djf",
-      "score": 14.8,
-      "traffic": "74 reactions",
+      "score": 15.4,
+      "traffic": "77 reactions",
       "category": "tech",
       "metadata": {
         "id": 5310272,
-        "comments": 18,
+        "comments": 31,
         "author": "effessdev",
         "tags": [
           "ai",
@@ -1179,15 +1160,34 @@
       }
     },
     {
+      "keyword": "12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language",
+      "source": "devto",
+      "url": "https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h",
+      "score": 3.0,
+      "traffic": "15 reactions",
+      "category": "tech",
+      "metadata": {
+        "id": 5325494,
+        "comments": 4,
+        "author": "varshithvhegde",
+        "tags": [
+          "ai",
+          "webdev",
+          "programming",
+          "opensource"
+        ]
+      }
+    },
+    {
       "keyword": "5 tools that helped me stop reaching for my phone between builds",
       "source": "devto",
       "url": "https://dev.to/james_anderson_h/5-tools-that-helped-me-stop-reaching-for-my-phone-between-builds-fal",
-      "score": 5.4,
-      "traffic": "27 reactions",
+      "score": 5.8,
+      "traffic": "29 reactions",
       "category": "tech",
       "metadata": {
         "id": 5318148,
-        "comments": 15,
+        "comments": 17,
         "author": "james_anderson_h",
         "tags": [
           "productivity",
@@ -1198,21 +1198,21 @@
       }
     },
     {
-      "keyword": "Why 90% of Side Projects Die in localhost:3000 (And How to Actually Ship)",
+      "keyword": "AI Avatar v32 (Anki Flashcards, Voxel Avatar, Image Generation, Avatar Run)🤩",
       "source": "devto",
-      "url": "https://dev.to/necoz/why-90-of-side-projects-die-in-localhost3000-and-how-to-actually-ship-5b4h",
-      "score": 10.4,
-      "traffic": "52 reactions",
+      "url": "https://dev.to/webdeveloperhyper/ai-avatar-v32-anki-flashcards-voxel-avatar-image-generation-avatar-run-m7o",
+      "score": 5.4,
+      "traffic": "27 reactions",
       "category": "tech",
       "metadata": {
-        "id": 5317537,
-        "comments": 34,
-        "author": "pratyush_ranjan_roul",
+        "id": 5210736,
+        "comments": 4,
+        "author": "webdeveloperhyper",
         "tags": [
+          "ai",
+          "webdev",
           "productivity",
-          "programming",
-          "tutorial",
-          "career"
+          "discuss"
         ]
       }
     },
@@ -1220,12 +1220,12 @@
       "keyword": "What's the biggest project you've ever built based on Lines of Code (LOC)?",
       "source": "devto",
       "url": "https://dev.to/akhourianmolkumar/whats-the-biggest-project-youve-ever-built-based-on-lines-of-code-loc-2mii",
-      "score": 9.6,
-      "traffic": "48 reactions",
+      "score": 10.2,
+      "traffic": "51 reactions",
       "category": "tech",
       "metadata": {
         "id": 5318546,
-        "comments": 61,
+        "comments": 63,
         "author": "akhourianmolkumar",
         "tags": [
           "discuss",
@@ -1236,30 +1236,11 @@
       }
     },
     {
-      "keyword": "Reddit experts please help me!",
-      "source": "devto",
-      "url": "https://dev.to/startupcafe/reddit-experts-please-help-me-130i",
-      "score": 6.6,
-      "traffic": "33 reactions",
-      "category": "tech",
-      "metadata": {
-        "id": 5317835,
-        "comments": 8,
-        "author": "pengeszikra",
-        "tags": [
-          "help",
-          "mentalhealth",
-          "beginners",
-          "socialmedia"
-        ]
-      }
-    },
-    {
       "keyword": "I fired a burst of requests at DigitalOcean's new quota endpoint",
       "source": "devto",
       "url": "https://dev.to/alexgeorgiev17/i-fired-a-burst-of-requests-at-digitaloceans-new-quota-endpoint-bbf",
-      "score": 2.4,
-      "traffic": "12 reactions",
+      "score": 2.8,
+      "traffic": "14 reactions",
       "category": "tech",
       "metadata": {
         "id": 5318411,
@@ -1277,8 +1258,8 @@
       "keyword": "I checked whether a QR code really flips a 422B model",
       "source": "devto",
       "url": "https://dev.to/asynchronope/i-checked-whether-a-qr-code-really-flips-a-422b-model-5bpb",
-      "score": 0.8,
-      "traffic": "4 reactions",
+      "score": 1.0,
+      "traffic": "5 reactions",
       "category": "tech",
       "metadata": {
         "id": 5319061,
@@ -1293,15 +1274,34 @@
       }
     },
     {
+      "keyword": "Embeddings Explained: From LLM Internals to Vector Databases and RAG",
+      "source": "devto",
+      "url": "https://dev.to/amananandrai/embeddings-explained-from-llm-internals-to-vector-databases-and-rag-31b",
+      "score": 4.0,
+      "traffic": "20 reactions",
+      "category": "tech",
+      "metadata": {
+        "id": 5323612,
+        "comments": 3,
+        "author": "amananandrai",
+        "tags": [
+          "ai",
+          "rag",
+          "machinelearning",
+          "beginners"
+        ]
+      }
+    },
+    {
       "keyword": "I Built a Zero-Knowledge MCP Bridge to Let Claude.ai Edit My Local Codebase Safely",
       "source": "devto",
       "url": "https://dev.to/startupcafe/i-built-a-zero-knowledge-mcp-bridge-to-let-claudeai-edit-my-local-codebase-safely-1a45",
-      "score": 5.0,
-      "traffic": "25 reactions",
+      "score": 5.2,
+      "traffic": "26 reactions",
       "category": "tech",
       "metadata": {
         "id": 5319250,
-        "comments": 1,
+        "comments": 2,
         "author": "quantumtechcoder",
         "tags": [
           "mcp",
@@ -1312,21 +1312,40 @@
       }
     },
     {
-      "keyword": "Prompt Injection Evals — Six Models, One Boundary, Nothing Left the Company",
+      "keyword": "What If npm install Gave You a Receipt?",
       "source": "devto",
-      "url": "https://dev.to/heyvaldemar/prompt-injection-evals-six-models-one-boundary-nothing-left-the-company-30n8",
-      "score": 2.4,
-      "traffic": "12 reactions",
+      "url": "https://dev.to/sachinsingh018/what-if-npm-install-gave-you-a-receipt-1nai",
+      "score": 13.2,
+      "traffic": "66 reactions",
       "category": "tech",
       "metadata": {
-        "id": 5316227,
-        "comments": 32,
-        "author": "heyvaldemar",
+        "id": 5321408,
+        "comments": 51,
+        "author": "sachinsingh018",
+        "tags": [
+          "showdev",
+          "mcp",
+          "typescript",
+          "discuss"
+        ]
+      }
+    },
+    {
+      "keyword": "What happens when an AI agent's API call dies halfway? I killed one to find out.",
+      "source": "devto",
+      "url": "https://dev.to/alpkeskin/i-ran-kill-9-in-the-middle-of-an-agents-api-call-then-i-counted-the-servers-4d6o",
+      "score": 1.4,
+      "traffic": "7 reactions",
+      "category": "tech",
+      "metadata": {
+        "id": 5319578,
+        "comments": 12,
+        "author": "alpkeskin",
         "tags": [
           "ai",
-          "aiagents",
-          "llm",
-          "security"
+          "agents",
+          "mcp",
+          "opensource"
         ]
       }
     },
@@ -1348,76 +1367,40 @@
       }
     },
     {
-      "keyword": "Hushkey: a hands-free breath and blink calm switch for limited hand mobility",
+      "keyword": "Designing the Perfect Routine Is My Favorite Way to Procrastinate",
       "source": "devto",
-      "url": "https://dev.to/priyanshu_jha_eee132b17e5/hushkey-a-hands-free-breath-and-blink-calm-switch-for-limited-hand-mobility-gef",
-      "score": 1.0,
-      "traffic": "5 reactions",
+      "url": "https://dev.to/dhvl_agrvt/designing-the-perfect-routine-is-my-favorite-way-to-procrastinate-e2l",
+      "score": 2.0,
+      "traffic": "10 reactions",
       "category": "tech",
       "metadata": {
-        "id": 5321254,
+        "id": 5319587,
         "comments": 2,
-        "author": "priyanshu_jha_eee132b17e5",
+        "author": "dhvl_agrvt",
         "tags": [
-          "devchallenge",
-          "presagechallenge"
+          "productivity",
+          "learning",
+          "career",
+          "discuss"
         ]
       }
     },
     {
-      "keyword": "📊 The Results: Near-ADAPT Quality, ~40% Fewer Layers, 200x Faster (and Why the Smaller Model Won)",
+      "keyword": "7 ms, 0 tokens. Sentry showed me I’d sent the right orders to the wrong customer.",
       "source": "devto",
-      "url": "https://dev.to/mrzaizai2k/the-results-near-adapt-quality-40-fewer-layers-200x-faster-and-why-the-smaller-model-won-4cdg",
-      "score": 1.0,
-      "traffic": "5 reactions",
+      "url": "https://dev.to/c0demafia/7-ms-0-tokens-sentry-showed-me-id-sent-the-right-orders-to-the-wrong-customer-33lk",
+      "score": 1.2,
+      "traffic": "6 reactions",
       "category": "tech",
       "metadata": {
-        "id": 5039057,
+        "id": 5321761,
         "comments": 0,
-        "author": "mrzaizai2k",
+        "author": "c0demafia",
         "tags": [
-          "mrzaizai2k",
-          "llm",
-          "quantum",
-          "machinelearning"
-        ]
-      }
-    },
-    {
-      "keyword": "I built audio stories you play with your body. Turn toward a sound, hold your breath, close your eyes and listen",
-      "source": "devto",
-      "url": "https://dev.to/malbolged/i-built-audio-stories-you-play-with-your-body-turn-toward-a-sound-hold-your-breath-close-your-3fl8",
-      "score": 0.2,
-      "traffic": "1 reactions",
-      "category": "tech",
-      "metadata": {
-        "id": 5316799,
-        "comments": 0,
-        "author": "malbolged",
-        "tags": [
+          "sentrychallenge",
           "devchallenge",
-          "presagechallenge",
-          "gamedev",
-          "a11y"
-        ]
-      }
-    },
-    {
-      "keyword": "do agents need memory?",
-      "source": "devto",
-      "url": "https://dev.to/elregaldo/do-agents-need-memory-6eo",
-      "score": 0.4,
-      "traffic": "2 reactions",
-      "category": "tech",
-      "metadata": {
-        "id": 5319619,
-        "comments": 2,
-        "author": "elregaldo",
-        "tags": [
           "ai",
-          "agents",
-          "llm",
-          "claude"
+          "python"
         ]
       }
     },
@@ -1425,12 +1408,12 @@
       "keyword": "We have protobuf at home",
       "source": "lobsters",
       "url": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/",
-      "score": 5.7,
-      "traffic": "17 points",
+      "score": 12.0,
+      "traffic": "36 points",
       "category": "tech",
       "metadata": {
         "id": "ahbqfs",
-        "comments": 3,
+        "comments": 4,
         "submitter": "linkdd",
         "tags": [
           "c",
@@ -1439,15 +1422,32 @@
       }
     },
     {
+      "keyword": "yubikey-agent, Now with Post-Quantum SSH Keys",
+      "source": "lobsters",
+      "url": "https://words.filippo.io/yubikey-agent-pqc/",
+      "score": 7.3,
+      "traffic": "22 points",
+      "category": "tech",
+      "metadata": {
+        "id": "l1bhmq",
+        "comments": 1,
+        "submitter": "winter",
+        "tags": [
+          "release",
+          "security"
+        ]
+      }
+    },
+    {
       "keyword": "Adobe Must Die",
       "source": "lobsters",
       "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
-      "score": 32.0,
-      "traffic": "96 points",
+      "score": 36.0,
+      "traffic": "108 points",
       "category": "tech",
       "metadata": {
         "id": "r0swnt",
-        "comments": 24,
+        "comments": 29,
         "submitter": "FedericoSchonborn",
         "tags": [
           "finance",
@@ -1460,8 +1460,8 @@
       "keyword": "The idea was so cool, I just had to try it",
       "source": "lobsters",
       "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
-      "score": 18.3,
-      "traffic": "55 points",
+      "score": 20.0,
+      "traffic": "60 points",
       "category": "tech",
       "metadata": {
         "id": "ehd2d8",
@@ -1474,27 +1474,11 @@
       }
     },
     {
-      "keyword": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19",
-      "source": "lobsters",
-      "url": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
-      "score": 12.3,
-      "traffic": "37 points",
-      "category": "tech",
-      "metadata": {
-        "id": "bqr7fk",
-        "comments": 2,
-        "submitter": "scanner_brightly",
-        "tags": [
-          "security"
-        ]
-      }
-    },
-    {
       "keyword": "A 17 year old macOS bug",
       "source": "lobsters",
       "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-      "score": 4.0,
-      "traffic": "12 points",
+      "score": 6.7,
+      "traffic": "20 points",
       "category": "tech",
       "metadata": {
         "id": "prxzq7",
@@ -1507,15 +1491,31 @@
       }
     },
     {
+      "keyword": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19",
+      "source": "lobsters",
+      "url": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
+      "score": 14.0,
+      "traffic": "42 points",
+      "category": "tech",
+      "metadata": {
+        "id": "bqr7fk",
+        "comments": 4,
+        "submitter": "scanner_brightly",
+        "tags": [
+          "security"
+        ]
+      }
+    },
+    {
       "keyword": "How I made a custom game engine and released my first indie game",
       "source": "lobsters",
       "url": "https://www.youtube.com/watch?v=vgLJN18-FWI",
-      "score": 1.3,
-      "traffic": "4 points",
+      "score": 2.7,
+      "traffic": "8 points",
       "category": "tech",
       "metadata": {
         "id": "jwv7eq",
-        "comments": 0,
+        "comments": 1,
         "submitter": "migue",
         "tags": [
           "c++",
@@ -1526,11 +1526,27 @@
       }
     },
     {
+      "keyword": "Pattern Matching for C++29",
+      "source": "lobsters",
+      "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/",
+      "score": 2.0,
+      "traffic": "6 points",
+      "category": "tech",
+      "metadata": {
+        "id": "v42p9p",
+        "comments": 2,
+        "submitter": "jessicah",
+        "tags": [
+          "c++"
+        ]
+      }
+    },
+    {
       "keyword": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
       "source": "lobsters",
       "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
-      "score": 9.3,
-      "traffic": "28 points",
+      "score": 12.0,
+      "traffic": "36 points",
       "category": "tech",
       "metadata": {
         "id": "scp6wz",
@@ -1542,28 +1558,11 @@
       }
     },
     {
-      "keyword": "yubikey-agent, Now with Post-Quantum SSH Keys",
-      "source": "lobsters",
-      "url": "https://words.filippo.io/yubikey-agent-pqc/",
-      "score": 1.3,
-      "traffic": "4 points",
-      "category": "tech",
-      "metadata": {
-        "id": "l1bhmq",
-        "comments": 0,
-        "submitter": "winter",
-        "tags": [
-          "release",
-          "security"
-        ]
-      }
-    },
-    {
       "keyword": "Pwning the Wii: Contentbomb",
       "source": "lobsters",
       "url": "https://layle.me/posts/contentbomb/",
-      "score": 8.7,
-      "traffic": "26 points",
+      "score": 11.3,
+      "traffic": "34 points",
       "category": "tech",
       "metadata": {
         "id": "fxzlvy",
@@ -1577,19 +1576,20 @@
       }
     },
     {
-      "keyword": "Are we over Electron yet?",
+      "keyword": "We're probably looking at the end of running \"stable versions\"",
       "source": "lobsters",
-      "url": "https://areweoverelectronyet.com",
-      "score": 17.0,
-      "traffic": "51 points",
+      "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
+      "score": 2.7,
+      "traffic": "8 points",
       "category": "tech",
       "metadata": {
-        "id": "pxroda",
-        "comments": 53,
-        "submitter": "lr0",
+        "id": "y0iwmd",
+        "comments": 7,
+        "submitter": "ggpsv",
         "tags": [
-          "javascript",
-          "web"
+          "culture",
+          "programming",
+          "security"
         ]
       }
     },
@@ -1597,12 +1597,12 @@
       "keyword": "Oxygen Labs Project Experimenting With New KDE Styling Concepts",
       "source": "lobsters",
       "url": "https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling",
-      "score": 1.3,
-      "traffic": "4 points",
+      "score": 2.0,
+      "traffic": "6 points",
       "category": "tech",
       "metadata": {
         "id": "k8cwwf",
-        "comments": 4,
+        "comments": 10,
         "submitter": "mrunix",
         "tags": [
           "design",
@@ -1611,11 +1611,45 @@
       }
     },
     {
+      "keyword": "The Invisible Prison",
+      "source": "lobsters",
+      "url": "https://www.youtube.com/watch?v=8v0lqe8j58Y",
+      "score": 1.0,
+      "traffic": "3 points",
+      "category": "tech",
+      "metadata": {
+        "id": "kwsiyu",
+        "comments": 0,
+        "submitter": "jellydeck",
+        "tags": [
+          "art",
+          "video"
+        ]
+      }
+    },
+    {
+      "keyword": "Are we over Electron yet?",
+      "source": "lobsters",
+      "url": "https://areweoverelectronyet.com",
+      "score": 17.0,
+      "traffic": "51 points",
+      "category": "tech",
+      "metadata": {
+        "id": "pxroda",
+        "comments": 55,
+        "submitter": "lr0",
+        "tags": [
+          "javascript",
+          "web"
+        ]
+      }
+    },
+    {
       "keyword": "What code looks like when you're blind",
       "source": "lobsters",
       "url": "https://quin.fyi/posts/what-code-looks-like.html",
-      "score": 68.0,
-      "traffic": "204 points",
+      "score": 69.3,
+      "traffic": "208 points",
       "category": "tech",
       "metadata": {
         "id": "tqjdmp",
@@ -1627,58 +1661,6 @@
       }
     },
     {
-      "keyword": "Brilliant Computer Chip Diné Weaving",
-      "source": "lobsters",
-      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
-      "score": 12.0,
-      "traffic": "36 points",
-      "category": "tech",
-      "metadata": {
-        "id": "21rcfi",
-        "comments": 1,
-        "submitter": "calvin",
-        "tags": [
-          "art",
-          "hardware",
-          "historical"
-        ]
-      }
-    },
-    {
-      "keyword": "Is this a pigeon? (×300)",
-      "source": "lobsters",
-      "url": "https://johnlian.net/posts/wingdex/",
-      "score": 7.7,
-      "traffic": "23 points",
-      "category": "tech",
-      "metadata": {
-        "id": "4ipnyn",
-        "comments": 1,
-        "submitter": "w0nder1ng",
-        "tags": [
-          "ai",
-          "mobile"
-        ]
-      }
-    },
-    {
-      "keyword": "Three bugs in Anthropic's verified Rattle parser",
-      "source": "lobsters",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "score": 36.0,
-      "traffic": "108 points",
-      "category": "tech",
-      "metadata": {
-        "id": "22yiyc",
-        "comments": 39,
-        "submitter": "modulovalue",
-        "tags": [
-          "compilers",
-          "formalmethods"
-        ]
-      }
-    },
-    {
       "keyword": "nginx",
       "source": "dockerhub",
       "url": "https://hub.docker.com/_/nginx",
@@ -1686,8 +1668,8 @@
       "traffic": "13.8B pulls",
       "category": "devops",
       "metadata": {
-        "star_count": 21451,
-        "pull_count": 13750179111,
+        "star_count": 21450,
+        "pull_count": 13751312586,
         "description": "Official build of Nginx."
       }
     },
@@ -1700,7 +1682,7 @@
       "category": "devops",
       "metadata": {
         "star_count": 2479,
-        "pull_count": 13476655543,
+        "pull_count": 13476823292,
         "description": "Free & open source, high-performance, distributed memory object caching system."
       }
     },
@@ -1713,7 +1695,7 @@
       "category": "devops",
       "metadata": {
         "star_count": 15072,
-        "pull_count": 13405726810,
+        "pull_count": 13412112998,
         "description": "The PostgreSQL object-relational database system provides reliability and data integrity."
       }
     },
@@ -1726,7 +1708,7 @@
       "category": "devops",
       "metadata": {
         "star_count": 3526,
-        "pull_count": 13147022214,
+        "pull_count": 13147926948,
         "description": "Busybox base image."
       }
     },
@@ -1734,12 +1716,12 @@
       "keyword": "alpine",
       "source": "dockerhub",
       "url": "https://hub.docker.com/_/alpine",
-      "score": 12.7,
-      "traffic": "12.7B pulls",
+      "score": 12.8,
+      "traffic": "12.8B pulls",
       "category": "devops",
       "metadata": {
-        "star_count": 11588,
-        "pull_count": 12749342924,
+        "star_count": 11587,
+        "pull_count": 12750940174,
         "description": "A minimal Docker image based on Alpine Linux with a complete package index and only 5 MB in size!"
       }
     },
@@ -1752,7 +1734,7 @@
       "category": "devops",
       "metadata": {
         "star_count": 13651,
-        "pull_count": 12010715880,
+        "pull_count": 12013036535,
         "description": "Redis is the world’s fastest data platform for caching, vector search, and NoSQL databases."
       }
     },
@@ -1765,7 +1747,7 @@
       "category": "devops",
       "metadata": {
         "star_count": 17886,
-        "pull_count": 10274157013,
+        "pull_count": 10274871661,
         "description": "Ubuntu is a Debian-based Linux operating system based on free software."
       }
     },
@@ -1778,7 +1760,7 @@
       "category": "devops",
       "metadata": {
         "star_count": 10563,
-        "pull_count": 9972018649,
+        "pull_count": 9974654992,
         "description": "Python is an interpreted, interactive, object-oriented, open-source programming language."
       }
     },
@@ -1790,8 +1772,8 @@
       "traffic": "7.8B pulls",
       "category": "devops",
       "metadata": {
-        "star_count": 14215,
-        "pull_count": 7787609278,
+        "star_count": 14214,
+        "pull_count": 7790353969,
         "description": "Node.js is a JavaScript-based platform for server-side and networking applications."
       }
     },
@@ -1803,8 +1785,8 @@
       "traffic": "5.4B pulls",
       "category": "devops",
       "metadata": {
-        "star_count": 16205,
-        "pull_count": 5378679816,
+        "star_count": 16204,
+        "pull_count": 5379587302,
         "description": "MySQL is a widely used, open-source relational database management system (RDBMS)."
       }
     },
@@ -1817,7 +1799,7 @@
       "category": "devops",
       "metadata": {
         "star_count": 10755,
-        "pull_count": 4985844197,
+        "pull_count": 4986271228,
         "description": "MongoDB document databases provide high availability and easy scalability."
       }
     },
@@ -1830,7 +1812,7 @@
       "category": "devops",
       "metadata": {
         "star_count": 4935,
-        "pull_count": 4771519150,
+        "pull_count": 4771595751,
         "description": "The Apache HTTP Server Project"
       }
     },
@@ -1843,7 +1825,7 @@
       "category": "devops",
       "metadata": {
         "star_count": 5379,
-        "pull_count": 3957033373,
+        "pull_count": 3957260215,
         "description": "RabbitMQ is an open source multi-protocol messaging broker."
       }
     },
@@ -1856,7 +1838,7 @@
       "category": "devops",
       "metadata": {
         "star_count": 2757,
-        "pull_count": 3725434478,
+        "pull_count": 3725873411,
         "description": "Docker in Docker! (commonly known as \"dind\")"
       }
     },
@@ -1869,34 +1851,8 @@
       "category": "devops",
       "metadata": {
         "star_count": 3688,
-        "pull_count": 3643683735,
+        "pull_count": 3644005526,
         "description": "Traefik, The Cloud Native Edge Router"
-      }
-    },
-    {
-      "keyword": "typescript",
-      "source": "npm",
-      "url": "https://www.npmjs.com/package/typescript",
-      "score": 100,
-      "traffic": "44,544,218 downloads/day",
-      "category": "javascript",
-      "metadata": {
-        "downloads_daily": 44544218,
-        "downloads_weekly": 492630025,
-        "daily_growth": -36.7
-      }
-    },
-    {
-      "keyword": "esbuild",
-      "source": "npm",
-      "url": "https://www.npmjs.com/package/esbuild",
-      "score": 100,
-      "traffic": "44,085,995 downloads/day",
-      "category": "javascript",
-      "metadata": {
-        "downloads_daily": 44085995,
-        "downloads_weekly": 472485679,
-        "daily_growth": -34.7
       }
     },
     {
@@ -1904,12 +1860,38 @@
       "source": "npm",
       "url": "https://www.npmjs.com/package/zod",
       "score": 100,
-      "traffic": "43,705,093 downloads/day",
+      "traffic": "43,564,910 downloads/day",
       "category": "javascript",
       "metadata": {
-        "downloads_daily": 43705093,
-        "downloads_weekly": 523844903,
-        "daily_growth": -41.6
+        "downloads_daily": 43564910,
+        "downloads_weekly": 521606263,
+        "daily_growth": -41.5
+      }
+    },
+    {
+      "keyword": "typescript",
+      "source": "npm",
+      "url": "https://www.npmjs.com/package/typescript",
+      "score": 100,
+      "traffic": "43,155,720 downloads/day",
+      "category": "javascript",
+      "metadata": {
+        "downloads_daily": 43155720,
+        "downloads_weekly": 491754761,
+        "daily_growth": -38.6
+      }
+    },
+    {
+      "keyword": "esbuild",
+      "source": "npm",
+      "url": "https://www.npmjs.com/package/esbuild",
+      "score": 100,
+      "traffic": "43,066,312 downloads/day",
+      "category": "javascript",
+      "metadata": {
+        "downloads_daily": 43066312,
+        "downloads_weekly": 471039138,
+        "daily_growth": -36.0
       }
     },
     {
@@ -1917,12 +1899,12 @@
       "source": "npm",
       "url": "https://www.npmjs.com/package/vite",
       "score": 100,
-      "traffic": "30,650,993 downloads/day",
+      "traffic": "30,084,539 downloads/day",
       "category": "javascript",
       "metadata": {
-        "downloads_daily": 30650993,
-        "downloads_weekly": 322261077,
-        "daily_growth": -33.4
+        "downloads_daily": 30084539,
+        "downloads_weekly": 321874516,
+        "daily_growth": -34.6
       }
     },
     {
@@ -1930,12 +1912,12 @@
       "source": "npm",
       "url": "https://www.npmjs.com/package/react",
       "score": 100,
-      "traffic": "28,376,344 downloads/day",
+      "traffic": "27,799,010 downloads/day",
       "category": "javascript",
       "metadata": {
-        "downloads_daily": 28376344,
-        "downloads_weekly": 297588376,
-        "daily_growth": -33.3
+        "downloads_daily": 27799010,
+        "downloads_weekly": 296927188,
+        "daily_growth": -34.5
       }
     },
     {
@@ -1943,12 +1925,12 @@
       "source": "npm",
       "url": "https://www.npmjs.com/package/hono",
       "score": 100,
-      "traffic": "11,744,446 downloads/day",
+      "traffic": "11,414,541 downloads/day",
       "category": "javascript",
       "metadata": {
-        "downloads_daily": 11744446,
-        "downloads_weekly": 127081947,
-        "daily_growth": -35.3
+        "downloads_daily": 11414541,
+        "downloads_weekly": 126516741,
+        "daily_growth": -36.8
       }
     },
     {
@@ -1956,12 +1938,12 @@
       "source": "npm",
       "url": "https://www.npmjs.com/package/next",
       "score": 100,
-      "traffic": "9,209,304 downloads/day",
+      "traffic": "9,120,860 downloads/day",
       "category": "javascript",
       "metadata": {
-        "downloads_daily": 9209304,
-        "downloads_weekly": 95722617,
-        "daily_growth": -32.7
+        "downloads_daily": 9120860,
+        "downloads_weekly": 95723648,
+        "daily_growth": -33.3
       }
     },
     {
@@ -1969,12 +1951,12 @@
       "source": "npm",
       "url": "https://www.npmjs.com/package/drizzle-orm",
       "score": 100,
-      "traffic": "5,560,927 downloads/day",
+      "traffic": "5,444,570 downloads/day",
       "category": "javascript",
       "metadata": {
-        "downloads_daily": 5560927,
-        "downloads_weekly": 55585417,
-        "daily_growth": -30.0
+        "downloads_daily": 5444570,
+        "downloads_weekly": 55546947,
+        "daily_growth": -31.4
       }
     },
     {
@@ -1982,77 +1964,77 @@
       "source": "npm",
       "url": "https://www.npmjs.com/package/effect",
       "score": 100,
-      "traffic": "5,274,414 downloads/day",
+      "traffic": "5,436,726 downloads/day",
       "category": "javascript",
       "metadata": {
-        "downloads_daily": 5274414,
-        "downloads_weekly": 56575675,
-        "daily_growth": -34.7
+        "downloads_daily": 5436726,
+        "downloads_weekly": 56119041,
+        "daily_growth": -32.2
       }
     },
     {
       "keyword": "vue",
       "source": "npm",
       "url": "https://www.npmjs.com/package/vue",
-      "score": 49.8,
-      "traffic": "2,488,903 downloads/day",
+      "score": 51.9,
+      "traffic": "2,594,437 downloads/day",
       "category": "javascript",
       "metadata": {
-        "downloads_daily": 2488903,
-        "downloads_weekly": 29226817,
-        "daily_growth": -40.4
+        "downloads_daily": 2594437,
+        "downloads_weekly": 29618567,
+        "daily_growth": -38.7
       }
     },
     {
       "keyword": "prisma",
       "source": "npm",
       "url": "https://www.npmjs.com/package/prisma",
-      "score": 47.1,
-      "traffic": "2,354,515 downloads/day",
+      "score": 46.8,
+      "traffic": "2,337,515 downloads/day",
       "category": "javascript",
       "metadata": {
-        "downloads_daily": 2354515,
-        "downloads_weekly": 26990367,
-        "daily_growth": -38.9
+        "downloads_daily": 2337515,
+        "downloads_weekly": 26884408,
+        "daily_growth": -39.1
       }
     },
     {
       "keyword": "astro",
       "source": "npm",
       "url": "https://www.npmjs.com/package/astro",
-      "score": 29.8,
-      "traffic": "1,487,594 downloads/day",
+      "score": 30.1,
+      "traffic": "1,505,471 downloads/day",
       "category": "javascript",
       "metadata": {
-        "downloads_daily": 1487594,
-        "downloads_weekly": 14177334,
-        "daily_growth": -26.6
+        "downloads_daily": 1505471,
+        "downloads_weekly": 14175141,
+        "daily_growth": -25.7
       }
     },
     {
       "keyword": "svelte",
       "source": "npm",
       "url": "https://www.npmjs.com/package/svelte",
-      "score": 22.3,
-      "traffic": "1,112,625 downloads/day",
+      "score": 21.1,
+      "traffic": "1,057,145 downloads/day",
       "category": "javascript",
       "metadata": {
-        "downloads_daily": 1112625,
-        "downloads_weekly": 11713801,
-        "daily_growth": -33.5
+        "downloads_daily": 1057145,
+        "downloads_weekly": 11747900,
+        "daily_growth": -37.0
       }
     },
     {
       "keyword": "bun",
       "source": "npm",
       "url": "https://www.npmjs.com/package/bun",
-      "score": 13.5,
-      "traffic": "677,055 downloads/day",
+      "score": 11.9,
+      "traffic": "596,688 downloads/day",
       "category": "javascript",
       "metadata": {
-        "downloads_daily": 677055,
-        "downloads_weekly": 7440561,
-        "daily_growth": -36.3
+        "downloads_daily": 596688,
+        "downloads_weekly": 7301992,
+        "daily_growth": -42.8
       }
     },
     {
@@ -2060,12 +2042,12 @@
       "source": "npm",
       "url": "https://www.npmjs.com/package/trpc",
       "score": 0.0,
-      "traffic": "27 downloads/day",
+      "traffic": "74 downloads/day",
       "category": "javascript",
       "metadata": {
-        "downloads_daily": 27,
-        "downloads_weekly": 658,
-        "daily_growth": -71.3
+        "downloads_daily": 74,
+        "downloads_weekly": 670,
+        "daily_growth": -22.7
       }
     },
     {
@@ -2265,32 +2247,6 @@
       }
     },
     {
-      "keyword": "Bitcoin",
-      "source": "coingecko",
-      "url": "https://www.coingecko.com/en/coins/bitcoin",
-      "score": 98,
-      "traffic": "Rank #1",
-      "category": "crypto",
-      "metadata": {
-        "symbol": "BTC",
-        "market_cap_rank": 1,
-        "thumb": "https://coin-images.coingecko.com/coins/images/1/standard/bitcoin.png?1696501400"
-      }
-    },
-    {
-      "keyword": "Ethena",
-      "source": "coingecko",
-      "url": "https://www.coingecko.com/en/coins/ethena",
-      "score": 10,
-      "traffic": "Rank #45",
-      "category": "crypto",
-      "metadata": {
-        "symbol": "ENA",
-        "market_cap_rank": 45,
-        "thumb": "https://coin-images.coingecko.com/coins/images/36530/standard/ethena.png?1711701436"
-      }
-    },
-    {
       "keyword": "Ondo",
       "source": "coingecko",
       "url": "https://www.coingecko.com/en/coins/ondo-finance",
@@ -2301,136 +2257,6 @@
         "symbol": "ONDO",
         "market_cap_rank": 69,
         "thumb": "https://coin-images.coingecko.com/coins/images/26580/standard/ONDO.png?1696525656"
-      }
-    },
-    {
-      "keyword": "NEAR Protocol",
-      "source": "coingecko",
-      "url": "https://www.coingecko.com/en/coins/near",
-      "score": 48,
-      "traffic": "Rank #26",
-      "category": "crypto",
-      "metadata": {
-        "symbol": "NEAR",
-        "market_cap_rank": 26,
-        "thumb": "https://coin-images.coingecko.com/coins/images/10365/standard/near.jpg?1696510367"
-      }
-    },
-    {
-      "keyword": "Zcash",
-      "source": "coingecko",
-      "url": "https://www.coingecko.com/en/coins/zcash",
-      "score": 78,
-      "traffic": "Rank #11",
-      "category": "crypto",
-      "metadata": {
-        "symbol": "ZEC",
-        "market_cap_rank": 11,
-        "thumb": "https://coin-images.coingecko.com/coins/images/486/standard/Brandmark-Yellow_%281%29.png?1785810558"
-      }
-    },
-    {
-      "keyword": "Pons",
-      "source": "coingecko",
-      "url": "https://www.coingecko.com/en/coins/pons",
-      "score": 10,
-      "traffic": "Rank #224",
-      "category": "crypto",
-      "metadata": {
-        "symbol": "PONS",
-        "market_cap_rank": 224,
-        "thumb": "https://coin-images.coingecko.com/coins/images/102174571/standard/jhitvkisdq8fhxvimdkpcw7y3dx5.?1784093932"
-      }
-    },
-    {
-      "keyword": "Initia",
-      "source": "coingecko",
-      "url": "https://www.coingecko.com/en/coins/initia",
-      "score": 10,
-      "traffic": "Rank #293",
-      "category": "crypto",
-      "metadata": {
-        "symbol": "INIT",
-        "market_cap_rank": 293,
-        "thumb": "https://coin-images.coingecko.com/coins/images/40138/standard/initia_symbol_white.png?1745511525"
-      }
-    },
-    {
-      "keyword": "Artificial Superintelligence Alliance",
-      "source": "coingecko",
-      "url": "https://www.coingecko.com/en/coins/fetch-ai",
-      "score": 10,
-      "traffic": "Rank #151",
-      "category": "crypto",
-      "metadata": {
-        "symbol": "FET",
-        "market_cap_rank": 151,
-        "thumb": "https://coin-images.coingecko.com/coins/images/5681/standard/ASI.png?1719827289"
-      }
-    },
-    {
-      "keyword": "Hyperliquid",
-      "source": "coingecko",
-      "url": "https://www.coingecko.com/en/coins/hyperliquid",
-      "score": 80,
-      "traffic": "Rank #10",
-      "category": "crypto",
-      "metadata": {
-        "symbol": "HYPE",
-        "market_cap_rank": 10,
-        "thumb": "https://coin-images.coingecko.com/coins/images/50882/standard/hyperliquid.jpg?1729431300"
-      }
-    },
-    {
-      "keyword": "Pump.fun",
-      "source": "coingecko",
-      "url": "https://www.coingecko.com/en/coins/pump-fun",
-      "score": 10,
-      "traffic": "Rank #67",
-      "category": "crypto",
-      "metadata": {
-        "symbol": "PUMP",
-        "market_cap_rank": 67,
-        "thumb": "https://coin-images.coingecko.com/coins/images/67164/standard/pump.jpg?1751949376"
-      }
-    },
-    {
-      "keyword": "XRP",
-      "source": "coingecko",
-      "url": "https://www.coingecko.com/en/coins/ripple",
-      "score": 88,
-      "traffic": "Rank #6",
-      "category": "crypto",
-      "metadata": {
-        "symbol": "XRP",
-        "market_cap_rank": 6,
-        "thumb": "https://coin-images.coingecko.com/coins/images/44/standard/xrp-symbol-white-128.png?1696501442"
-      }
-    },
-    {
-      "keyword": "Solana",
-      "source": "coingecko",
-      "url": "https://www.coingecko.com/en/coins/solana",
-      "score": 86,
-      "traffic": "Rank #7",
-      "category": "crypto",
-      "metadata": {
-        "symbol": "SOL",
-        "market_cap_rank": 7,
-        "thumb": "https://coin-images.coingecko.com/coins/images/4128/standard/solana.png?1718769756"
-      }
-    },
-    {
-      "keyword": "Grass",
-      "source": "coingecko",
-      "url": "https://www.coingecko.com/en/coins/grass",
-      "score": 10,
-      "traffic": "Rank #133",
-      "category": "crypto",
-      "metadata": {
-        "symbol": "GRASS",
-        "market_cap_rank": 133,
-        "thumb": "https://coin-images.coingecko.com/coins/images/40094/standard/Grass.jpg?1725697048"
       }
     },
     {
@@ -2447,16 +2273,172 @@
       }
     },
     {
-      "keyword": "Ethereum",
+      "keyword": "Bitcoin",
       "source": "coingecko",
-      "url": "https://www.coingecko.com/en/coins/ethereum",
-      "score": 96,
-      "traffic": "Rank #2",
+      "url": "https://www.coingecko.com/en/coins/bitcoin",
+      "score": 98,
+      "traffic": "Rank #1",
       "category": "crypto",
       "metadata": {
-        "symbol": "ETH",
-        "market_cap_rank": 2,
-        "thumb": "https://coin-images.coingecko.com/coins/images/279/standard/ethereum.png?1696501628"
+        "symbol": "BTC",
+        "market_cap_rank": 1,
+        "thumb": "https://coin-images.coingecko.com/coins/images/1/standard/bitcoin.png?1696501400"
+      }
+    },
+    {
+      "keyword": "Solana",
+      "source": "coingecko",
+      "url": "https://www.coingecko.com/en/coins/solana",
+      "score": 86,
+      "traffic": "Rank #7",
+      "category": "crypto",
+      "metadata": {
+        "symbol": "SOL",
+        "market_cap_rank": 7,
+        "thumb": "https://coin-images.coingecko.com/coins/images/4128/standard/solana.png?1718769756"
+      }
+    },
+    {
+      "keyword": "Starknet",
+      "source": "coingecko",
+      "url": "https://www.coingecko.com/en/coins/starknet",
+      "score": 10,
+      "traffic": "Rank #101",
+      "category": "crypto",
+      "metadata": {
+        "symbol": "STRK",
+        "market_cap_rank": 101,
+        "thumb": "https://coin-images.coingecko.com/coins/images/26433/standard/starknet.png?1696525507"
+      }
+    },
+    {
+      "keyword": "Aave",
+      "source": "coingecko",
+      "url": "https://www.coingecko.com/en/coins/aave",
+      "score": 10,
+      "traffic": "Rank #53",
+      "category": "crypto",
+      "metadata": {
+        "symbol": "AAVE",
+        "market_cap_rank": 53,
+        "thumb": "https://coin-images.coingecko.com/coins/images/12645/standard/aave-token-round.png?1720472354"
+      }
+    },
+    {
+      "keyword": "Uniswap",
+      "source": "coingecko",
+      "url": "https://www.coingecko.com/en/coins/uniswap",
+      "score": 44,
+      "traffic": "Rank #28",
+      "category": "crypto",
+      "metadata": {
+        "symbol": "UNI",
+        "market_cap_rank": 28,
+        "thumb": "https://coin-images.coingecko.com/coins/images/12504/standard/uniswap-logo.png?1720676669"
+      }
+    },
+    {
+      "keyword": "NEAR Protocol",
+      "source": "coingecko",
+      "url": "https://www.coingecko.com/en/coins/near",
+      "score": 48,
+      "traffic": "Rank #26",
+      "category": "crypto",
+      "metadata": {
+        "symbol": "NEAR",
+        "market_cap_rank": 26,
+        "thumb": "https://coin-images.coingecko.com/coins/images/10365/standard/near.jpg?1696510367"
+      }
+    },
+    {
+      "keyword": "Initia",
+      "source": "coingecko",
+      "url": "https://www.coingecko.com/en/coins/initia",
+      "score": 10,
+      "traffic": "Rank #283",
+      "category": "crypto",
+      "metadata": {
+        "symbol": "INIT",
+        "market_cap_rank": 283,
+        "thumb": "https://coin-images.coingecko.com/coins/images/40138/standard/initia_symbol_white.png?1745511525"
+      }
+    },
+    {
+      "keyword": "Pi Network",
+      "source": "coingecko",
+      "url": "https://www.coingecko.com/en/coins/pi-network",
+      "score": 10,
+      "traffic": "Rank #86",
+      "category": "crypto",
+      "metadata": {
+        "symbol": "PI",
+        "market_cap_rank": 86,
+        "thumb": "https://coin-images.coingecko.com/coins/images/54342/standard/pi_network.jpg?1739347576"
+      }
+    },
+    {
+      "keyword": "Bittensor",
+      "source": "coingecko",
+      "url": "https://www.coingecko.com/en/coins/bittensor",
+      "score": 22,
+      "traffic": "Rank #39",
+      "category": "crypto",
+      "metadata": {
+        "symbol": "TAO",
+        "market_cap_rank": 39,
+        "thumb": "https://coin-images.coingecko.com/coins/images/28452/standard/ARUsPeNQ_400x400.jpeg?1696527447"
+      }
+    },
+    {
+      "keyword": "Lighter",
+      "source": "coingecko",
+      "url": "https://www.coingecko.com/en/coins/lighter",
+      "score": 10,
+      "traffic": "Rank #82",
+      "category": "crypto",
+      "metadata": {
+        "symbol": "LIT",
+        "market_cap_rank": 82,
+        "thumb": "https://coin-images.coingecko.com/coins/images/71121/standard/lighter.png?1765888098"
+      }
+    },
+    {
+      "keyword": "Dogecoin",
+      "source": "coingecko",
+      "url": "https://www.coingecko.com/en/coins/dogecoin",
+      "score": 74,
+      "traffic": "Rank #13",
+      "category": "crypto",
+      "metadata": {
+        "symbol": "DOGE",
+        "market_cap_rank": 13,
+        "thumb": "https://coin-images.coingecko.com/coins/images/5/standard/dogecoin.png?1696501409"
+      }
+    },
+    {
+      "keyword": "Aero",
+      "source": "coingecko",
+      "url": "https://www.coingecko.com/en/coins/aero",
+      "score": 10,
+      "traffic": "Rank #117",
+      "category": "crypto",
+      "metadata": {
+        "symbol": "AERO",
+        "market_cap_rank": 117,
+        "thumb": "https://coin-images.coingecko.com/coins/images/102179737/standard/aero-token.png?1792751076"
+      }
+    },
+    {
+      "keyword": "Virtuals Protocol",
+      "source": "coingecko",
+      "url": "https://www.coingecko.com/en/coins/virtual-protocol",
+      "score": 10,
+      "traffic": "Rank #147",
+      "category": "crypto",
+      "metadata": {
+        "symbol": "VIRTUAL",
+        "market_cap_rank": 147,
+        "thumb": "https://coin-images.coingecko.com/coins/images/34057/standard/LOGOMARK.png?1708356054"
       }
     }
   ],
@@ -2471,45 +2453,9 @@
       "metadata": {}
     },
     {
-      "keyword": "2027年国家将适当提高城乡居民基础养老金和退休人员基本养老金",
-      "source": "wechat",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34747239",
-      "score": 0,
-      "traffic": "",
-      "category": "news",
-      "metadata": {}
-    },
-    {
-      "keyword": "内塔尼亚胡呼吁推翻以色列新政府，特拉维夫再爆反政府示威活动",
-      "source": "wechat",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34746640",
-      "score": 0,
-      "traffic": "",
-      "category": "news",
-      "metadata": {}
-    },
-    {
-      "keyword": "卸任国家文物局副局长4年后，胡冰通报被查",
-      "source": "wechat",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34748002",
-      "score": 0,
-      "traffic": "",
-      "category": "news",
-      "metadata": {}
-    },
-    {
       "keyword": "言短意长｜“海外直邮”的造假戏码，不能一再重演",
       "source": "wechat",
       "url": "https://www.thepaper.cn/newsDetail_forward_34749505",
-      "score": 0,
-      "traffic": "",
-      "category": "news",
-      "metadata": {}
-    },
-    {
-      "keyword": "蔚来李斌：三年内智能电动旅行车或将主导30万元级轿车市场",
-      "source": "wechat",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34747531",
       "score": 0,
       "traffic": "",
       "category": "news",
@@ -2561,6 +2507,33 @@
       "metadata": {}
     },
     {
+      "keyword": "洛阳“珠宝大王”年永安涉非吸案再开庭：本人未到庭，法院将择期宣判",
+      "source": "wechat",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34751912",
+      "score": 0,
+      "traffic": "",
+      "category": "news",
+      "metadata": {}
+    },
+    {
+      "keyword": "冰雪天气中，停不下来的外卖骑手",
+      "source": "wechat",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34749199",
+      "score": 0,
+      "traffic": "",
+      "category": "news",
+      "metadata": {}
+    },
+    {
+      "keyword": "新华社：在2026年，看见中国足球的微光与长路",
+      "source": "wechat",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34748082",
+      "score": 0,
+      "traffic": "",
+      "category": "news",
+      "metadata": {}
+    },
+    {
       "keyword": "集中整治以来全国查处群众身边不正之风和腐败问题257万起",
       "source": "wechat",
       "url": "https://www.thepaper.cn/newsDetail_forward_34750355",
@@ -2570,9 +2543,36 @@
       "metadata": {}
     },
     {
-      "keyword": "张水华夺得莆田马拉松女子组冠军，已连续十周参赛获七冠三亚",
+      "keyword": "2026超强厄尔尼诺年终观察｜最后一船棕榈油",
       "source": "wechat",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34746945",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34592540",
+      "score": 0,
+      "traffic": "",
+      "category": "news",
+      "metadata": {}
+    },
+    {
+      "keyword": "受贿数额特别巨大，山西省人大常委会原副主任岳普煜被提起公诉",
+      "source": "wechat",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34751433",
+      "score": 0,
+      "traffic": "",
+      "category": "news",
+      "metadata": {}
+    },
+    {
+      "keyword": "马上评｜线上接单“上门羞辱”：黑产这么猖獗？",
+      "source": "wechat",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34752168",
+      "score": 0,
+      "traffic": "",
+      "category": "news",
+      "metadata": {}
+    },
+    {
+      "keyword": "当战争进入“三无”时代｜几乎没海军的国家，如何靠无人艇逼退传统舰队？",
+      "source": "wechat",
+      "url": "https://www.thepaper.cn/newsDetail_forward_34653250",
       "score": 0,
       "traffic": "",
       "category": "news",
@@ -2606,15 +2606,6 @@
       "metadata": {}
     },
     {
-      "keyword": "茅台集团：2027年代售模式实施“赛马”机制，配套“超额累进激励”佣金制度",
-      "source": "wechat",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34747240",
-      "score": 0,
-      "traffic": "",
-      "category": "news",
-      "metadata": {}
-    },
-    {
       "keyword": "内塔尼亚胡号召反政府示威，集会引发骚乱",
       "source": "wechat",
       "url": "https://www.thepaper.cn/newsDetail_forward_34749617",
@@ -2627,15 +2618,6 @@
       "keyword": "我国中东部地区出现2024年11月以来最强低温雨雪冰冻过程",
       "source": "wechat",
       "url": "https://www.thepaper.cn/newsDetail_forward_34748261",
-      "score": 0,
-      "traffic": "",
-      "category": "news",
-      "metadata": {}
-    },
-    {
-      "keyword": "迎接建团150周年，上海交响乐团公布“大交响乐团计划”",
-      "source": "wechat",
-      "url": "https://www.thepaper.cn/newsDetail_forward_34749200",
       "score": 0,
       "traffic": "",
       "category": "news",
